@@ -1,0 +1,20 @@
+[
+ {
+  "url": "https://www.techzim.co.zw/tag/zero-rated-content/",
+  "country": "ZW",
+  "carriers": [
+   "Econet",
+   "NetOne",
+   "Telecel"
+  ]
+ },
+ {
+  "url": "https://mybroadband.co.za/news/internet/356371-here-is-the-full-list-of-zero-rated-websites-in-south-africa.html",
+  "country": "ZA",
+  "carriers": [
+   "Vodacom",
+   "MTN"
+  ],
+  "all": true
+ }
+]

@@ -1,5 +1,1 @@
-fastapi
-uvicorn
 httpx
-apscheduler
-pydantic

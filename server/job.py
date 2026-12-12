@@ -1,8 +1,16 @@
-import asyncio, json, os, sys, time
+import asyncio, json, os, re, sys, time
+from urllib.parse import urlparse
+import httpx
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import scanner
 D = os.path.join(HERE, "..", "data")
+SLD = {"co", "ac", "org", "gov", "net", "com", "edu"}
+NOISE = ("google", "gstatic", "facebook", "twitter", "linkedin", "youtube", "instagram", "wordpress", "wp.com", "w3.org",
+         "schema.org", "cloudflare", "doubleclick", "gravatar", "jquery", "bootstrapcdn", "apple.com", "microsoft", "bit.ly", "amazonaws", "yahoo")
+BADEXT = {"png", "jpg", "jpeg", "gif", "svg", "css", "js", "html", "php", "webp", "json", "xml", "map", "ico", "woff", "woff2"}
+DOM = re.compile(r"(?<![@\w.-])((?:[a-z0-9-]{1,63}\.)+[a-z]{2,10})(?![\w-])", re.I)
+KEY = re.compile(r"zero[- ]?rat|free access|data[- ]free|free of charge|without (?:using )?data", re.I)
 
 def load(n, default):
     try:
@@ -13,18 +21,72 @@ def load(n, default):
 def save(n, o):
     json.dump(o, open(os.path.join(D, n), "w"), indent=1)
 
+def base(h):
+    p = h.split(".")
+    return ".".join(p[-3:]) if len(p) >= 3 and p[-2] in SLD and len(p[-1]) == 2 else ".".join(p[-2:])
+
+async def resolves(h):
+    try:
+        await asyncio.get_running_loop().getaddrinfo(h, 443)
+        return True
+    except Exception:
+        return False
+
+async def find_on_page(url, own, whole):
+    out = set()
+    try:
+        async with httpx.AsyncClient(timeout=25, follow_redirects=True, headers={"User-Agent": "Mozilla/5.0"}) as c:
+            t = (await c.get(url)).text
+    except Exception:
+        return out
+    t = re.sub(r"<script.*?</script>|<style.*?</style>", " ", t, flags=re.S | re.I)
+    wins = [t] if whole else [t[max(0, m.start() - 300): m.end() + 300] for m in KEY.finditer(t)]
+    for w in wins:
+        for d in DOM.findall(w):
+            d = d.lower().strip(".")
+            if d.endswith(own) or any(n in d for n in NOISE) or d.split(".")[-1] in BADEXT:
+                continue
+            out.add(d)
+    return out
+
 async def main():
     seeds = json.load(open(os.path.join(HERE, "seeds.json")))
     state = load("state.json", {})
     approved = set(load("approved.json", [])); rejected = set(load("rejected.json", []))
     now = int(time.time())
+
+    def add(h, cc, carriers, src, origin):
+        h = h.lower().strip()
+        if len(h) > 100 or " " in h or "/" in h or h in state:
+            return
+        state[h] = {"host": h, "country": "ZW" if h.endswith(".zw") else cc, "carrier": ",".join(carriers),
+                    "source": src, "origin": origin, "first_seen": now, "fails": 0}
+
     for cc, v in seeds.items():
         for dom in v["domains"]:
             subs = set(await scanner.subdomains(dom)) | {dom} | set(await scanner.crawl_links(dom))
             for s in subs:
-                if len(s) > 100 or " " in s or "/" in s: continue
-                state.setdefault(s, {"host": s, "country": "ZW" if s.endswith(".zw") else cc,
-                                     "carrier": ",".join(v["carriers"]), "source": dom, "first_seen": now, "fails": 0})
+                add(s, cc, v["carriers"], dom, "seed")
+
+    for pg in load("discovery_pages.json", []):
+        own = base(urlparse(pg["url"]).hostname or "")
+        for d in sorted(await find_on_page(pg["url"], own, pg.get("all", False)))[:300]:
+            if not await resolves(d):
+                continue
+            for s in [d] + (await scanner.subdomains(d, brute=False))[:60]:
+                add(s, pg.get("country", "GLOBAL"), pg.get("carriers", []), pg["url"], "discovered")
+
+    zmap = {}
+    for z in load("zero_rated.json", []):
+        zmap.setdefault(z["host"].lower(), set()).add(z.get("carrier", "") or "?")
+    for h, cs in zmap.items():
+        b = base(h)
+        cc = state.get(h, {}).get("country") or ("ZW" if b.endswith(".zw") else "GLOBAL")
+        for s in set(await scanner.subdomains(b)) | {b, h}:
+            add(s, cc, sorted(cs), h, "verified-sibling")
+        if h in state:
+            state[h]["zr"] = ",".join(sorted(cs))
+
     sem = asyncio.Semaphore(60)
     async def one(h):
         async with sem:
@@ -38,19 +100,19 @@ async def main():
             else:
                 r["fails"] = r.get("fails", 0) + 1
     await asyncio.gather(*[one(h) for h in list(state)])
-    for h in [h for h, r in state.items() if r.get("fails", 0) >= 14 and h not in approved]:
+    for h in [h for h, r in state.items() if r.get("fails", 0) >= 14 and h not in approved and h not in zmap]:
         del state[h]
     pub, pend = [], []
     for h, r in state.items():
-        if not r.get("alive") or h in rejected: continue
+        if not r.get("alive") or h in rejected:
+            continue
         if r["country"] == "ZW":
             (pub if h in approved else pend).append(r)
         else:
             pub.append(r)
-    pub.sort(key=lambda r: -r["score"]); pend.sort(key=lambda r: -r["score"])
-    save("state.json", state)
-    save("hosts.json", {"updated": now, "hosts": pub})
-    save("pending.json", pend)
+    key = lambda r: (-(1 if r.get("zr") else 0), -r["score"])
+    pub.sort(key=key); pend.sort(key=key)
+    save("state.json", state); save("hosts.json", {"updated": now, "hosts": pub}); save("pending.json", pend)
     print("published", len(pub), "pending", len(pend), "total", len(state))
 
 asyncio.run(main())

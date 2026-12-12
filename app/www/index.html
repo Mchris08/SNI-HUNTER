@@ -2,20 +2,18 @@
 :root{--bg:#070b14;--card:#101a30;--line:#1f2d4d;--g1:#22c55e;--g2:#06b6d4;--mut:#8da2c8}
 *{-webkit-tap-highlight-color:transparent}
 body{margin:0;font-family:system-ui,-apple-system,Roboto,sans-serif;background:var(--bg);color:#e8eefc}
-header{position:sticky;top:0;z-index:5;padding:16px 16px 14px;font-size:20px;font-weight:800;letter-spacing:.3px;background:linear-gradient(135deg,#0f2a4a,#0b3d3a 60%,#0a1a2f);border-bottom:1px solid var(--line)}
+header{position:sticky;top:0;z-index:5;padding:16px;font-size:20px;font-weight:800;background:linear-gradient(135deg,#0f2a4a,#0b3d3a 60%,#0a1a2f);border-bottom:1px solid var(--line)}
 header small{font-size:11px;font-weight:600;color:var(--g1);background:#0c2a1d;padding:2px 8px;border-radius:20px;margin-left:6px;vertical-align:middle}
-nav{position:fixed;left:0;right:0;bottom:0;z-index:6;display:flex;background:#0b1326ee;backdrop-filter:blur(10px);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+nav{position:fixed;left:0;right:0;bottom:0;z-index:6;display:flex;background:#0b1326ee;border-top:1px solid var(--line)}
 nav button{flex:1;padding:8px 2px 9px;background:none;border:0;color:var(--mut);font-size:11px;display:flex;flex-direction:column;align-items:center;gap:2px}
 nav button i{font-style:normal;font-size:20px;filter:grayscale(1) opacity(.7)}
 nav button.on{color:var(--g1);font-weight:700}nav button.on i{filter:none}
 main{padding:14px 14px 96px}
-.c{position:relative;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin:10px 0;word-break:break-word;box-shadow:0 4px 14px #0006}
-.c b{font-size:15px}.c small{color:var(--mut)}
+.c{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin:10px 0;word-break:break-word;box-shadow:0 4px 14px #0006}
+.c small{color:var(--mut)}
 input,select,textarea{width:100%;box-sizing:border-box;padding:13px 14px;margin:5px 0;border-radius:14px;border:1px solid var(--line);background:#0b1326;color:#fff;font-size:14px;outline:none}
-input:focus,select:focus{border-color:var(--g2)}
-button.b{width:100%;box-sizing:border-box;padding:13px;margin:6px 0;border:0;border-radius:14px;font-size:14px;font-weight:700;color:#04210f;background:linear-gradient(90deg,var(--g1),var(--g2));box-shadow:0 4px 14px #22c55e33}
-button.b:active{transform:scale(.98)}
-button.r{background:linear-gradient(90deg,#ef4444,#f97316);color:#fff;box-shadow:0 4px 14px #ef444433}
+button.b{width:100%;box-sizing:border-box;padding:13px;margin:6px 0;border:0;border-radius:14px;font-size:14px;font-weight:700;color:#04210f;background:linear-gradient(90deg,var(--g1),var(--g2))}
+button.b:active{transform:scale(.98)}button.r{background:linear-gradient(90deg,#ef4444,#f97316);color:#fff}
 .c button.b{width:auto;padding:7px 16px;font-size:12px;border-radius:20px;margin:8px 0 0}
 .s{float:right;width:42px;height:42px;border-radius:50%;border:3px solid currentColor;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;margin-left:8px}
 .t{font-size:11px;background:#14305a;color:#bcd4ff;padding:3px 9px;border-radius:20px;margin:3px 3px 0 0;display:inline-block}
@@ -23,11 +21,12 @@ code{display:block;font-size:12px;color:#fcd34d;background:#0b1326;padding:8px;b
 input[type=checkbox]{width:18px;height:18px;margin-right:10px;vertical-align:middle;accent-color:var(--g1)}
 pre{background:#0b1326;border-radius:12px;padding:10px;font-size:12px;overflow:auto}
 </style></head><body>
-<header>🛰️ SNIHunter <small>v3.2</small></header><nav id=nav></nav><main id=m></main><script>
+<header>🛰️ SNIHunter <small>v3.4</small></header><nav id=nav></nav><main id=m></main><script>
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const P=()=>window.Capacitor&&Capacitor.Plugins&&Capacitor.Plugins.CarrierTest;
-function nav(){const I={Hosts:'🌐',Carrier:'📶',Tools:'🧰',Payload:'🧾',Settings:'⚙️',Pending:'🕓',Approved:'✅'};$('#nav').innerHTML=tabs.map(t=>`<button class="${t==cur?'on':''}" onclick="cur='${t}';nav();go()"><i>${I[t]||'•'}</i>${t}</button>`).join('')}
+const cfg=()=>({repo:localStorage.repo||'Mchris08/SNI-HUNTER',tok:localStorage.tok||''});
+function nav(){const I={Finder:'🔎',Hosts:'🌐',Carrier:'📶',Tools:'🧰',Payload:'🧾',Settings:'⚙️',Pending:'🕓',Approved:'✅'};$('#nav').innerHTML=tabs.map(t=>`<button class="${t==cur?'on':''}" onclick="cur='${t}';nav();go()"><i>${I[t]||'•'}</i>${t}</button>`).join('')}
 async function simTest(hosts,prog){const p=P();if(!p)throw new Error('Open the Android app to test on SIM');
 const mode=localStorage.tm||'tls',timeout=+localStorage.tt||6000;
 const ctl=(await p.test({hosts:['example.com'],timeout,mode})).results[0];const out=[];
@@ -35,8 +34,8 @@ for(let i=0;i<hosts.length;i+=40){prog&&prog(i,hosts.length);out.push(...(await 
 return {control_ok:!!ctl.ok,results:out}}
 function testOpts(){const m=localStorage.tm||'tls',t=localStorage.tt||'6000';
 return `<div class=c><small>Test method</small><select onchange="localStorage.tm=this.value"><option value=tls ${m=='tls'?'selected':''}>TLS handshake (port 443)</option><option value=http ${m=='http'?'selected':''}>HTTP Host check (port 80)</option><option value=dns ${m=='dns'?'selected':''}>DNS lookup only</option></select><small>Timeout</small><select onchange="localStorage.tt=this.value">${[3000,6000,10000,15000,20000].map(v=>`<option value=${v} ${t==v?'selected':''}>${v/1000} seconds</option>`).join('')}</select></div>`}
-const tabs=['Hosts','Carrier','Tools','Payload','Settings'];let cur='Hosts';
-const cfg=()=>({repo:localStorage.repo||'Mchris08/SNI-HUNTER',tok:localStorage.tok||''});
+function badges(h){return `${h.zr?`<span class=t style="background:#14532d">✔ verified free: ${esc(h.zr)}</span>`:''}${h.origin&&h.origin!='seed'?`<span class=t style="background:#4c1d95">${esc(h.origin)}</span>`:''}`}
+const tabs=['Hosts','Carrier','Finder','Tools','Payload','Settings'];let cur='Hosts';
 async function gh(path){const {repo,tok}=cfg();
 const url=tok?`https://api.github.com/repos/${repo}/contents/${path}`:`https://raw.githubusercontent.com/${repo}/main/${path}?t=${Date.now()}`;
 const r=await fetch(url,{headers:tok?{Authorization:'Bearer '+tok,Accept:'application/vnd.github.raw+json'}:{}});
@@ -44,8 +43,8 @@ if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}
 async function load(){try{const d=await gh('data/hosts.json');localStorage.hc=JSON.stringify(d);return d}catch(e){if(localStorage.hc)return Object.assign(JSON.parse(localStorage.hc),{offline:true});throw e}}
 function card(h){const l=JSON.parse(localStorage.lv||'{}')[h.host];const col=h.score>70?'#4ade80':h.score>40?'#facc15':'#f87171';
 return `<div class=c><b>${esc(h.host)}</b><span class=s style="color:${col}">${h.score}</span><br><small>${esc(h.country)} ${esc(h.carrier||'')} | ${h.latency??'-'} ms | ${esc(h.tls||'')} ${esc(h.alpn||'')} | ${esc(h.ip||'')}</small><br>
-${l?`<span class=t style="background:${l.ok?'#14532d':'#7f1d1d'}">SIM ${esc(l.carrier)}: ${l.ok?(l.mode=='no-balance'?'zero-rated':'tunnel ok'):'failed'} ${l.ms}ms ${esc(l.m||'tls')}</span>`:''}
-${(h.protocols||[]).map(p=>`<span class=t>${esc(p)}</span>`).join('')}<button class=b onclick="navigator.clipboard.writeText('${esc(h.host)}')">Copy host</button></div>`}
+${badges(h)}${l?`<span class=t style="background:${l.ok?'#14532d':'#7f1d1d'}">SIM ${esc(l.carrier)}: ${l.ok?(l.mode=='no-balance'?'zero-rated':'tunnel ok'):'failed'} ${l.ms}ms ${esc(l.m||'tls')}</span>`:''}
+${(h.protocols||[]).map(p=>`<span class=t>${esc(p)}</span>`).join('')}<br><button class=b onclick="navigator.clipboard.writeText('${esc(h.host)}')">Copy host</button></div>`}
 async function hostsView(){const m=$('#m');m.innerHTML='Loading...';let d;
 try{d=await load()}catch(e){m.innerHTML=`<div class=c>Could not load hosts (${esc(e.message)}). Check the repo name in Settings. The repo must be public, or add a GitHub token in Settings. After your first push, open GitHub > Actions > "Scan hosts" and wait for it to finish.</div>`;return}
 const ccs=[...new Set(d.hosts.map(x=>x.country))].sort();
@@ -64,8 +63,9 @@ try{const r=await simTest(list,(i,n)=>$('#o').textContent=`Testing ${i}/${n} on 
 if(mode=='no-balance'&&r.control_ok){$('#o').textContent='Control host connected, so you still have data. Result is not valid for zero-rating. Use up/disable your balance and retry.';return}
 const lv=JSON.parse(localStorage.lv||'{}');const car=(window.sim&&sim.carrier)||'';
 r.results.forEach(x=>{lv[x.host]={ok:!!x.ok,ms:x.ms,mode,m:localStorage.tm||'tls',carrier:car,ts:Date.now()}});localStorage.lv=JSON.stringify(lv);
-const g=r.results.filter(x=>x.ok),dn=r.results.filter(x=>x.dns===false).length;$('#o').innerHTML=`<div class=c><b>${g.length}/${r.results.length} connected</b> (${mode}, ${localStorage.tm||'tls'}, ${dn} DNS failures)</div>`+g.map(x=>`<div class=c>${esc(x.host)}<span class=s>${x.ms} ms</span></div>`).join('')}catch(e){$('#o').textContent='Error: '+e.message}}
-function toolsView(){$('#m').innerHTML=`<input id=d placeholder="domain e.g. example.co.zw"><button class=b onclick=subs()>Find subdomains (crt.sh)</button><button class=b onclick=simFound()>Test found hosts on SIM</button><button class=b onclick=simOne()>Test this host on SIM</button><pre id=o style="white-space:pre-wrap"></pre>`}
+const g=r.results.filter(x=>x.ok),dn=r.results.filter(x=>x.dns===false).length;
+$('#o').innerHTML=`<div class=c><b>${g.length}/${r.results.length} connected</b> (${mode}, ${localStorage.tm||'tls'}, ${dn} DNS failures)</div>`+g.map(x=>`<div class=c>${esc(x.host)}<span class=s style="font-size:11px">${x.ms}ms</span></div>`).join('')}catch(e){$('#o').textContent='Error: '+e.message}}
+function toolsView(){$('#m').innerHTML=`<input id=d placeholder="domain e.g. example.co.zw"><button class=b onclick=subs()>Find subdomains (crt.sh)</button>${testOpts()}<button class=b onclick=simFound()>Test found hosts on SIM</button><button class=b onclick=simOne()>Test this host on SIM</button><pre id=o style="white-space:pre-wrap"></pre>`}
 async function subs(){const dom=$('#d').value.trim().toLowerCase();$('#o').textContent='Searching...';
 try{const j=await (await fetch('https://crt.sh/?q=%25.'+encodeURIComponent(dom)+'&output=json')).json();const s=new Set([dom]);
 j.forEach(e=>e.name_value.split('\n').forEach(n=>{n=n.trim().toLowerCase().replace(/^\*\./,'');if(n.endsWith(dom))s.add(n)}));window.found=[...s].sort();$('#o').textContent=window.found.join('\n')}catch(e){$('#o').textContent='Failed: '+e.message}}
@@ -78,6 +78,37 @@ front_split:`GET / HTTP/1.1[crlf]Host: ${h}[crlf][crlf][split]CONNECT [host_port
 head_inject:`HEAD http://${h}/ HTTP/1.1[crlf]Host: ${h}[crlf]X-Online-Host: ${h}[crlf][crlf][crlf]CONNECT [host_port] HTTP/1.1[crlf][crlf]`,
 sni_only:`SNI: ${h} (TLS mode, no payload needed)`};
 $('#o').innerHTML=Object.entries(T).map(([k,v])=>`<div class=c><b>${k}</b><code>${esc(v)}</code></div>`).join('')}
+const NOISE=['google','gstatic','facebook','twitter','linkedin','youtube','instagram','wordpress','wp.com','w3.org','schema.org','cloudflare','doubleclick','gravatar','jquery','bootstrapcdn','apple.com','microsoft','bit.ly','amazonaws','yahoo'];
+const BADEXT=['png','jpg','jpeg','gif','svg','css','js','html','php','webp','json','xml','map','ico','woff','woff2'];
+const DOMRE=/(?<![@\w.-])((?:[a-z0-9-]{1,63}\.)+[a-z]{2,10})(?![\w-])/gi;
+const KEYRE=/zero[- ]?rat|free access|data[- ]free|free of charge|without (?:using )?data/gi;
+function ownBase(h){const p=h.split('.');return (p.length>=3&&['co','ac','org','gov','net','com','edu'].includes(p[p.length-2])&&p[p.length-1].length==2)?p.slice(-3).join('.'):p.slice(-2).join('.')}
+async function pageDomains(pg){let t='';try{t=await (await fetch(pg.url)).text()}catch(e){return []}
+t=t.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi,' ');const own=ownBase(new URL(pg.url).hostname);const wins=[];
+if(pg.all)wins.push(t);else{let m;KEYRE.lastIndex=0;while((m=KEYRE.exec(t)))wins.push(t.slice(Math.max(0,m.index-300),m.index+m[0].length+300))}
+const out=new Set();wins.forEach(w=>{(w.match(DOMRE)||[]).forEach(d=>{d=d.toLowerCase().replace(/\.$/,'');if(d.endsWith(own)||NOISE.some(n=>d.includes(n))||BADEXT.includes(d.split('.').pop()))return;out.add(d)})});return [...out]}
+async function crt(dom){try{const j=await (await fetch('https://crt.sh/?q=%25.'+encodeURIComponent(dom)+'&output=json')).json();const s=new Set();
+j.forEach(e=>e.name_value.split('\n').forEach(n=>{n=n.trim().toLowerCase().replace(/^\*\./,'');if(n.endsWith(dom))s.add(n)}));return [...s]}catch(e){return []}}
+function finderView(){$('#m').innerHTML=`<div class=c><b>Zero-rated finder</b><br><small>Reads pages that list zero-rated sites, finds their subdomains, then tests every candidate on your SIM. For a valid zero-rating result, turn off your data balance first.</small></div><input id=fd placeholder="extra domains, comma separated (optional)">${testOpts()}<button class=b onclick=finderGo()>Start finder</button><div id=fo></div>${myList()}`}
+async function finderGo(){const o=$('#fo'),say=t=>o.innerHTML=`<div class=c>${esc(t)}</div>`;
+try{say('Reading discovery pages...');const pages=await loadPages();const doms=new Set();
+for(const pg of pages){(await pageDomains(pg)).forEach(d=>doms.add(d))}
+($('#fd').value||'').split(',').map(x=>x.trim().toLowerCase()).filter(Boolean).forEach(d=>doms.add(d));
+const dl=[...doms].slice(0,40);if(!dl.length){say('No candidate domains found. Type domains above or add pages to data/discovery_pages.json.');return}
+const cand=new Set();
+for(let i=0;i<dl.length;i+=5){say(`Finding subdomains ${i}/${dl.length}...`);const grp=dl.slice(i,i+5);const res=await Promise.all(grp.map(crt));
+grp.forEach((d,k)=>{cand.add(d);res[k].slice(0,25).forEach(s=>cand.add(s))})}
+const list=[...cand].slice(0,300);
+const r=await simTest(list,(i,n)=>say(`Testing ${i}/${n} on your SIM...`));
+const passes=r.results.filter(x=>x.ok).map(x=>x.host),valid=!r.control_ok;
+let car='';try{car=(await P().info()).carrier||''}catch(e){}
+let saved='';try{saved=await saveFound(passes,valid,car)}catch(e){saved='Save failed: '+e.message}
+o.innerHTML=`<div class=c><b>${passes.length}/${list.length} candidates connected</b><br><small>${valid?'Valid zero-rating result (control host failed).':'Control host connected, so you still have data. These only show reachability, not zero-rating.'}</small><br><small>${esc(saved)}</small></div>`+passes.map(h=>`<div class=c>${esc(h)}</div>`).join('')+myList()}catch(e){say('Error: '+e.message)}}
+async function loadPages(){try{return await gh('data/discovery_pages.json')}catch(e){return []}}
+function myList(){const my=JSON.parse(localStorage.myzr||'[]');return my.length?`<div class=c><b>My zero-rated hosts (${my.length})</b></div>`+my.map(x=>`<div class=c>${esc(x.host)} <small>${esc(x.carrier)}</small></div>`).join(''):''}
+async function saveFound(passes,valid,car){const lv=JSON.parse(localStorage.lv||'{}'),my=JSON.parse(localStorage.myzr||'[]');
+passes.forEach(h=>{lv[h]={ok:true,ms:0,mode:valid?'no-balance':'with-data',m:localStorage.tm||'tls',carrier:car,ts:Date.now()};if(valid&&!my.find(x=>x.host==h))my.push({host:h,carrier:car})});
+localStorage.lv=JSON.stringify(lv);localStorage.myzr=JSON.stringify(my);return valid?`Saved ${passes.length} hosts to My zero-rated list on this phone.`:'Saved as reachable only (not zero-rated).'}
 function settingsView(){const c=cfg();$('#m').innerHTML=`<input id=a value="${esc(c.repo)}" placeholder="owner/repo"><input id=t value="${esc(c.tok)}" placeholder="GitHub token (only if repo is private)"><button class=b onclick="localStorage.repo=$('#a').value.trim();localStorage.tok=$('#t').value.trim();cur='Hosts';nav();go()">Save</button>`}
-function go(){({Hosts:hostsView,Carrier:carrierView,Tools:toolsView,Payload:payloadView,Settings:settingsView})[cur]()}
+function go(){({Hosts:hostsView,Carrier:carrierView,Finder:finderView,Tools:toolsView,Payload:payloadView,Settings:settingsView})[cur]()}
 nav();go();</script></body></html>

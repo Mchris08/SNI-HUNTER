@@ -4,7 +4,7 @@ on:
     - cron: "0 1 * * *"
   workflow_dispatch:
   push:
-    paths: ["server/**", "data/approved.json", "data/rejected.json"]
+    paths: ["server/**", "data/approved.json", "data/rejected.json", "data/zero_rated.json", "data/discovery_pages.json"]
 permissions:
   contents: write
 concurrency:
@@ -13,7 +13,7 @@ concurrency:
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -24,12 +24,15 @@ jobs:
         run: |
           git config user.name "snihunter-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add data
-          git diff --cached --quiet && exit 0
-          git commit -m "Update hosts"
+          mkdir -p /tmp/out && cp data/hosts.json data/pending.json data/state.json /tmp/out/
           for i in 1 2 3 4 5; do
-            if git pull --rebase -X theirs origin main && git push origin HEAD:main; then exit 0; fi
-            git rebase --abort 2>/dev/null || true
-            sleep 8
+            git fetch origin main
+            git reset --hard origin/main
+            cp /tmp/out/*.json data/
+            git add data
+            git diff --cached --quiet && exit 0
+            git commit -m "Update hosts"
+            git push origin HEAD:main && exit 0
+            sleep $((i*5))
           done
           exit 1

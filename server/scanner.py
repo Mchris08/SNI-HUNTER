@@ -1,5 +1,5 @@
-import asyncio, ssl, time, socket, httpx, json, re
-WORDS="www mail m api cdn static img media portal app apps free zero wap mobile selfcare my shop store help support blog news login id sso web".split()
+import asyncio, ssl, time, socket, httpx, re
+WORDS = "www mail m api cdn static img media portal app apps free zero wap mobile selfcare my shop store help support blog news login id sso web".split()
 
 async def probe_tls(host, port=443, timeout=6):
     loop = asyncio.get_running_loop()
@@ -46,6 +46,7 @@ async def test_host(host, attempts=3):
     res = []
     for _ in range(attempts):
         res.append(await probe_tls(host))
+        if res[0] is None: break
         await asyncio.sleep(0.2)
     ok = [r for r in res if r and r.get("lat")]
     d = {"host": host, "alive": False, "tls_ok": False, "http_ok": False, "latency": None, "tls": None, "alpn": None, "ip": None, "score": 0, "protocols": []}
@@ -99,13 +100,3 @@ async def crawl_links(domain):
     except Exception:
         pass
     return sorted(out)
-
-def payloads(host, proxy="[proxy]", port="80", kind="all"):
-    T = {
-     "ws_upgrade": f"GET / HTTP/1.1[crlf]Host: {host}[crlf]Upgrade: websocket[crlf]Connection: Upgrade[crlf][crlf]",
-     "connect": f"CONNECT [host_port] HTTP/1.1[crlf]Host: {host}[crlf]Proxy-Connection: Keep-Alive[crlf][crlf]",
-     "front_split": f"GET / HTTP/1.1[crlf]Host: {host}[crlf][crlf][split]CONNECT [host_port] HTTP/1.1[crlf]Host: [host][crlf][crlf]",
-     "head_inject": f"HEAD http://{host}/ HTTP/1.1[crlf]Host: {host}[crlf]X-Online-Host: {host}[crlf][crlf][crlf]CONNECT [host_port] HTTP/1.1[crlf][crlf]",
-     "sni_only": f"SNI: {host}  (use TLS mode, no payload needed)",
-    }
-    return T if kind == "all" else {kind: T[kind]}

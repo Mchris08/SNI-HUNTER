@@ -1,4 +1,4 @@
 node_modules
 app/android
-hosts.db
+admin/android
 __pycache__
