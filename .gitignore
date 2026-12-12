@@ -1,0 +1,4 @@
+node_modules
+app/android
+hosts.db
+__pycache__

@@ -1,0 +1,33 @@
+name: Build APK
+on:
+  push:
+    paths-ignore: ["data/**"]
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        app: [app, admin]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 20}
+      - uses: actions/setup-java@v4
+        with: {distribution: temurin, java-version: 17}
+      - name: Build
+        working-directory: ${{ matrix.app }}
+        run: |
+          npm install
+          npx cap add android
+          PKG=$(grep -o '"appId": *"[^"]*"' capacitor.config.json | cut -d'"' -f4)
+          DIR=android/app/src/main/java/$(echo $PKG | tr . /)
+          mkdir -p $DIR
+          for f in CarrierTestPlugin MainActivity; do sed "s/^package .*/package $PKG;/" ../native/$f.java > $DIR/$f.java; done
+          sed -i 's#</manifest>#    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />\n    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE" />\n</manifest>#' android/app/src/main/AndroidManifest.xml
+          npx cap sync android
+          cd android && chmod +x gradlew && ./gradlew assembleDebug
+      - uses: actions/upload-artifact@v4
+        with:
+          name: SNIHunter-${{ matrix.app }}-apk
+          path: ${{ matrix.app }}/android/app/build/outputs/apk/debug/app-debug.apk

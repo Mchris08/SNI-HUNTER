@@ -1,0 +1,7 @@
+{
+ "ZW": {"carriers": ["Econet","NetOne","Telecel"], "domains": ["econet.co.zw","netone.co.zw","telecel.co.zw","zol.co.zw","ecocash.co.zw","herald.co.zw"]},
+ "ZA": {"carriers": ["Vodacom","MTN"], "domains": ["vodacom.co.za","mtn.co.za"]},
+ "KE": {"carriers": ["Safaricom"], "domains": ["safaricom.co.ke"]},
+ "ZM": {"carriers": ["Airtel","MTN"], "domains": ["airtel.co.zm"]},
+ "GLOBAL": {"carriers": [], "domains": ["whatsapp.com","facebook.com","wikipedia.org"]}
+}
