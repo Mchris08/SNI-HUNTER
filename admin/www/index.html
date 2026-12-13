@@ -56,8 +56,8 @@ if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}
 async function loadCfg(){try{CFG=await gh('data/config.json');localStorage.cfgc=JSON.stringify(CFG)}catch(e){}return CFG}
 function nav(){const I={Home:'🏠',Hosts:'🌐',Tools:'🧰',Chat:'💬',More:'☰',Pending:'🕓',Finder:'🔎',Announce:'📢',Setup:'⚙️'};$('#nav').innerHTML=tabs.map(t=>`<button class="${t==cur?'on':''}" onclick="cur='${t}';nav();go()"><i>${I[t]||'•'}</i>${t}</button>`).join('')}
 function segBar(items,cur2,fn){return `<div class=seg>${items.map(x=>`<button class="${x==cur2?'on':''}" onclick="${fn}('${x}')">${x}</button>`).join('')}</div>`}
-async function simTest(hosts,prog){const p=P();if(!p)throw new Error('Open the Android app to test on SIM');
-const mode=localStorage.tm||'tls',timeout=+localStorage.tt||6000;
+async function simTest(hosts,prog,ov){const p=P();if(!p)throw new Error('Open the Android app to test on SIM');
+const mode=ov||localStorage.tm||'tls',timeout=+localStorage.tt||6000;
 const ctl=(await p.test({hosts:['example.com'],timeout,mode})).results[0];const out=[];
 for(let i=0;i<hosts.length;i+=40){prog&&prog(i,hosts.length);out.push(...(await p.test({hosts:hosts.slice(i,i+40),timeout,mode})).results)}
 return {control_ok:!!ctl.ok,results:out}}
@@ -99,21 +99,27 @@ if(pg.all)wins.push(t);else{let m;KEYRE.lastIndex=0;while((m=KEYRE.exec(t)))wins
 const out=new Set();wins.forEach(w=>{(w.match(DOMRE)||[]).forEach(d=>{d=d.toLowerCase().replace(/\.$/,'');if(d.endsWith(own)||NOISE.some(n=>d.includes(n))||BADEXT.includes(d.split('.').pop()))return;out.add(d)})});return [...out]}
 async function crt(dom){try{const j=await (await fetch('https://crt.sh/?q=%25.'+encodeURIComponent(dom)+'&output=json')).json();const s=new Set();
 j.forEach(e=>e.name_value.split('\n').forEach(n=>{n=n.trim().toLowerCase().replace(/^\*\./,'');if(n.endsWith(dom))s.add(n)}));return [...s]}catch(e){return []}}
-function finderView(){$('#m').innerHTML=SEG()+`<div class=c><b>Zero-rated finder</b><br><small>Reads pages that list zero-rated sites, finds their subdomains, then tests every candidate on your SIM. For a valid zero-rating result, turn off your data balance first.</small></div><input id=fd placeholder="extra domains, comma separated (optional)">${testOpts()}<button class=b onclick=finderGo()>Start finder</button><div id=fo></div>${myList()}`}
+function finderView(){$('#m').innerHTML=SEG()+`<div class=c><b>Zero-rated finder</b><br><small>Reads pages that list zero-rated sites, finds their subdomains, then tests every candidate on your SIM. For a valid zero-rating result, turn off your data balance first.</small></div><input id=fd placeholder="extra domains, comma separated (optional)">${testOpts()}<button class=b onclick=finderGo()>🔎 Auto-find zero-rated hosts</button><div id=fo></div>${myList()}`}
+const PFX=['api','mobile','m','app','apps','ibank','ebank','online','secure','portal','login','digital','mbanking','internet','my','www'];
 async function finderGo(){const o=$('#fo'),say=t=>o.innerHTML=`<div class=c>${esc(t)}</div>`;
-try{say('Reading discovery pages...');const pages=await loadPages();const doms=new Set();
-for(const pg of pages){(await pageDomains(pg)).forEach(d=>doms.add(d))}
+try{let car='';try{car=(await P().info()).carrier||''}catch(e){}
+say('Collecting candidates...');const doms=new Set();
+try{(await gh('data/known_zr.json')).forEach(d=>doms.add(d))}catch(e){}
+const pages=await loadPages();for(const pg of pages){(await pageDomains(pg)).forEach(d=>doms.add(d))}
 ($('#fd').value||'').split(',').map(x=>x.trim().toLowerCase()).filter(Boolean).forEach(d=>doms.add(d));
-const dl=[...doms].slice(0,40);if(!dl.length){say('No candidate domains found. Type domains above or add pages to data/discovery_pages.json.');return}
+const dl=[...doms].slice(0,60);if(!dl.length){say('No candidate domains found. Type domains above.');return}
 const cand=new Set();
 for(let i=0;i<dl.length;i+=5){say(`Finding subdomains ${i}/${dl.length}...`);const grp=dl.slice(i,i+5);const res=await Promise.all(grp.map(crt));
-grp.forEach((d,k)=>{cand.add(d);res[k].slice(0,25).forEach(s=>cand.add(s))})}
-const list=[...cand].slice(0,300);
-const r=await simTest(list,(i,n)=>say(`Testing ${i}/${n} on your SIM...`));
+grp.forEach((d,k)=>{cand.add(d);res[k].slice(0,25).forEach(s=>cand.add(s));PFX.forEach(p=>cand.add(p+'.'+d))})}
+const list=[...cand].slice(0,700);
+const r1=await simTest(list,(i,n)=>say(`Stage 1/2: checking names ${i}/${n}...`),'dns');
+const alive=r1.results.filter(x=>x.ok).map(x=>x.host);
+if(!alive.length){say('No candidate names resolved on this SIM.');return}
+const r=await simTest(alive,(i,n)=>say(`Stage 2/2: connecting ${i}/${n} on your SIM...`),'tls');
 const passes=r.results.filter(x=>x.ok).map(x=>x.host),valid=!r.control_ok;
-let car='';try{car=(await P().info()).carrier||''}catch(e){}
 let saved='';try{saved=await saveFound(passes,valid,car)}catch(e){saved='Save failed: '+e.message}
-o.innerHTML=`<div class=c><b>${passes.length}/${list.length} candidates connected</b><br><small>${valid?'Valid zero-rating result (control host failed).':'Control host connected, so you still have data. These only show reachability, not zero-rating.'}</small><br><small>${esc(saved)}</small></div>`+passes.map(h=>`<div class=c>${esc(h)}</div>`).join('')+myList()}catch(e){say('Error: '+e.message)}}
+const warn=/net\s*one|telecel/i.test(car)?'<br><small>Note: published Zimbabwe zero-rating lists (2021) mention Econet only, so few hosts may pass on '+esc(car)+'.</small>':'';
+o.innerHTML=`<div class=c><b>${passes.length} connected of ${alive.length} tested (${list.length} candidates, ${esc(car||'unknown carrier')})</b><br><small>${valid?'Valid zero-rating result: the control site failed, so these connect without data.':'Control site connected, so you still have data. Turn off your balance and run again for a real zero-rating result.'}</small><br><small>${esc(saved)}</small>${warn}</div>`+passes.map(h=>`<div class=c>${esc(h)}<div class=row><button class=b data-t="${esc(h)}" onclick="copyText(this.dataset.t)">📋 Copy</button></div></div>`).join('')+myList()}catch(e){say('Error: '+e.message)}}
 const PAY=h=>({ws_upgrade:`GET / HTTP/1.1[crlf]Host: ${h}[crlf]Upgrade: websocket[crlf]Connection: Upgrade[crlf][crlf]`,
 connect:`CONNECT [host_port] HTTP/1.1[crlf]Host: ${h}[crlf]Proxy-Connection: Keep-Alive[crlf][crlf]`,
 front_split:`GET / HTTP/1.1[crlf]Host: ${h}[crlf][crlf][split]CONNECT [host_port] HTTP/1.1[crlf]Host: [host][crlf][crlf]`,

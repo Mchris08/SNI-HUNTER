@@ -4,7 +4,7 @@ on:
     - cron: "0 1 * * *"
   workflow_dispatch:
   push:
-    paths: ["server/**", "data/approved.json", "data/rejected.json", "data/zero_rated.json", "data/discovery_pages.json", "data/extra_hosts.json"]
+    paths: ["server/**", "data/approved.json", "data/rejected.json", "data/zero_rated.json", "data/discovery_pages.json", "data/extra_hosts.json", "data/known_zr.json"]
 permissions:
   contents: write
 concurrency:

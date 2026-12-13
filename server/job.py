@@ -68,6 +68,10 @@ async def main():
             for s in subs:
                 add(s, cc, v["carriers"], dom, "seed")
 
+    for d in load("known_zr.json", []):
+        for pre in ["", "api.", "mobile.", "m.", "app.", "ibank.", "online.", "secure.", "portal."]:
+            add(pre + d, "ZW", [], "known-zr", "known zero-rated list")
+
     for h in load("extra_hosts.json", []):
         add(h, "ZW" if h.endswith(".zw") else "GLOBAL", [], "user", "user-submitted")
 
