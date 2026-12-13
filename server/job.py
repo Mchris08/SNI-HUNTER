@@ -68,6 +68,9 @@ async def main():
             for s in subs:
                 add(s, cc, v["carriers"], dom, "seed")
 
+    for h in load("extra_hosts.json", []):
+        add(h, "ZW" if h.endswith(".zw") else "GLOBAL", [], "user", "user-submitted")
+
     for pg in load("discovery_pages.json", []):
         own = base(urlparse(pg["url"]).hostname or "")
         for d in sorted(await find_on_page(pg["url"], own, pg.get("all", False)))[:300]:

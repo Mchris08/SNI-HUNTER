@@ -1,67 +1,93 @@
 <!doctype html><html><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name=theme-color content="#0b1326"><title>SNIHunter Admin</title><style>
 :root{--bg:#070b14;--card:#101a30;--line:#1f2d4d;--g1:#22c55e;--g2:#06b6d4;--mut:#8da2c8}
-*{-webkit-tap-highlight-color:transparent}
+*{-webkit-tap-highlight-color:transparent;box-sizing:border-box}
 body{margin:0;font-family:system-ui,-apple-system,Roboto,sans-serif;background:var(--bg);color:#e8eefc}
-header{position:sticky;top:0;z-index:5;padding:16px;font-size:20px;font-weight:800;background:linear-gradient(135deg,#0f2a4a,#0b3d3a 60%,#0a1a2f);border-bottom:1px solid var(--line)}
-header small{font-size:11px;font-weight:600;color:var(--g1);background:#0c2a1d;padding:2px 8px;border-radius:20px;margin-left:6px;vertical-align:middle}
-nav{position:fixed;left:0;right:0;bottom:0;z-index:6;display:flex;background:#0b1326ee;border-top:1px solid var(--line)}
-nav button{flex:1;padding:8px 2px 9px;background:none;border:0;color:var(--mut);font-size:11px;display:flex;flex-direction:column;align-items:center;gap:2px}
+header{position:sticky;top:0;z-index:5;padding:14px 16px;font-size:19px;font-weight:800;display:flex;align-items:center;gap:10px;background:linear-gradient(135deg,#0f2a4a,#0b3d3a 60%,#0a1a2f);border-bottom:1px solid var(--line)}
+header img.logo{width:30px;height:30px;border-radius:8px}
+header small{font-size:11px;font-weight:600;color:var(--g1);background:#0c2a1d;padding:2px 8px;border-radius:20px}
+nav{position:fixed;left:0;right:0;bottom:0;z-index:6;height:58px;display:flex;background:#0b1326f2;border-top:1px solid var(--line)}
+nav button{flex:1;background:none;border:0;color:var(--mut);font-size:11px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
 nav button i{font-style:normal;font-size:20px;filter:grayscale(1) opacity(.7)}
 nav button.on{color:var(--g1);font-weight:700}nav button.on i{filter:none}
-main{padding:14px 14px 96px}
+main{padding:14px 14px 80px}
 .c{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin:10px 0;word-break:break-word;box-shadow:0 4px 14px #0006}
-.c small{color:var(--mut)}
-input,select,textarea{width:100%;box-sizing:border-box;padding:13px 14px;margin:5px 0;border-radius:14px;border:1px solid var(--line);background:#0b1326;color:#fff;font-size:14px;outline:none}
-button.b{width:100%;box-sizing:border-box;padding:13px;margin:6px 0;border:0;border-radius:14px;font-size:14px;font-weight:700;color:#04210f;background:linear-gradient(90deg,var(--g1),var(--g2))}
-button.b:active{transform:scale(.98)}button.r{background:linear-gradient(90deg,#ef4444,#f97316);color:#fff}
-.c button.b{width:auto;padding:7px 16px;font-size:12px;border-radius:20px;margin:8px 0 0}
+.c small,.mut{color:var(--mut)}
+input,select,textarea{width:100%;padding:13px 14px;margin:5px 0;border-radius:14px;border:1px solid var(--line);background:#0b1326;color:#fff;font-size:14px;outline:none;font-family:inherit}
+textarea{min-height:90px}
+button.b{width:100%;padding:13px;margin:6px 0;border:0;border-radius:14px;font-size:14px;font-weight:700;color:#04210f;background:linear-gradient(90deg,var(--g1),var(--g2))}
+button.b:active{transform:scale(.98)}button.b[disabled]{opacity:.5}button.r{background:linear-gradient(90deg,#ef4444,#f97316);color:#fff}button.g{background:#1b2a4a;color:#cfe0ff}
+.row{display:flex;gap:8px;flex-wrap:wrap}.row button.b{width:auto;flex:1;min-width:90px;padding:9px 12px;font-size:12px;border-radius:20px}
 .s{float:right;width:42px;height:42px;border-radius:50%;border:3px solid currentColor;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;margin-left:8px}
 .t{font-size:11px;background:#14305a;color:#bcd4ff;padding:3px 9px;border-radius:20px;margin:3px 3px 0 0;display:inline-block}
 code{display:block;font-size:12px;color:#fcd34d;background:#0b1326;padding:8px;border-radius:10px;margin-top:6px}
 input[type=checkbox]{width:18px;height:18px;margin-right:10px;vertical-align:middle;accent-color:var(--g1)}
 pre{background:#0b1326;border-radius:12px;padding:10px;font-size:12px;overflow:auto}
+.seg{display:flex;background:#0b1326;border:1px solid var(--line);border-radius:14px;padding:3px;margin-bottom:8px}
+.seg button{flex:1;padding:9px 4px;border:0;border-radius:11px;background:none;color:var(--mut);font-size:12px;font-weight:600}
+.seg button.on{background:linear-gradient(90deg,var(--g1),var(--g2));color:#04210f}
+#toast{position:fixed;left:50%;bottom:80px;transform:translateX(-50%);background:#e8eefc;color:#0b1326;padding:10px 18px;border-radius:20px;font-size:13px;font-weight:600;z-index:20;display:none;max-width:80%}
+.ann{display:flex;gap:12px}.ann .em{font-size:30px;line-height:1}.ann b{font-size:15px}
+.soc{display:flex;flex-wrap:wrap;gap:10px}.soc a{width:48px;height:48px;border-radius:14px;background:#0b1326;border:1px solid var(--line);display:flex;align-items:center;justify-content:center}.soc img{width:26px;height:26px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;margin:8px 0}summary{font-weight:700;cursor:pointer}
+#msgs{height:calc(100vh - 200px);overflow-y:auto;padding:4px 0}
+.cbar{position:fixed;left:0;right:0;bottom:58px;display:flex;gap:8px;padding:8px 12px;background:#0b1326;border-top:1px solid var(--line);z-index:5}
+.cbar input{margin:0}.cbar button{width:48px;border:0;border-radius:14px;background:linear-gradient(90deg,var(--g1),var(--g2));font-size:18px}
+.msg{max-width:82%;margin:6px 0;padding:8px 12px;border-radius:14px 14px 14px 4px;background:#16233f;word-break:break-word}
+.msg.me{margin-left:auto;background:#12433a;border-radius:14px 14px 4px 14px}
+.msg small{color:var(--mut);font-size:10px}.msg .nm{display:block;font-size:11px;color:#7dd3fc;font-weight:700}
+.msg.adm{max-width:92%;background:linear-gradient(135deg,#3b2a05,#5a3b00);border:1px solid #f5b301;box-shadow:0 0 14px #f5b30144}
+.adminTag{display:inline-block;background:linear-gradient(90deg,#f5b301,#ff8a00);color:#2a1a00;font-weight:900;font-size:11px;letter-spacing:1.5px;padding:2px 10px;border-radius:20px;margin-bottom:4px}
 </style></head><body>
-<header>🛡️ SNIHunter Admin <small>v3.4</small></header><nav id=nav></nav><main id=m></main><script>
+<header><img class=logo src=logo.png onerror="this.remove()">SNIHunter Admin <small>v4.0</small></header><nav id=nav></nav><main id=m></main><script>
 const $=s=>document.querySelector(s);
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const P=()=>window.Capacitor&&Capacitor.Plugins&&Capacitor.Plugins.CarrierTest;
 const cfg=()=>({repo:localStorage.repo||'Mchris08/SNI-HUNTER',tok:localStorage.tok||''});
-function nav(){const I={Finder:'🔎',Hosts:'🌐',Carrier:'📶',Tools:'🧰',Payload:'🧾',Settings:'⚙️',Pending:'🕓',Approved:'✅'};$('#nav').innerHTML=tabs.map(t=>`<button class="${t==cur?'on':''}" onclick="cur='${t}';nav();go()"><i>${I[t]||'•'}</i>${t}</button>`).join('')}
+const UID=localStorage.uid||(localStorage.uid=Math.random().toString(36).slice(2,10));
+let CFG=JSON.parse(localStorage.cfgc||'{}');
+function toast(t){let e=$('#toast');if(!e){e=document.createElement('div');e.id='toast';document.body.appendChild(e)}e.textContent=t;e.style.display='block';clearTimeout(window._tt);window._tt=setTimeout(()=>e.style.display='none',2200)}
+async function copyText(t){try{const p=P();if(p&&p.copy)await p.copy({text:t});else await navigator.clipboard.writeText(t);toast('Copied ✓')}catch(e){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy');toast('Copied ✓')}catch(x){toast('Copy failed')}a.remove()}}
+const openUrl=u=>window.open(u,'_blank');
+const ago=ts=>{const s=(Date.now()-ts)/1000;return s<60?'just now':s<3600?Math.floor(s/60)+'m ago':s<86400?Math.floor(s/3600)+'h ago':new Date(ts).toLocaleDateString()};
+async function gh(path){const {repo,tok}=cfg();
+const url=tok?`https://api.github.com/repos/${repo}/contents/${path}`:`https://raw.githubusercontent.com/${repo}/main/${path}?t=${Date.now()}`;
+const r=await fetch(url,{headers:tok?{Authorization:'Bearer '+tok,Accept:'application/vnd.github.raw+json'}:{}});
+if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}
+async function loadCfg(){try{CFG=await gh('data/config.json');localStorage.cfgc=JSON.stringify(CFG)}catch(e){}return CFG}
+function nav(){const I={Home:'🏠',Hosts:'🌐',Tools:'🧰',Chat:'💬',More:'☰',Pending:'🕓',Finder:'🔎',Announce:'📢',Setup:'⚙️'};$('#nav').innerHTML=tabs.map(t=>`<button class="${t==cur?'on':''}" onclick="cur='${t}';nav();go()"><i>${I[t]||'•'}</i>${t}</button>`).join('')}
+function segBar(items,cur2,fn){return `<div class=seg>${items.map(x=>`<button class="${x==cur2?'on':''}" onclick="${fn}('${x}')">${x}</button>`).join('')}</div>`}
 async function simTest(hosts,prog){const p=P();if(!p)throw new Error('Open the Android app to test on SIM');
 const mode=localStorage.tm||'tls',timeout=+localStorage.tt||6000;
 const ctl=(await p.test({hosts:['example.com'],timeout,mode})).results[0];const out=[];
 for(let i=0;i<hosts.length;i+=40){prog&&prog(i,hosts.length);out.push(...(await p.test({hosts:hosts.slice(i,i+40),timeout,mode})).results)}
 return {control_ok:!!ctl.ok,results:out}}
-function testOpts(){const m=localStorage.tm||'tls',t=localStorage.tt||'6000';
-return `<div class=c><small>Test method</small><select onchange="localStorage.tm=this.value"><option value=tls ${m=='tls'?'selected':''}>TLS handshake (port 443)</option><option value=http ${m=='http'?'selected':''}>HTTP Host check (port 80)</option><option value=dns ${m=='dns'?'selected':''}>DNS lookup only</option></select><small>Timeout</small><select onchange="localStorage.tt=this.value">${[3000,6000,10000,15000,20000].map(v=>`<option value=${v} ${t==v?'selected':''}>${v/1000} seconds</option>`).join('')}</select></div>`}
+function testOpts(){const m=localStorage.tm||'tls',t=localStorage.tt||'6000',b=localStorage.tmode||'no-balance';
+return `<div class=c><small>Balance mode</small><select onchange="localStorage.tmode=this.value"><option value=no-balance ${b=='no-balance'?'selected':''}>No balance (zero-rating test)</option><option value=with-data ${b=='with-data'?'selected':''}>With data balance (tunnel test)</option></select><small>Test method</small><select onchange="localStorage.tm=this.value"><option value=tls ${m=='tls'?'selected':''}>TLS handshake (port 443)</option><option value=http ${m=='http'?'selected':''}>HTTP Host check (port 80)</option><option value=dns ${m=='dns'?'selected':''}>DNS lookup only</option></select><small>Timeout</small><select onchange="localStorage.tt=this.value">${[3000,6000,10000,15000,20000].map(v=>`<option value=${v} ${t==v?'selected':''}>${v/1000} seconds</option>`).join('')}</select></div>`}
 function badges(h){return `${h.zr?`<span class=t style="background:#14532d">✔ verified free: ${esc(h.zr)}</span>`:''}${h.origin&&h.origin!='seed'?`<span class=t style="background:#4c1d95">${esc(h.origin)}</span>`:''}`}
-const tabs=['Pending','Approved','Finder','Settings'];let cur='Pending';let sim={};
-async function api(path,opt={}){const {repo,tok}=cfg();const r=await fetch(`https://api.github.com/repos/${repo}/${path}`,Object.assign({},opt,{headers:{Authorization:'Bearer '+tok,Accept:'application/vnd.github+json','Content-Type':'application/json'}}));
-if(!r.ok)throw new Error(path.split('?')[0]+' -> HTTP '+r.status);return r.status==204?{}:r.json()}
-async function getJson(p){const f=await api('contents/'+p+'?ref=main&t='+Date.now());return {data:JSON.parse(decodeURIComponent(escape(atob(f.content.replace(/\n/g,''))))),sha:f.sha}}
-async function putJson(p,data,sha,msg){await api('contents/'+p,{method:'PUT',body:JSON.stringify({message:msg,content:btoa(unescape(encodeURIComponent(JSON.stringify(data,null,1)))),sha,branch:'main'})})}
-async function decide(approve){const sel=[...document.querySelectorAll('.sel:checked')].map(x=>x.value);if(!sel.length){alert('Select hosts first');return}
-try{const a=await getJson('data/approved.json'),r=await getJson('data/rejected.json');let A=new Set(a.data),R=new Set(r.data);
-sel.forEach(h=>{if(approve){A.add(h);R.delete(h)}else{R.add(h);A.delete(h)}});
-await putJson('data/approved.json',[...A],a.sha,'Admin: approvals');const r2=await getJson('data/rejected.json');await putJson('data/rejected.json',[...R],r2.sha,'Admin: rejections');
-alert('Saved. The scan workflow will republish within a few minutes.');go()}catch(e){alert('Failed: '+e.message)}}
-async function pendingView(){const m=$('#m');m.innerHTML='Loading...';let p;try{p=(await getJson('data/pending.json')).data}catch(e){m.innerHTML=`<div class=c>${esc(e.message)}. Open Settings and enter repo and a GitHub token with repo + workflow scopes.</div>`;return}
-window.pend=p;draw()}
-function draw(){const p=window.pend;$('#m').innerHTML=`<div class=c>${p.length} Zimbabwe hosts waiting for verification</div>${testOpts()}<button class=b onclick=simAll()>Test all on my SIM</button><button class=b onclick=markZR()>Save SIM-passed as verified zero-rated</button><button class=b onclick=decide(true)>Approve selected</button><button class="b r" onclick=decide(false)>Reject selected</button><button class=b onclick=scan()>Run scan now</button><div id=o></div>`+
-p.map(h=>{const s=sim[h.host];return `<div class=c><label><input type=checkbox class=sel value="${esc(h.host)}"><b>${esc(h.host)}</b></label><span class=s>${h.score}</span><br><small>${esc(h.carrier||'')} | ${h.latency??'-'} ms | ${esc(h.tls||'')} ${esc(h.alpn||'')} | ${esc(h.ip||'')}</small><br>
-${badges(h)}${s===undefined?'':`<span class=t style="background:${s?'#14532d':'#7f1d1d'}">SIM: ${s?'connects':'fails'}</span>`}${(h.protocols||[]).map(x=>`<span class=t>${esc(x)}</span>`).join('')}</div>`}).join('')}
-async function simAll(){$('#o').textContent='Testing on cellular...';try{const r=await simTest(window.pend.map(h=>h.host),(i,n)=>$('#o').textContent=`Testing ${i}/${n}...`);
-if(r.control_ok)alert('Control host connected: you still have data, so a pass does not prove zero-rating. Disable balance for a valid zero-rating check.');
-window.lastValid=!r.control_ok;r.results.forEach(x=>sim[x.host]=!!x.ok);draw();$('#o').textContent=`${r.results.filter(x=>x.ok).length}/${r.results.length} connected (${localStorage.tm||'tls'}), ${r.results.filter(x=>x.dns===false).length} DNS failures`}catch(e){$('#o').textContent=e.message}}
-async function markZR(){const ok=Object.keys(sim).filter(h=>sim[h]);
-if(!window.lastValid){alert('Run a valid test first: no balance, and the control host must fail.');return}
-if(!ok.length){alert('No hosts passed the SIM test');return}
-try{const car=(await P().info()).carrier||'';const z=await getJson('data/zero_rated.json');const have=new Set(z.data.map(x=>x.host+'|'+x.carrier));
-ok.forEach(h=>{if(!have.has(h+'|'+car))z.data.push({host:h,carrier:car,ts:Date.now()})});
-await putJson('data/zero_rated.json',z.data,z.sha,'Admin: verified zero-rated');alert('Saved '+ok.length+' hosts. The next scan searches their sibling subdomains.')}catch(e){alert('Failed: '+e.message)}}
-async function scan(){try{await api('actions/workflows/scan.yml/dispatches',{method:'POST',body:JSON.stringify({ref:'main'})});alert('Scan started')}catch(e){alert('Failed: '+e.message)}}
-async function approvedView(){const m=$('#m');m.innerHTML='Loading...';try{const a=await getJson('data/approved.json');
-m.innerHTML=`<div class=c>${a.data.length} approved hosts</div><button class="b r" onclick="decide(false)">Remove selected</button>`+a.data.map(h=>`<div class=c><label><input type=checkbox class=sel value="${esc(h)}">${esc(h)}</label></div>`).join('')}catch(e){m.textContent=e.message}}
+const SOC={whatsapp:['WhatsApp','25D366'],telegram:['Telegram','26A5E4'],facebook:['Facebook','1877F2'],instagram:['Instagram','E4405F'],x:['X','FFFFFF'],tiktok:['TikTok','FFFFFF'],youtube:['YouTube','FF0000'],github:['GitHub','FFFFFF'],discord:['Discord','5865F2'],snapchat:['Snapchat','FFFC00']};
+const socIcon=k=>`https://cdn.simpleicons.org/${k}/${SOC[k][1]}`;
+function socialsHTML(){const s=CFG.socials||{};const ks=Object.keys(SOC).filter(k=>s[k]);return ks.length?`<div class=soc>${ks.map(k=>`<a onclick="openUrl('${esc(s[k])}')" title="${SOC[k][0]}"><img src="${socIcon(k)}" alt="${SOC[k][0]}"></a>`).join('')}</div>`:'<small class=mut>No social links yet.</small>'}
+function supportHTML(){const s=CFG.support||{};const wa=(s.whatsapp||'').replace(/[^0-9]/g,'');return `<div class=row>${wa?`<button class=b onclick="openUrl('https://wa.me/${wa}')">💬 WhatsApp support</button>`:''}${s.email?`<button class="b g" onclick="openUrl('mailto:${esc(s.email)}')">✉️ ${esc(s.email)}</button>`:''}</div>${!wa&&!s.email?'<small class=mut>No support details yet.</small>':''}`}
+const fb=()=>(CFG.fb||'').replace(/\/$/,'');
+async function fget(path,q=''){const r=await fetch(fb()+'/'+path+'.json'+q);if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}
+async function fpost(path,obj){const r=await fetch(fb()+'/'+path+'.json',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(obj)});if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}
+const b64=b=>btoa(String.fromCharCode(...new Uint8Array(b)));const unb64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+async function verifyMsg(m){try{if(!m.a||!m.sig||!CFG.pub)return false;const k=await crypto.subtle.importKey('jwk',CFG.pub,{name:'ECDSA',namedCurve:'P-256'},false,['verify']);return await crypto.subtle.verify({name:'ECDSA',hash:'SHA-256'},k,unb64(m.sig),new TextEncoder().encode(m.n+'|'+m.t+'|'+m.ts))}catch(e){return false}}
+async function signMsg(o){const jwk=JSON.parse(localStorage.priv||'null');if(!jwk)throw new Error('Generate the admin key in Setup first');const k=await crypto.subtle.importKey('jwk',jwk,{name:'ECDSA',namedCurve:'P-256'},false,['sign']);return b64(await crypto.subtle.sign({name:'ECDSA',hash:'SHA-256'},k,new TextEncoder().encode(o.n+'|'+o.t+'|'+o.ts)))}
+function bubble(x,adm){const me=!adm&&x.u==UID;const nm=/admin/i.test(x.n||'')?'user':x.n;
+return `<div class="msg ${adm?'adm':''} ${me?'me':''}">${adm?'<span class=adminTag>🛡️ ADMIN</span>':`<span class=nm>${esc(nm)}</span>`}<div>${esc(x.t)}</div><small>${new Date(x.ts).toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'})}</small></div>`}
+let chatTimer=null;function stopChat(){clearInterval(chatTimer);chatTimer=null}
+async function chatView(admin){stopChat();const m=$('#m');
+if(!fb()){m.innerHTML='<div class=c>Chat is not set up yet. The admin needs to add the Firebase URL in Setup.</div>';return}
+if(!admin&&!localStorage.nick){m.innerHTML=`<div class=c><b>Choose a nickname</b><br><small>Everyone in the chat will see it.</small></div><input id=nk maxlength=20 placeholder="Nickname"><button class=b onclick="localStorage.nick=($('#nk').value.trim()||'User'+Math.floor(Math.random()*999)).replace(/admin/ig,'user');chatView(false)">Join chat</button>`;return}
+m.innerHTML=`<div id=msgs></div><div class=cbar><input id=ci2 maxlength=500 placeholder="Message..." onkeydown="if(event.key=='Enter')sendChat(${admin})"><button onclick="sendChat(${admin})">➤</button></div>`;
+const load=async()=>{if(cur!='Chat'){stopChat();return}try{const d=(await fget('chat','?orderBy=%22%24key%22&limitToLast=80'))||{};const arr=Object.values(d).sort((a,b)=>a.ts-b.ts);
+const html=[];for(const x of arr)html.push(bubble(x,await verifyMsg(x)));const box=$('#msgs');if(!box)return;
+const stick=!box.dataset.i||box.scrollHeight-box.scrollTop-box.clientHeight<90;box.innerHTML=html.join('')||'<div class=c>No messages yet. Say hi 👋</div>';box.dataset.i=1;if(stick)box.scrollTop=box.scrollHeight}catch(e){}};
+await load();chatTimer=setInterval(load,4000)}
+async function sendChat(admin){const t=$('#ci2').value.trim();if(!t)return;const ts=Date.now();let o;
+try{if(admin){o={n:'ADMIN',t,ts,a:1,u:'admin'};o.sig=await signMsg(o)}else o={n:(localStorage.nick||'User').slice(0,24),t,ts,u:UID};
+await fpost('chat',o);$('#ci2').value='';chatView(admin)}catch(e){toast('Send failed: '+e.message)}}
 const NOISE=['google','gstatic','facebook','twitter','linkedin','youtube','instagram','wordpress','wp.com','w3.org','schema.org','cloudflare','doubleclick','gravatar','jquery','bootstrapcdn','apple.com','microsoft','bit.ly','amazonaws','yahoo'];
 const BADEXT=['png','jpg','jpeg','gif','svg','css','js','html','php','webp','json','xml','map','ico','woff','woff2'];
 const DOMRE=/(?<![@\w.-])((?:[a-z0-9-]{1,63}\.)+[a-z]{2,10})(?![\w-])/gi;
@@ -73,7 +99,7 @@ if(pg.all)wins.push(t);else{let m;KEYRE.lastIndex=0;while((m=KEYRE.exec(t)))wins
 const out=new Set();wins.forEach(w=>{(w.match(DOMRE)||[]).forEach(d=>{d=d.toLowerCase().replace(/\.$/,'');if(d.endsWith(own)||NOISE.some(n=>d.includes(n))||BADEXT.includes(d.split('.').pop()))return;out.add(d)})});return [...out]}
 async function crt(dom){try{const j=await (await fetch('https://crt.sh/?q=%25.'+encodeURIComponent(dom)+'&output=json')).json();const s=new Set();
 j.forEach(e=>e.name_value.split('\n').forEach(n=>{n=n.trim().toLowerCase().replace(/^\*\./,'');if(n.endsWith(dom))s.add(n)}));return [...s]}catch(e){return []}}
-function finderView(){$('#m').innerHTML=`<div class=c><b>Zero-rated finder</b><br><small>Reads pages that list zero-rated sites, finds their subdomains, then tests every candidate on your SIM. For a valid zero-rating result, turn off your data balance first.</small></div><input id=fd placeholder="extra domains, comma separated (optional)">${testOpts()}<button class=b onclick=finderGo()>Start finder</button><div id=fo></div>${myList()}`}
+function finderView(){$('#m').innerHTML=SEG()+`<div class=c><b>Zero-rated finder</b><br><small>Reads pages that list zero-rated sites, finds their subdomains, then tests every candidate on your SIM. For a valid zero-rating result, turn off your data balance first.</small></div><input id=fd placeholder="extra domains, comma separated (optional)">${testOpts()}<button class=b onclick=finderGo()>Start finder</button><div id=fo></div>${myList()}`}
 async function finderGo(){const o=$('#fo'),say=t=>o.innerHTML=`<div class=c>${esc(t)}</div>`;
 try{say('Reading discovery pages...');const pages=await loadPages();const doms=new Set();
 for(const pg of pages){(await pageDomains(pg)).forEach(d=>doms.add(d))}
@@ -88,12 +114,77 @@ const passes=r.results.filter(x=>x.ok).map(x=>x.host),valid=!r.control_ok;
 let car='';try{car=(await P().info()).carrier||''}catch(e){}
 let saved='';try{saved=await saveFound(passes,valid,car)}catch(e){saved='Save failed: '+e.message}
 o.innerHTML=`<div class=c><b>${passes.length}/${list.length} candidates connected</b><br><small>${valid?'Valid zero-rating result (control host failed).':'Control host connected, so you still have data. These only show reachability, not zero-rating.'}</small><br><small>${esc(saved)}</small></div>`+passes.map(h=>`<div class=c>${esc(h)}</div>`).join('')+myList()}catch(e){say('Error: '+e.message)}}
+const PAY=h=>({ws_upgrade:`GET / HTTP/1.1[crlf]Host: ${h}[crlf]Upgrade: websocket[crlf]Connection: Upgrade[crlf][crlf]`,
+connect:`CONNECT [host_port] HTTP/1.1[crlf]Host: ${h}[crlf]Proxy-Connection: Keep-Alive[crlf][crlf]`,
+front_split:`GET / HTTP/1.1[crlf]Host: ${h}[crlf][crlf][split]CONNECT [host_port] HTTP/1.1[crlf]Host: [host][crlf][crlf]`,
+head_inject:`HEAD http://${h}/ HTTP/1.1[crlf]Host: ${h}[crlf]X-Online-Host: ${h}[crlf][crlf][crlf]CONNECT [host_port] HTTP/1.1[crlf][crlf]`,
+sni_only:`SNI: ${h} (TLS mode, no payload needed)`});
+function payloadView(){$('#m').innerHTML=SEG()+`<input id=h placeholder="host" value="${esc(window.pbHost||'')}"><button class=b onclick=pl()>Generate</button><div id=o></div>`;if(window.pbHost)pl()}
+function pl(){const h=$('#h').value.trim();if(!h)return;$('#o').innerHTML=Object.entries(PAY(h)).map(([k,v])=>`<div class=c><b>${k}</b><code>${esc(v)}</code><div class=row><button class=b data-t="${esc(v)}" onclick="copyText(this.dataset.t)">📋 Copy</button></div></div>`).join('')}
+async function subsRun(){const dom=$('#d').value.trim().toLowerCase();$('#o').textContent='Searching...';const l=await crt(dom);l.unshift(dom);window.found=[...new Set(l)].sort();$('#o').textContent=window.found.join('\n')}
+async function simFound(){if(!window.found)return;$('#o').textContent='Testing...';try{const r=await simTest(window.found);$('#o').textContent=r.results.map(x=>(x.ok?'OK   ':'FAIL ')+x.host+' '+x.ms+'ms'+(x.ok?'':(x.dns===false?' DNS fail':' '+(x.error||'')))).join('\n')}catch(e){$('#o').textContent=e.message}}
+function subsView(){$('#m').innerHTML=SEG()+`<input id=d placeholder="domain e.g. example.co.zw"><button class=b onclick=subsRun()>Find subdomains</button>${testOpts()}<button class=b onclick=simFound()>Test found hosts on SIM</button><div class=row><button class="b g" onclick="copyText($('#o').textContent)">📋 Copy list</button></div><pre id=o style="white-space:pre-wrap"></pre>`}
+const tabs=['Pending','Inbox','Finder','Announce','Chat','Setup'];let cur='Pending';let sim={};let psub='Queue';
+const SEG=()=>'';
+async function api(path,opt={}){const {repo,tok}=cfg();const r=await fetch(`https://api.github.com/repos/${repo}/${path}`,Object.assign({},opt,{headers:{Authorization:'Bearer '+tok,Accept:'application/vnd.github+json','Content-Type':'application/json'}}));
+if(!r.ok)throw new Error(path.split('?')[0]+' -> HTTP '+r.status);return r.status==204?{}:r.json()}
+async function getJson(p){const f=await api('contents/'+p+'?ref=main&t='+Date.now());return {data:JSON.parse(decodeURIComponent(escape(atob(f.content.replace(/\n/g,''))))),sha:f.sha}}
+async function putJson(p,data,sha,msg){await api('contents/'+p,{method:'PUT',body:JSON.stringify({message:msg,content:btoa(unescape(encodeURIComponent(JSON.stringify(data,null,1)))),sha,branch:'main'})})}
 async function loadPages(){try{return (await getJson('data/discovery_pages.json')).data}catch(e){return []}}
 function myList(){return ''}
 async function saveFound(passes,valid,car){if(!valid)return 'Not saved: control host connected (you still have data).';if(!passes.length)return 'Nothing to save.';
 const z=await getJson('data/zero_rated.json');const have=new Set(z.data.map(x=>x.host+'|'+x.carrier));let n=0;
 passes.forEach(h=>{if(!have.has(h+'|'+car)){z.data.push({host:h,carrier:car,ts:Date.now()});n++}});
 if(n)await putJson('data/zero_rated.json',z.data,z.sha,'Admin: finder verified zero-rated');return `Saved ${n} new hosts to the repo. The next scan searches their sibling subdomains.`}
-function settingsView(){const c=cfg();$('#m').innerHTML=`<input id=a value="${esc(c.repo)}" placeholder="owner/repo"><input id=t type=password value="${esc(c.tok)}" placeholder="GitHub token (repo + workflow)"><button class=b onclick="localStorage.repo=$('#a').value.trim();localStorage.tok=$('#t').value.trim();cur='Pending';nav();go()">Save</button>`}
-function go(){({Pending:pendingView,Approved:approvedView,Finder:finderView,Settings:settingsView})[cur]()}
+async function decide(approve){const sel=[...document.querySelectorAll('.sel:checked')].map(x=>x.value);if(!sel.length){toast('Select hosts first');return}
+try{const a=await getJson('data/approved.json'),r=await getJson('data/rejected.json');let A=new Set(a.data),R=new Set(r.data);
+sel.forEach(h=>{if(approve){A.add(h);R.delete(h)}else{R.add(h);A.delete(h)}});
+await putJson('data/approved.json',[...A],a.sha,'Admin: approvals');const r2=await getJson('data/rejected.json');await putJson('data/rejected.json',[...R],r2.sha,'Admin: rejections');
+toast('Saved ✓ The scan will republish in a few minutes');go()}catch(e){toast('Failed: '+e.message)}}
+function setP(x){psub=x;pendingView()}
+async function pendingView(){const m=$('#m');m.innerHTML='Loading...';
+if(psub=='Approved'){try{const a=await getJson('data/approved.json');m.innerHTML=segBar(['Queue','Approved'],psub,'setP')+`<div class=c>${a.data.length} approved hosts</div><button class="b r" onclick="decide(false)">Remove selected</button>`+a.data.map(h=>`<div class=c><label><input type=checkbox class=sel value="${esc(h)}">${esc(h)}</label></div>`).join('')}catch(e){m.textContent=e.message}return}
+let p;try{p=(await getJson('data/pending.json')).data}catch(e){m.innerHTML=`<div class=c>${esc(e.message)}. Open Setup and enter the repo and a GitHub token with repo + workflow scopes.</div>`+gitForm();return}
+window.pend=p;draw()}
+function draw(){const p=window.pend;$('#m').innerHTML=segBar(['Queue','Approved'],psub,'setP')+`<div class=c><b>${p.length}</b> Zimbabwe hosts waiting for verification</div>${testOpts()}<button class=b onclick=simAll()>📶 Test all on my SIM</button><div class=row><button class=b onclick=decide(true)>✅ Approve</button><button class="b r" onclick=decide(false)>✖ Reject</button></div><div class=row><button class="b g" onclick=markZR()>⭐ Save SIM-passed as verified</button><button class="b g" onclick=scan()>🔄 Run scan</button></div><div id=o></div>`+
+p.map(h=>{const s=sim[h.host];return `<div class=c><label><input type=checkbox class=sel value="${esc(h.host)}"><b>${esc(h.host)}</b></label><span class=s>${h.score}</span><br><small>${esc(h.carrier||'')} | ${h.latency??'-'} ms | ${esc(h.tls||'')} ${esc(h.alpn||'')} | ${esc(h.ip||'')}</small><br>
+${badges(h)}${s===undefined?'':`<span class=t style="background:${s?'#14532d':'#7f1d1d'}">SIM: ${s?'connects':'fails'}</span>`}${(h.protocols||[]).map(x=>`<span class=t>${esc(x)}</span>`).join('')}
+<div class=row><button class="b g" data-t="${esc(h.host)}" onclick="copyText(this.dataset.t)">📋 Copy</button></div></div>`}).join('')}
+async function simAll(){$('#o').textContent='Testing on cellular...';try{const r=await simTest(window.pend.map(h=>h.host),(i,n)=>$('#o').textContent=`Testing ${i}/${n}...`);
+if(r.control_ok)toast('Control host connected: you still have data');
+window.lastValid=!r.control_ok;r.results.forEach(x=>sim[x.host]=!!x.ok);draw();$('#o').textContent=`${r.results.filter(x=>x.ok).length}/${r.results.length} connected (${localStorage.tm||'tls'}), ${r.results.filter(x=>x.dns===false).length} DNS failures`}catch(e){$('#o').textContent=e.message}}
+async function markZR(){const ok=Object.keys(sim).filter(h=>sim[h]);
+if(!window.lastValid){toast('Run a valid test first: no balance, control must fail');return}
+if(!ok.length){toast('No hosts passed');return}
+try{const car=(await P().info()).carrier||'';const z=await getJson('data/zero_rated.json');const have=new Set(z.data.map(x=>x.host+'|'+x.carrier));
+ok.forEach(h=>{if(!have.has(h+'|'+car))z.data.push({host:h,carrier:car,ts:Date.now()})});
+await putJson('data/zero_rated.json',z.data,z.sha,'Admin: verified zero-rated');toast('Saved '+ok.length+' hosts ✓')}catch(e){toast('Failed: '+e.message)}}
+async function scan(){try{await api('actions/workflows/scan.yml/dispatches',{method:'POST',body:JSON.stringify({ref:'main'})});toast('Scan started ✓')}catch(e){toast('Failed: '+e.message)}}
+let aem='📢';
+async function announceView(){const m=$('#m');let A=[];try{A=(await getJson('data/announcements.json')).data}catch(e){}
+m.innerHTML=`<div class=c><b>📢 New announcement</b><br><small>Pick an emoji, write it, and push. Users see it on their Home tab.</small></div><div class=row id=em>${['📢','🎉','⚠️','🔥','✅','🆕','🚀','🛠️','💡','🎁'].map(e=>`<button class="b g" onclick="aem='${e}';document.querySelectorAll('#em button').forEach(b=>b.style.outline=b.textContent=='${e}'?'2px solid #22c55e':'')">${e}</button>`).join('')}</div><input id=at placeholder="Title"><textarea id=ab placeholder="Message"></textarea><button class=b onclick=pushAnn()>📢 Push announcement</button><div class=c><b>Published (${A.length})</b></div>`+
+A.slice().sort((a,b)=>b.ts-a.ts).map(a=>`<div class="c ann"><div class=em>${esc(a.emoji)}</div><div><b>${esc(a.title)}</b><br>${esc(a.body)}<br><small>${ago(a.ts)}</small><div class=row><button class="b r" onclick="delAnn(${a.id})">Delete</button></div></div></div>`).join('')}
+async function pushAnn(){const t=$('#at').value.trim(),b=$('#ab').value.trim();if(!t){toast('Add a title');return}
+try{const f=await getJson('data/announcements.json');f.data.push({id:Date.now(),emoji:aem,title:t,body:b,ts:Date.now()});await putJson('data/announcements.json',f.data,f.sha,'Announcement');toast('Published ✓');announceView()}catch(e){toast(e.message)}}
+async function delAnn(id){try{const f=await getJson('data/announcements.json');await putJson('data/announcements.json',f.data.filter(a=>a.id!=id),f.sha,'Remove announcement');announceView()}catch(e){toast(e.message)}}
+async function inboxView(){const m=$('#m');if(!fb()){m.innerHTML='<div class=c>Set the Firebase URL in Setup first.</div>';return}
+m.innerHTML='Loading...';let d={};try{d=(await fget('subs','?orderBy=%22%24key%22&limitToLast=100'))||{}}catch(e){m.innerHTML='<div class=c>Could not load: '+esc(e.message)+'</div>';return}
+const hid=JSON.parse(localStorage.hidden||'[]');const arr=Object.entries(d).filter(([k])=>!hid.includes(k)).sort((a,b)=>b[1].ts-a[1].ts);
+m.innerHTML=`<div class=c><b>${arr.length}</b> hosts submitted by users</div>`+arr.map(([k,x])=>`<div class=c><b>${esc(x.host)}</b><br><small>${esc(x.carrier||'?')} · by ${esc(x.n||'User')} · ${ago(x.ts)}</small>${x.note?`<br>${esc(x.note)}`:''}<div class=row><button class="b g" data-t="${esc(x.host)}" onclick="copyText(this.dataset.t)">📋 Copy</button><button class="b g" onclick="testSub('${esc(x.host)}',this)">📶 Test</button><button class=b onclick="addExtra('${esc(x.host)}','${k}')">➕ Add to scan</button><button class="b r" onclick="hideSub('${k}')">Dismiss</button></div></div>`).join('')}
+function hideSub(k){const h=JSON.parse(localStorage.hidden||'[]');h.push(k);localStorage.hidden=JSON.stringify(h);inboxView()}
+async function testSub(h,btn){btn.disabled=true;try{const r=await simTest([h]);toast(r.results[0].ok?(r.control_ok?'Connects (you have data)':'✅ Connects at no balance'):'❌ Failed')}catch(e){toast(e.message)}btn.disabled=false}
+async function addExtra(h,k){try{const f=await getJson('data/extra_hosts.json');if(!f.data.includes(h))f.data.push(h);await putJson('data/extra_hosts.json',f.data,f.sha,'Add user host');toast('Added. The scan will test it ✓');hideSub(k)}catch(e){toast(e.message)}}
+function gitForm(){const c=cfg();return `<input id=a value="${esc(c.repo)}" placeholder="owner/repo"><input id=t type=password value="${esc(c.tok)}" placeholder="GitHub token (repo + workflow)"><button class="b g" onclick="localStorage.repo=$('#a').value.trim();localStorage.tok=$('#t').value.trim();toast('Saved ✓');go()">Save GitHub login</button>`}
+async function setupView(){const m=$('#m');if(!window.cfgLoaded){await loadCfg();window.cfgLoaded=1}const s=CFG.socials||{},sp=CFG.support||{};
+m.innerHTML=`<div class=c><b>💬 Community</b></div><input id=sfb placeholder="Firebase Realtime Database URL" value="${esc(CFG.fb||'')}"><button class="b g" onclick=genKey()>🔑 Generate admin key (${CFG.pub?'published':'not set'}${localStorage.priv?', on this phone':''})</button>
+<div class=c><b>🛟 Support</b></div><input id=swa placeholder="WhatsApp number e.g. +263 77 000 0000" value="${esc(sp.whatsapp||'')}"><input id=sem placeholder="Support email" value="${esc(sp.email||'')}">
+<div class=c><b>🔗 Social links</b></div>${Object.keys(SOC).map(k=>`<div style="display:flex;align-items:center;gap:8px"><img src="${socIcon(k)}" width=28 height=28><input id="so_${k}" placeholder="${SOC[k][0]} link" value="${esc(s[k]||'')}"></div>`).join('')}
+<div class=c><b>❓ FAQ</b><br><small>One per line: question | answer</small></div><textarea id=sfq>${esc((CFG.faq||[]).map(f=>f.q+' | '+f.a).join('\n'))}</textarea>
+<button class=b onclick=saveCfg()>💾 Save settings</button><div class=c><b>GitHub login</b></div>${gitForm()}`}
+async function genKey(){try{const kp=await crypto.subtle.generateKey({name:'ECDSA',namedCurve:'P-256'},true,['sign','verify']);localStorage.priv=JSON.stringify(await crypto.subtle.exportKey('jwk',kp.privateKey));CFG.pub=await crypto.subtle.exportKey('jwk',kp.publicKey);toast('Key created. Tap Save settings to publish it.')}catch(e){toast(e.message)}}
+async function saveCfg(){try{const socials={};Object.keys(SOC).forEach(k=>{const v=$('#so_'+k).value.trim();if(v)socials[k]=v});
+const faq=$('#sfq').value.split('\n').map(l=>l.split('|')).filter(p=>p.length>1&&p[0].trim()).map(p=>({q:p[0].trim(),a:p.slice(1).join('|').trim()}));
+const n={fb:$('#sfb').value.trim(),pub:CFG.pub||null,socials,support:{whatsapp:$('#swa').value.trim(),email:$('#sem').value.trim()},faq};
+const f=await getJson('data/config.json');await putJson('data/config.json',n,f.sha,'Update config');CFG=n;localStorage.cfgc=JSON.stringify(n);toast('Saved ✓')}catch(e){toast('Failed: '+e.message)}}
+function go(){stopChat();({Pending:pendingView,Inbox:inboxView,Finder:finderView,Announce:announceView,Chat:()=>chatView(true),Setup:setupView})[cur]()}
 nav();go();</script></body></html>

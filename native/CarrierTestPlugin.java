@@ -1,5 +1,7 @@
 package com.snihunter.app;
 
+import android.content.ClipData;
+import android.content.ClipboardManager;
 import android.content.Context;
 import android.net.ConnectivityManager;
 import android.net.Network;
@@ -45,6 +47,16 @@ public class CarrierTestPlugin extends Plugin {
         o.put("mccmnc", tm.getNetworkOperator());
         o.put("country", tm.getNetworkCountryIso());
         call.resolve(o);
+    }
+
+    @PluginMethod
+    public void copy(final PluginCall call) {
+        final String text = call.getString("text", "");
+        getActivity().runOnUiThread(() -> {
+            ClipboardManager cm = (ClipboardManager) getContext().getSystemService(Context.CLIPBOARD_SERVICE);
+            cm.setPrimaryClip(ClipData.newPlainText("SNIHunter", text));
+            call.resolve();
+        });
     }
 
     @PluginMethod

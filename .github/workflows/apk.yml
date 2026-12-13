@@ -25,6 +25,10 @@ jobs:
           mkdir -p $DIR
           for f in CarrierTestPlugin MainActivity; do sed "s/^package .*/package $PKG;/" ../native/$f.java > $DIR/$f.java; done
           sed -i 's#</manifest>#    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />\n    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE" />\n</manifest>#' android/app/src/main/AndroidManifest.xml
+          if [ -f resources/icon.png ]; then
+            cp resources/icon.png www/logo.png
+            npx --yes @capacitor/assets generate --android --iconBackgroundColor '#0b1326' --iconBackgroundColorDark '#0b1326' --splashBackgroundColor '#0b1326' --splashBackgroundColorDark '#0b1326' || echo "icon generation failed"
+          fi
           npx cap sync android
           cd android && chmod +x gradlew && ./gradlew assembleDebug
       - uses: actions/upload-artifact@v4
