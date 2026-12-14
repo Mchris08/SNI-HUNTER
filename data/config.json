@@ -1,6 +1,15 @@
 {
- "fb": "",
- "pub": null,
+ "fb": "https://sni-hunter-32617-default-rtdb.firebaseio.com/",
+ "pub": {
+  "crv": "P-256",
+  "ext": true,
+  "key_ops": [
+   "verify"
+  ],
+  "kty": "EC",
+  "x": "6a0e_VgJLTJlZbF0F7__GTdJP2pEqWqnIz9YXveitlY",
+  "y": "YEEFK6eNr3hHrrUCfQNhPSZqK6enbvrFZ2LLz_w7q5Q"
+ },
  "socials": {
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SWEd60eBk3ORS6p1J"
  },
