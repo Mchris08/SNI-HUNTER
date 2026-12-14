@@ -37,6 +37,13 @@ details{background:var(--card);border:1px solid var(--line);border-radius:14px;p
 .msg small{color:var(--mut);font-size:10px}.msg .nm{display:block;font-size:11px;color:#7dd3fc;font-weight:700}
 .msg.adm{max-width:92%;background:linear-gradient(135deg,#3b2a05,#5a3b00);border:1px solid #f5b301;box-shadow:0 0 14px #f5b30144}
 .adminTag{display:inline-block;background:linear-gradient(90deg,#f5b301,#ff8a00);color:#2a1a00;font-weight:900;font-size:11px;letter-spacing:1.5px;padding:2px 10px;border-radius:20px;margin-bottom:4px}
+
+.quote{border-left:3px solid #7dd3fc;background:#0b132699;padding:4px 8px;border-radius:6px;margin:4px 0;font-size:12px;color:#b8c7e6}
+.quote b{display:block;font-size:11px;color:#7dd3fc}
+.msg.flash{outline:2px solid #22c55e}
+#msgs{padding-bottom:70px}
+#rbar{display:none;position:fixed;left:0;right:0;bottom:114px;z-index:5;align-items:center;gap:8px;padding:8px 14px;background:#12213f;border-top:2px solid var(--g1);font-size:12px;color:#cfe0ff}
+#rbar button{border:0;background:#1b2a4a;color:#fff;border-radius:50%;width:28px;height:28px}
 </style></head><body>
 <header><img class=logo src=logo.png onerror="this.remove()">SNIHunter Admin <small>v4.1</small></header><nav id=nav></nav><main id=m></main><script>
 const $=s=>document.querySelector(s);
@@ -74,19 +81,27 @@ async function fpost(path,obj){const r=await fetch(fb()+'/'+path+'.json',{method
 const b64=b=>btoa(String.fromCharCode(...new Uint8Array(b)));const unb64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
 async function verifyMsg(m){try{if(!m.a||!m.sig||!CFG.pub)return false;const k=await crypto.subtle.importKey('jwk',CFG.pub,{name:'ECDSA',namedCurve:'P-256'},false,['verify']);return await crypto.subtle.verify({name:'ECDSA',hash:'SHA-256'},k,unb64(m.sig),new TextEncoder().encode(m.n+'|'+m.t+'|'+m.ts))}catch(e){return false}}
 async function signMsg(o){const jwk=JSON.parse(localStorage.priv||'null');if(!jwk)throw new Error('Generate the admin key in Setup first');const k=await crypto.subtle.importKey('jwk',jwk,{name:'ECDSA',namedCurve:'P-256'},false,['sign']);return b64(await crypto.subtle.sign({name:'ECDSA',hash:'SHA-256'},k,new TextEncoder().encode(o.n+'|'+o.t+'|'+o.ts)))}
-function bubble(x,adm){const me=!adm&&x.u==UID;const nm=/admin/i.test(x.n||'')?'user':x.n;
-return `<div class="msg ${adm?'adm':''} ${me?'me':''}">${adm?'<span class=adminTag>🛡️ ADMIN</span>':`<span class=nm>${esc(nm)}</span>`}<div>${esc(x.t)}</div><small>${new Date(x.ts).toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'})}</small></div>`}
+window.CM={};window.CV={};let replyTo=null;
+function dispName(x,adm){return adm?'ADMIN':(/admin/i.test(x.n||'')?'user':(x.n||'user'))}
+function showRbar(){const b=$('#rbar');if(!b)return;if(!replyTo){b.style.display='none';return}b.style.display='flex';b.innerHTML=`<div style="flex:1;overflow:hidden;white-space:nowrap;text-overflow:ellipsis">↩ Replying to <b>${esc(replyTo.n)}</b>: ${esc(replyTo.t)}</div><button onclick="replyTo=null;showRbar()">✕</button>`}
+function setReply(k){const x=CM[k];if(!x)return;replyTo={k,n:dispName(x,CV[k]),t:String(x.t||'').slice(0,90)};showRbar();const i=$('#ci2');i&&i.focus()}
+function jumpTo(k){const el=document.getElementById('m_'+k);if(el){el.scrollIntoView({block:'center'});el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),1500)}else toast('That message is older than the last 80')}
+function bubble(x,adm,k){const me=!adm&&x.u==UID;let q='';
+if(x.r&&x.r.k){const o=CM[x.r.k];const nm=o?dispName(o,CV[x.r.k]):dispName({n:x.r.n},false);const tx=o?o.t:x.r.t;q=`<div class=quote onclick="event.stopPropagation();jumpTo('${esc(x.r.k)}')"><b>↩ ${esc(nm)}</b>${esc(String(tx||'').slice(0,90))}</div>`}
+return `<div id="m_${esc(k)}" class="msg ${adm?'adm':''} ${me?'me':''}" onclick="setReply('${esc(k)}')">${adm?'<span class=adminTag>🛡️ ADMIN</span>':`<span class=nm>${esc(dispName(x,false))}</span>`}${q}<div>${esc(x.t)}</div><small>${new Date(x.ts).toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'})} · tap to reply</small></div>`}
 let chatTimer=null;function stopChat(){clearInterval(chatTimer);chatTimer=null}
-async function chatView(admin){stopChat();const m=$('#m');
+async function chatView(admin){stopChat();replyTo=null;const m=$('#m');
 if(!fb()){m.innerHTML='<div class=c>Chat is not set up yet. The admin needs to add the Firebase URL in Setup.</div>';return}
 if(!admin&&!localStorage.nick){m.innerHTML=`<div class=c><b>Choose a nickname</b><br><small>Everyone in the chat will see it.</small></div><input id=nk maxlength=20 placeholder="Nickname"><button class=b onclick="localStorage.nick=($('#nk').value.trim()||'User'+Math.floor(Math.random()*999)).replace(/admin/ig,'user');chatView(false)">Join chat</button>`;return}
-m.innerHTML=`<div id=msgs></div><div class=cbar><input id=ci2 maxlength=500 placeholder="Message..." onkeydown="if(event.key=='Enter')sendChat(${admin})"><button onclick="sendChat(${admin})">➤</button></div>`;
-const load=async()=>{if(cur!='Chat'){stopChat();return}try{const d=(await fget('chat','?orderBy=%22%24key%22&limitToLast=80'))||{};const arr=Object.values(d).sort((a,b)=>a.ts-b.ts);
-const html=[];for(const x of arr)html.push(bubble(x,await verifyMsg(x)));const box=$('#msgs');if(!box)return;
+m.innerHTML=`<div id=msgs></div><div id=rbar></div><div class=cbar><input id=ci2 maxlength=500 placeholder="Message..." onkeydown="if(event.key=='Enter')sendChat(${admin})"><button onclick="sendChat(${admin})">➤</button></div>`;
+const load=async()=>{if(cur!='Chat'){stopChat();return}try{const d=(await fget('chat','?orderBy=%22%24key%22&limitToLast=80'))||{};const arr=Object.entries(d).sort((a,b)=>a[1].ts-b[1].ts);
+for(const [k,x] of arr){CM[k]=x;CV[k]=await verifyMsg(x)}
+const html=arr.map(([k,x])=>bubble(x,CV[k],k));const box=$('#msgs');if(!box)return;
 const stick=!box.dataset.i||box.scrollHeight-box.scrollTop-box.clientHeight<90;box.innerHTML=html.join('')||'<div class=c>No messages yet. Say hi 👋</div>';box.dataset.i=1;if(stick)box.scrollTop=box.scrollHeight}catch(e){}};
 await load();chatTimer=setInterval(load,4000)}
 async function sendChat(admin){const t=$('#ci2').value.trim();if(!t)return;const ts=Date.now();let o;
 try{if(admin){o={n:'ADMIN',t,ts,a:1,u:'admin'};o.sig=await signMsg(o)}else o={n:(localStorage.nick||'User').slice(0,24),t,ts,u:UID};
+if(replyTo)o.r={k:replyTo.k,n:replyTo.n,t:replyTo.t};
 await fpost('chat',o);$('#ci2').value='';chatView(admin)}catch(e){toast('Send failed: '+e.message)}}
 const NOISE=['google','gstatic','facebook','twitter','linkedin','youtube','instagram','wordpress','wp.com','w3.org','schema.org','cloudflare','doubleclick','gravatar','jquery','bootstrapcdn','apple.com','microsoft','bit.ly','amazonaws','yahoo'];
 const BADEXT=['png','jpg','jpeg','gif','svg','css','js','html','php','webp','json','xml','map','ico','woff','woff2'];
