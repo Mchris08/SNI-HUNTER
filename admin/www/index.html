@@ -44,6 +44,15 @@ details{background:var(--card);border:1px solid var(--line);border-radius:14px;p
 #msgs{padding-bottom:70px}
 #rbar{display:none;position:fixed;left:0;right:0;bottom:114px;z-index:5;align-items:center;gap:8px;padding:8px 14px;background:#12213f;border-top:2px solid var(--g1);font-size:12px;color:#cfe0ff}
 #rbar button{border:0;background:#1b2a4a;color:#fff;border-radius:50%;width:28px;height:28px}
+
+.gd{position:fixed;inset:0;z-index:50;background:radial-gradient(circle at 50% 0%,#0f2a4a,#070b14 60%);display:flex;flex-direction:column;padding:18px 20px 20px}
+.gd .top{display:flex;justify-content:space-between;align-items:center;color:var(--mut);font-size:12px}
+.gd .top button{background:none;border:0;color:var(--mut);font-size:13px;padding:6px}
+.gd .body{flex:1;overflow:auto;display:flex;flex-direction:column;justify-content:center}
+.gd h2{margin:8px 0 6px;font-size:23px}.gd .em{font-size:42px}.gd p{color:#b8c7e6;line-height:1.5;margin:4px 0}
+.dots{display:flex;gap:6px;justify-content:center;margin:12px 0}.dots i{width:8px;height:8px;border-radius:8px;background:#1f2d4d;transition:.2s}.dots i.on{width:22px;background:var(--g1)}
+.mk{pointer-events:none;background:#0b1326;border:1px solid var(--line);border-radius:18px;padding:12px;margin:12px 0;box-shadow:0 10px 30px #0009;font-size:13px}
+.mk .msg{max-width:90%}.gd .nv{display:flex;gap:10px}.gd .nv button{flex:1}
 </style></head><body>
 <header><img class=logo src=logo.png onerror="this.remove()">SNIHunter Admin <small>v4.1</small></header><nav id=nav></nav><main id=m></main><script>
 const $=s=>document.querySelector(s);
@@ -123,9 +132,10 @@ let list;const days=+(localStorage.fresh||180);
 if(reuse&&localStorage.cand){list=JSON.parse(localStorage.cand)}else{
 say('Collecting candidates...');const doms=new Set();
 try{(await gh('data/known_zr.json')).forEach(d=>doms.add(d))}catch(e){}
+try{(await gh('data/web_candidates.json')).domains.slice(0,60).forEach(d=>doms.add(d))}catch(e){}
 const pages=await loadPages();for(const pg of pages){(await pageDomains(pg)).forEach(d=>doms.add(d))}
 ($('#fd').value||'').split(',').map(x=>x.trim().toLowerCase()).filter(Boolean).forEach(d=>doms.add(d));
-const dl=[...doms].slice(0,60);if(!dl.length){say('No candidate domains found. Type domains above.');return}
+const dl=[...doms].slice(0,90);if(!dl.length){say('No candidate domains found. Type domains above.');return}
 const cand=new Set(),cut=days?Date.now()-days*864e5:0;
 for(let i=0;i<dl.length;i+=5){say(`Finding recent subdomains ${i}/${dl.length}...`);const grp=dl.slice(i,i+5);const res=await Promise.all(grp.map(crt));
 grp.forEach((d,k)=>{cand.add(d);res[k].filter(s=>(certDate[s]||0)>=cut).sort((a,b)=>(certDate[b]||0)-(certDate[a]||0)).slice(0,25).forEach(s=>cand.add(s));PFX.forEach(p=>cand.add(p+'.'+d))})}
@@ -147,7 +157,8 @@ async function ipHunt(){const o=$('#io'),say=t=>o.innerHTML=`<div class=c>${esc(
 try{let car='';try{car=(await P().info()).carrier||''}catch(e){}
 let seeds=$('#ips').value;localStorage.ips=seeds;try{(await gh('data/ip_hosts.json')).forEach(x=>seeds+=' '+x.ip)}catch(e){}
 const span=+$('#ipspan').value,ports=$('#ipports').value.split(',').map(Number);
-const list=ipList(seeds,span).slice(0,+localStorage.ipcap||768);
+let exact=[];try{exact=(await gh('data/web_candidates.json')).ips||[]}catch(e){}
+const list=[...new Set([...exact,...ipList(seeds,span)])].slice(0,+localStorage.ipcap||768);
 if(!list.length){say('Enter an IP like 108.181.30.12 or a range like 108.181.30.0/24');return}
 const open={};
 for(const p of ports){const r=await simTest(list,(i,n)=>say(`${car}: scanning port ${p}, ${i}/${n}...`),'tcp',p);r.results.forEach(x=>{if(x.ok)(open[x.host]=open[x.host]||[]).push(p)})}

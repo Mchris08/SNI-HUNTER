@@ -44,6 +44,15 @@ details{background:var(--card);border:1px solid var(--line);border-radius:14px;p
 #msgs{padding-bottom:70px}
 #rbar{display:none;position:fixed;left:0;right:0;bottom:114px;z-index:5;align-items:center;gap:8px;padding:8px 14px;background:#12213f;border-top:2px solid var(--g1);font-size:12px;color:#cfe0ff}
 #rbar button{border:0;background:#1b2a4a;color:#fff;border-radius:50%;width:28px;height:28px}
+
+.gd{position:fixed;inset:0;z-index:50;background:radial-gradient(circle at 50% 0%,#0f2a4a,#070b14 60%);display:flex;flex-direction:column;padding:18px 20px 20px}
+.gd .top{display:flex;justify-content:space-between;align-items:center;color:var(--mut);font-size:12px}
+.gd .top button{background:none;border:0;color:var(--mut);font-size:13px;padding:6px}
+.gd .body{flex:1;overflow:auto;display:flex;flex-direction:column;justify-content:center}
+.gd h2{margin:8px 0 6px;font-size:23px}.gd .em{font-size:42px}.gd p{color:#b8c7e6;line-height:1.5;margin:4px 0}
+.dots{display:flex;gap:6px;justify-content:center;margin:12px 0}.dots i{width:8px;height:8px;border-radius:8px;background:#1f2d4d;transition:.2s}.dots i.on{width:22px;background:var(--g1)}
+.mk{pointer-events:none;background:#0b1326;border:1px solid var(--line);border-radius:18px;padding:12px;margin:12px 0;box-shadow:0 10px 30px #0009;font-size:13px}
+.mk .msg{max-width:90%}.gd .nv{display:flex;gap:10px}.gd .nv button{flex:1}
 </style></head><body>
 <header><img class=logo src=logo.png onerror="this.remove()">SNIHunter <small>v4.1</small></header><nav id=nav></nav><main id=m></main><script>
 const $=s=>document.querySelector(s);
@@ -123,9 +132,10 @@ let list;const days=+(localStorage.fresh||180);
 if(reuse&&localStorage.cand){list=JSON.parse(localStorage.cand)}else{
 say('Collecting candidates...');const doms=new Set();
 try{(await gh('data/known_zr.json')).forEach(d=>doms.add(d))}catch(e){}
+try{(await gh('data/web_candidates.json')).domains.slice(0,60).forEach(d=>doms.add(d))}catch(e){}
 const pages=await loadPages();for(const pg of pages){(await pageDomains(pg)).forEach(d=>doms.add(d))}
 ($('#fd').value||'').split(',').map(x=>x.trim().toLowerCase()).filter(Boolean).forEach(d=>doms.add(d));
-const dl=[...doms].slice(0,60);if(!dl.length){say('No candidate domains found. Type domains above.');return}
+const dl=[...doms].slice(0,90);if(!dl.length){say('No candidate domains found. Type domains above.');return}
 const cand=new Set(),cut=days?Date.now()-days*864e5:0;
 for(let i=0;i<dl.length;i+=5){say(`Finding recent subdomains ${i}/${dl.length}...`);const grp=dl.slice(i,i+5);const res=await Promise.all(grp.map(crt));
 grp.forEach((d,k)=>{cand.add(d);res[k].filter(s=>(certDate[s]||0)>=cut).sort((a,b)=>(certDate[b]||0)-(certDate[a]||0)).slice(0,25).forEach(s=>cand.add(s));PFX.forEach(p=>cand.add(p+'.'+d))})}
@@ -147,7 +157,8 @@ async function ipHunt(){const o=$('#io'),say=t=>o.innerHTML=`<div class=c>${esc(
 try{let car='';try{car=(await P().info()).carrier||''}catch(e){}
 let seeds=$('#ips').value;localStorage.ips=seeds;try{(await gh('data/ip_hosts.json')).forEach(x=>seeds+=' '+x.ip)}catch(e){}
 const span=+$('#ipspan').value,ports=$('#ipports').value.split(',').map(Number);
-const list=ipList(seeds,span).slice(0,+localStorage.ipcap||768);
+let exact=[];try{exact=(await gh('data/web_candidates.json')).ips||[]}catch(e){}
+const list=[...new Set([...exact,...ipList(seeds,span)])].slice(0,+localStorage.ipcap||768);
 if(!list.length){say('Enter an IP like 108.181.30.12 or a range like 108.181.30.0/24');return}
 const open={};
 for(const p of ports){const r=await simTest(list,(i,n)=>say(`${car}: scanning port ${p}, ${i}/${n}...`),'tcp',p);r.results.forEach(x=>{if(x.ok)(open[x.host]=open[x.host]||[]).push(p)})}
@@ -226,11 +237,26 @@ async function submitHost(){const host=$('#sh').value.trim().toLowerCase(),car=$
 try{if(fb()){await fpost('subs',{host,carrier:car,note:note.slice(0,200),n:localStorage.nick||'User',u:UID,ts:Date.now()});toast('Sent to admin ✓');msub='Menu';moreView()}
 else{const wa=((CFG.support||{}).whatsapp||'').replace(/[^0-9]/g,'');if(!wa){toast('Submissions are not set up yet');return}openUrl(`https://wa.me/${wa}?text=${encodeURIComponent('Host: '+host+'\nCarrier: '+car+'\n'+note)}`)}}catch(e){toast('Failed: '+e.message)}}
 function moreView(){const m=$('#m');
-if(msub=='Menu'){m.innerHTML=[['Submit','➕ Submit a working host'],['FAQ','❓ FAQ'],['Support','🛟 Support & social'],['Settings','⚙️ Settings']].map(([k,l])=>`<div class=c onclick="msub='${k}';moreView()" style="font-weight:700">${l}</div>`).join('');return}
+if(msub=='Guide'){msub='Menu';showGuide(0)}
+if(msub=='Menu'){m.innerHTML=[['Guide','📖 How to use SNIHunter'],['Submit','➕ Submit a working host'],['FAQ','❓ FAQ'],['Support','🛟 Support & social'],['Settings','⚙️ Settings']].map(([k,l])=>`<div class=c onclick="msub='${k}';moreView()" style="font-weight:700">${l}</div>`).join('');return}
 const back=`<button class="b g" onclick="msub='Menu';moreView()">← Back</button>`;
 if(msub=='Submit'){m.innerHTML=back+`<div class=c><b>Found a working host?</b><br><small>Send it to the admin for checking. Tell us the carrier and what it worked on.</small></div><input id=sh placeholder="host e.g. example.co.zw"><input id=sc placeholder="Carrier (Econet, NetOne...)" value="${esc((window.sim&&sim.carrier)||'')}"><textarea id=sn placeholder="Note (optional)"></textarea><button class=b onclick=submitHost()>📤 Send host</button>`}
 if(msub=='FAQ'){const q=(CFG.faq&&CFG.faq.length)?CFG.faq:FAQ0;m.innerHTML=back+q.map(f=>`<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('')}
 if(msub=='Support'){m.innerHTML=back+`<div class=c><b>Support</b></div>${supportHTML()}<div class=c><b>Follow us</b></div><div class=c>${socialsHTML()}</div>`}
 if(msub=='Settings'){const c=cfg();m.innerHTML=back+`<input id=a value="${esc(c.repo)}" placeholder="owner/repo"><input id=t value="${esc(c.tok)}" placeholder="GitHub token (only if repo is private)"><input id=nn value="${esc(localStorage.nick||'')}" placeholder="Chat nickname"><button class=b onclick="localStorage.repo=$('#a').value.trim();localStorage.tok=$('#t').value.trim();if($('#nn').value.trim())localStorage.nick=$('#nn').value.trim().replace(/admin/ig,'user');toast('Saved ✓');msub='Menu';moreView()">Save</button>`}}
+let gi=0;
+const GD=[
+{e:'👋',t:'Welcome to SNIHunter',d:'Find, test and share working SNI hosts and zero-rated sites for your own SIM. This quick tour takes about a minute.',m:`<div class=mk style="text-align:center"><img src=logo.png onerror="this.remove()" style="width:60px;border-radius:16px"><div style="font-weight:800;font-size:17px;margin-top:6px">SNIHunter</div><small class=mut>🌐 Hosts · 🧰 Tools · 💬 Chat</small></div>`},
+{e:'🌐',t:'Browse fresh hosts',d:'The Hosts tab lists hosts found by the daily scan. The circle is a score out of 100, and 🆕 NEW marks hosts that appeared in the last 7 days. Tap Copy to copy a host.',m:`<div class=mk><b>api.example.co.zw</b><span class=s style="color:#4ade80;width:36px;height:36px;font-size:11px">92</span><br><small class=mut>ZW · 48 ms · TLSv1.3</small><br><span class=t style="background:#7c2d12">🆕 NEW</span><span class=t>VLESS + TLS</span><div class=row><button class=b>📋 Copy</button><button class="b g">📶 Test on SIM</button></div></div>`},
+{e:'📶',t:'Test on your SIM',d:'The scan only shows a host is alive. Only your SIM can show whether it is free. For a real zero-rating test, turn off your data bundle and airtime first. The app checks with a control site and warns you if you still have data. "With data" mode checks whether a host works for tunnelling.',m:`<div class=mk><small class=mut>Balance mode</small><div style="background:#101a30;border-radius:10px;padding:8px;margin:4px 0">No balance (zero-rating test)</div><span class=t style="background:#14532d">SIM Econet: zero-rated 120ms tls</span><span class=t style="background:#7f1d1d">SIM NetOne: failed</span></div>`},
+{e:'🔎',t:'Auto-find with Tools',d:'In Tools, Auto-find reads recent web pages, finds subdomains and tests them on your SIM. The IP hunt scans addresses next to a known IP, such as 108.181.30.12. Run it once on each SIM, then switch mobile data to your other SIM and tap the button to compare.',m:`<div class=mk><b>Econet: 4 connected of 52 tested</b><br><small class=mut>Valid zero-rating result</small><br><span class=t style="background:#14532d">Econet ✔</span><span class=t style="background:#3a1d1d">NetOne ✖</span><span class=t>port 443</span><span class=t style="background:#14532d">TLS ✔ tunnel candidate</span></div>`},
+{e:'🧾',t:'Payloads in one tap',d:'Tap Payload on any host, or open Tools > Payload and type one. Each style has its own Copy button, so you can paste it straight into your tunnelling app.',m:`<div class=mk><b>ws_upgrade</b><code>GET / HTTP/1.1[crlf]Host: api.example.co.zw[crlf]Upgrade: websocket[crlf][crlf]</code><div class=row><button class=b>📋 Copy</button></div></div>`},
+{e:'💬',t:'Chat and share hosts',d:'Talk to other users in Chat and tap any message to reply to it. Messages from the admin carry a gold ADMIN badge. Found a working host? Send it from More > Submit a working host and the admin will check it.',m:`<div class=mk><div class=msg><span class=nm>Tendai</span>Econet works for api.example.co.zw 👍<br><small>10:42</small></div><div class="msg adm"><span class=adminTag>🛡️ ADMIN</span><div class=quote><b>↩ Tendai</b>Econet works for api...</div>Thanks! Added it to the scan.<br><small>10:45</small></div></div>`},
+{e:'📣',t:'Follow us to stay updated',d:'New working hosts, fixes and tips are shared with our community first. Follow our channels, join the chat and keep the app updated so you never miss a working host.',m:'<div class=mk style="pointer-events:auto"><b>Our channels</b><div style="margin:8px 0">'+'${socialsHTML()}'+'</div>${supportHTML()}</div>'}];
+function showGuide(i){gi=i||0;let g=$('#guide');if(!g){g=document.createElement('div');g.id='guide';g.className='gd';document.body.appendChild(g);let x0=0;g.addEventListener('touchstart',e=>x0=e.touches[0].clientX);g.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-x0;if(dx<-60)guideNext();else if(dx>60&&gi>0){gi--;drawGuide()}})}drawGuide()}
+function drawGuide(){const g=$('#guide'),s=GD[gi],last=gi==GD.length-1;const m=s.m.replace('${socialsHTML()}',socialsHTML()).replace('${supportHTML()}',supportHTML());
+g.innerHTML=`<div class=top><span>${gi+1} / ${GD.length}</span><button onclick=closeGuide()>Skip</button></div><div class=body><div class=em>${s.e}</div><h2>${s.t}</h2><p>${s.d}</p>${m}</div><div class=dots>${GD.map((_,k)=>`<i class="${k==gi?'on':''}"></i>`).join('')}</div><div class=nv>${gi>0?'<button class="b g" onclick="gi--;drawGuide()">Back</button>':''}<button class=b onclick=guideNext()>${last?'Get started 🚀':'Next →'}</button></div>`}
+function guideNext(){if(gi>=GD.length-1)closeGuide();else{gi++;drawGuide()}}
+function closeGuide(){localStorage.guideDone=1;const g=$('#guide');g&&g.remove()}
 function go(){stopChat();({Home:homeView,Hosts:hostsView,Tools:toolsView,Chat:()=>chatView(false),More:moreView})[cur]()}
-loadCfg();nav();go();</script></body></html>
+loadCfg().then(()=>{if($('#guide'))drawGuide()});nav();go();if(!localStorage.guideDone)showGuide(0);</script></body></html>

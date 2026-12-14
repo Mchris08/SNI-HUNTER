@@ -4,7 +4,7 @@ on:
     - cron: "0 1 * * *"
   workflow_dispatch:
   push:
-    paths: ["server/**", "data/approved.json", "data/rejected.json", "data/zero_rated.json", "data/discovery_pages.json", "data/extra_hosts.json", "data/known_zr.json"]
+    paths: ["server/**", "data/approved.json", "data/rejected.json", "data/zero_rated.json", "data/discovery_pages.json", "data/extra_hosts.json", "data/known_zr.json", "data/web_queries.json"]
 permissions:
   contents: write
 concurrency:
@@ -19,12 +19,15 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install httpx
-      - run: python server/job.py
+      - name: Scan
+        run: python server/job.py
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Commit results
         run: |
           git config user.name "snihunter-bot"
           git config user.email "bot@users.noreply.github.com"
-          mkdir -p /tmp/out && cp data/hosts.json data/pending.json data/state.json /tmp/out/
+          mkdir -p /tmp/out && cp data/hosts.json data/pending.json data/state.json data/web_candidates.json /tmp/out/
           for i in 1 2 3 4 5; do
             git fetch origin main
             git reset --hard origin/main

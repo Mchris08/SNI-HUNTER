@@ -1,0 +1,100 @@
+import asyncio, re, ipaddress, os
+from urllib.parse import quote, urlparse, parse_qs, unquote
+import httpx
+UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120 Safari/537.36"}
+DOM = re.compile(r"(?<![@\w.-])((?:[a-z0-9-]{1,63}\.)+[a-z]{2,10})(?![\w-])", re.I)
+IP4 = re.compile(r"(?<![\d.])(?:(?:25[0-5]|2[0-4]\d|1?\d?\d)\.){3}(?:25[0-5]|2[0-4]\d|1?\d?\d)(?![\d.])")
+KEY = re.compile(r"zero[- ]?rat|free (?:access|browsing|data)|data[- ]free|bug ?host|\bsni\b|netone|econet|telecel|payload|v2ray|vless|trojan|stunnel", re.I)
+NOISE = ("google", "gstatic", "facebook", "twitter", "linkedin", "youtube", "instagram", "wordpress", "wp.com", "w3.org", "schema.org",
+         "cloudflare", "doubleclick", "gravatar", "jquery", "bootstrapcdn", "apple.com", "microsoft", "bit.ly", "amazonaws", "yahoo",
+         "github", "githubusercontent", "duckduckgo", "reddit", "t.me", "telegram", "example.", "localhost", "mozilla", "wikipedia", "medium.com")
+BADEXT = {"png", "jpg", "jpeg", "gif", "svg", "css", "js", "html", "php", "webp", "json", "xml", "map", "ico", "woff", "woff2", "txt", "md", "py", "yml", "yaml", "sh", "conf", "ovpn", "zip", "apk"}
+SKIPIP = {"8.8.8.8", "8.8.4.4", "1.1.1.1", "1.0.0.1", "9.9.9.9", "208.67.222.222", "208.67.220.220"}
+
+def good_ip(s):
+    try:
+        ip = ipaddress.ip_address(s)
+    except ValueError:
+        return False
+    return ip.version == 4 and ip.is_global and not ip.is_multicast and s not in SKIPIP and not s.endswith(".0") and not s.endswith(".255")
+
+def extract(text, whole=False, own=""):
+    wins = [text] if whole else [text[max(0, m.start() - 300): m.end() + 300] for m in KEY.finditer(text)]
+    doms, ips = set(), set()
+    for w in wins:
+        for d in DOM.findall(w):
+            d = d.lower().strip(".")
+            if (own and d.endswith(own)) or any(n in d for n in NOISE) or d.split(".")[-1] in BADEXT or len(d) > 80:
+                continue
+            doms.add(d)
+        for ip in IP4.findall(w):
+            if good_ip(ip):
+                ips.add(ip)
+    return doms, ips
+
+def ddg_links(html):
+    out = []
+    for h in re.findall(r'class="result__a"[^>]*href="([^"]+)"', html):
+        q = parse_qs(urlparse(h).query).get("uddg")
+        u = unquote(q[0]) if q else h
+        if u.startswith("http"):
+            out.append(u)
+    return out
+
+async def search_web(c, q):
+    try:
+        r = await c.post("https://html.duckduckgo.com/html/", data={"q": q, "df": "m"})
+        return ddg_links(r.text)[:8]
+    except Exception:
+        return []
+
+async def search_github(c, q, tok):
+    if not tok:
+        return []
+    try:
+        r = await c.get("https://api.github.com/search/code", params={"q": q, "per_page": 6},
+                        headers={"Authorization": "Bearer " + tok, "Accept": "application/vnd.github+json"})
+        out = []
+        for it in r.json().get("items", []):
+            m = re.match(r"https://github.com/([^/]+)/([^/]+)/blob/([^/]+)/(.+)", it.get("html_url", ""))
+            if m:
+                out.append(("https://raw.githubusercontent.com/%s/%s/%s/%s" % m.groups(), True))
+        return out
+    except Exception:
+        return []
+
+async def fetch(c, url):
+    try:
+        r = await c.get(url)
+        if "text" in r.headers.get("content-type", "text") or "json" in r.headers.get("content-type", ""):
+            return r.text[:300000]
+    except Exception:
+        pass
+    return ""
+
+async def discover(cfg):
+    tok = os.environ.get("GH_TOKEN", "")
+    doms, ips, srcs = set(), set(), []
+    async with httpx.AsyncClient(timeout=25, follow_redirects=True, headers=UA) as c:
+        jobs = []
+        for q in cfg.get("web", [])[:8]:
+            for u in await search_web(c, q):
+                jobs.append((u, False))
+            await asyncio.sleep(2)
+        for q in cfg.get("github", [])[:6]:
+            jobs += await search_github(c, q, tok)
+            await asyncio.sleep(7)
+        seen = set()
+        for u, whole in jobs[:80]:
+            if u in seen:
+                continue
+            seen.add(u)
+            t = await fetch(c, u)
+            if not t:
+                continue
+            own = ".".join((urlparse(u).hostname or "").split(".")[-2:])
+            d, i = extract(t, whole, own)
+            if d or i:
+                srcs.append({"url": u, "domains": len(d), "ips": len(i)})
+            doms |= set(list(d)[:60]); ips |= set(list(i)[:40])
+    return {"domains": sorted(doms)[:300], "ips": sorted(ips)[:100], "sources": srcs}

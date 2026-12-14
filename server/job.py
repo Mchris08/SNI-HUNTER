@@ -4,6 +4,7 @@ import httpx
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import scanner
+import webdisc
 D = os.path.join(HERE, "..", "data")
 SLD = {"co", "ac", "org", "gov", "net", "com", "edu"}
 NOISE = ("google", "gstatic", "facebook", "twitter", "linkedin", "youtube", "instagram", "wordpress", "wp.com", "w3.org",
@@ -83,6 +84,20 @@ async def main():
             for s in [d] + (await scanner.subdomains(d, brute=False))[:60]:
                 add(s, pg.get("country", "GLOBAL"), pg.get("carriers", []), pg["url"], "discovered")
 
+    try:
+        wq = load("web_queries.json", {})
+        web = await webdisc.discover(wq)
+        for d in web["domains"]:
+            if await resolves(d):
+                add(d, "ZW" if d.endswith(".zw") else "GLOBAL", wq.get("carriers", []), "web", "web-discovered")
+        for ip in web["ips"]:
+            add(ip, "GLOBAL", wq.get("carriers", []), "web", "web-ip")
+        web["updated"] = now
+        save("web_candidates.json", web)
+        print("web discovery", len(web["domains"]), "domains", len(web["ips"]), "ips", len(web["sources"]), "sources")
+    except Exception as e:
+        print("web discovery failed", e)
+
     zmap = {}
     for z in load("zero_rated.json", []):
         zmap.setdefault(z["host"].lower(), set()).add(z.get("carrier", "") or "?")
@@ -113,7 +128,7 @@ async def main():
     for h, r in state.items():
         if not r.get("alive") or h in rejected:
             continue
-        if r["country"] == "ZW":
+        if r["country"] == "ZW" or r.get("origin") == "web-ip":
             (pub if h in approved else pend).append(r)
         else:
             pub.append(r)
