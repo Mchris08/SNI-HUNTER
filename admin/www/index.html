@@ -53,8 +53,15 @@ details{background:var(--card);border:1px solid var(--line);border-radius:14px;p
 .dots{display:flex;gap:6px;justify-content:center;margin:12px 0}.dots i{width:8px;height:8px;border-radius:8px;background:#1f2d4d;transition:.2s}.dots i.on{width:22px;background:var(--g1)}
 .mk{pointer-events:none;background:#0b1326;border:1px solid var(--line);border-radius:18px;padding:12px;margin:12px 0;box-shadow:0 10px 30px #0009;font-size:13px}
 .mk .msg{max-width:90%}.gd .nv{display:flex;gap:10px}.gd .nv button{flex:1}
+
+#annbar{position:sticky;z-index:4;display:none}
+.ab{display:flex;gap:10px;align-items:center;padding:10px 14px;background:linear-gradient(90deg,#3b2a05,#0b3d3a);border-bottom:1px solid #f5b30166;font-size:13px}
+.ab .em{font-size:22px}.ab .tx{flex:1;min-width:0}.ab b{display:block}
+.ab span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#d6e3ff}
+.ab button{background:none;border:0;color:#fff;font-size:16px;padding:4px 8px}
+body.hasann #msgs{height:calc(100vh - 262px)}
 </style></head><body>
-<header><img class=logo src=logo.png onerror="this.remove()">SNIHunter Admin <small>v4.1</small></header><nav id=nav></nav><main id=m></main><script>
+<header><img class=logo src=logo.png onerror="this.remove()">SNIHunter Admin <small>v4.1</small></header><div id=annbar></div><nav id=nav></nav><main id=m></main><script>
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const P=()=>window.Capacitor&&Capacitor.Plugins&&Capacitor.Plugins.CarrierTest;
