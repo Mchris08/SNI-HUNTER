@@ -38,7 +38,7 @@ details{background:var(--card);border:1px solid var(--line);border-radius:14px;p
 .msg.adm{max-width:92%;background:linear-gradient(135deg,#3b2a05,#5a3b00);border:1px solid #f5b301;box-shadow:0 0 14px #f5b30144}
 .adminTag{display:inline-block;background:linear-gradient(90deg,#f5b301,#ff8a00);color:#2a1a00;font-weight:900;font-size:11px;letter-spacing:1.5px;padding:2px 10px;border-radius:20px;margin-bottom:4px}
 </style></head><body>
-<header><img class=logo src=logo.png onerror="this.remove()">SNIHunter <small>v4.0</small></header><nav id=nav></nav><main id=m></main><script>
+<header><img class=logo src=logo.png onerror="this.remove()">SNIHunter <small>v4.1</small></header><nav id=nav></nav><main id=m></main><script>
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const P=()=>window.Capacitor&&Capacitor.Plugins&&Capacitor.Plugins.CarrierTest;
@@ -56,10 +56,10 @@ if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}
 async function loadCfg(){try{CFG=await gh('data/config.json');localStorage.cfgc=JSON.stringify(CFG)}catch(e){}return CFG}
 function nav(){const I={Home:'🏠',Hosts:'🌐',Tools:'🧰',Chat:'💬',More:'☰',Pending:'🕓',Finder:'🔎',Announce:'📢',Setup:'⚙️'};$('#nav').innerHTML=tabs.map(t=>`<button class="${t==cur?'on':''}" onclick="cur='${t}';nav();go()"><i>${I[t]||'•'}</i>${t}</button>`).join('')}
 function segBar(items,cur2,fn){return `<div class=seg>${items.map(x=>`<button class="${x==cur2?'on':''}" onclick="${fn}('${x}')">${x}</button>`).join('')}</div>`}
-async function simTest(hosts,prog,ov){const p=P();if(!p)throw new Error('Open the Android app to test on SIM');
-const mode=ov||localStorage.tm||'tls',timeout=+localStorage.tt||6000;
-const ctl=(await p.test({hosts:['example.com'],timeout,mode})).results[0];const out=[];
-for(let i=0;i<hosts.length;i+=40){prog&&prog(i,hosts.length);out.push(...(await p.test({hosts:hosts.slice(i,i+40),timeout,mode})).results)}
+async function simTest(hosts,prog,ov,port){const p=P();if(!p)throw new Error('Open the Android app to test on SIM');
+const mode=ov||localStorage.tm||'tls',timeout0=+localStorage.tt||6000,timeout=ov=='tcp'?Math.min(timeout0,3000):timeout0;
+const ctl=(await p.test({hosts:['example.com'],timeout,mode,port:port||443})).results[0];const out=[];
+for(let i=0;i<hosts.length;i+=40){prog&&prog(i,hosts.length);out.push(...(await p.test({hosts:hosts.slice(i,i+40),timeout,mode,port:port||443})).results)}
 return {control_ok:!!ctl.ok,results:out}}
 function testOpts(){const m=localStorage.tm||'tls',t=localStorage.tt||'6000',b=localStorage.tmode||'no-balance';
 return `<div class=c><small>Balance mode</small><select onchange="localStorage.tmode=this.value"><option value=no-balance ${b=='no-balance'?'selected':''}>No balance (zero-rating test)</option><option value=with-data ${b=='with-data'?'selected':''}>With data balance (tunnel test)</option></select><small>Test method</small><select onchange="localStorage.tm=this.value"><option value=tls ${m=='tls'?'selected':''}>TLS handshake (port 443)</option><option value=http ${m=='http'?'selected':''}>HTTP Host check (port 80)</option><option value=dns ${m=='dns'?'selected':''}>DNS lookup only</option></select><small>Timeout</small><select onchange="localStorage.tt=this.value">${[3000,6000,10000,15000,20000].map(v=>`<option value=${v} ${t==v?'selected':''}>${v/1000} seconds</option>`).join('')}</select></div>`}
@@ -97,29 +97,57 @@ async function pageDomains(pg){let t='';try{t=await (await fetch(pg.url)).text()
 t=t.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi,' ');const own=ownBase(new URL(pg.url).hostname);const wins=[];
 if(pg.all)wins.push(t);else{let m;KEYRE.lastIndex=0;while((m=KEYRE.exec(t)))wins.push(t.slice(Math.max(0,m.index-300),m.index+m[0].length+300))}
 const out=new Set();wins.forEach(w=>{(w.match(DOMRE)||[]).forEach(d=>{d=d.toLowerCase().replace(/\.$/,'');if(d.endsWith(own)||NOISE.some(n=>d.includes(n))||BADEXT.includes(d.split('.').pop()))return;out.add(d)})});return [...out]}
+window.certDate={};
 async function crt(dom){try{const j=await (await fetch('https://crt.sh/?q=%25.'+encodeURIComponent(dom)+'&output=json')).json();const s=new Set();
-j.forEach(e=>e.name_value.split('\n').forEach(n=>{n=n.trim().toLowerCase().replace(/^\*\./,'');if(n.endsWith(dom))s.add(n)}));return [...s]}catch(e){return []}}
-function finderView(){$('#m').innerHTML=SEG()+`<div class=c><b>Zero-rated finder</b><br><small>Reads pages that list zero-rated sites, finds their subdomains, then tests every candidate on your SIM. For a valid zero-rating result, turn off your data balance first.</small></div><input id=fd placeholder="extra domains, comma separated (optional)">${testOpts()}<button class=b onclick=finderGo()>🔎 Auto-find zero-rated hosts</button><div id=fo></div>${myList()}`}
+j.forEach(e=>e.name_value.split('\n').forEach(n=>{n=n.trim().toLowerCase().replace(/^\*\./,'');if(n.endsWith(dom)){s.add(n);const t=Date.parse(e.not_before)||0;if(t>(certDate[n]||0))certDate[n]=t}}));return [...s]}catch(e){return []}}
+function finderView(){$('#m').innerHTML=SEG()+`<div class=c><b>Zero-rated finder</b><br><small>Reads pages that list zero-rated sites, finds their subdomains, then tests every candidate on your SIM. For a valid zero-rating result, turn off your data balance first.</small></div><input id=fd placeholder="extra domains, comma separated (optional)"><select onchange="localStorage.fresh=this.value"><option value=30>Certificates issued in last 30 days</option><option value=90>Last 90 days</option><option value=180>Last 180 days</option><option value=365>Last year</option><option value=0>Any date</option></select>${testOpts()}<button class=b onclick=autoAll()>🚀 Auto-find everything (sites + IPs)</button><button class="b g" onclick=finderGo(false)>🔎 Sites only</button><div id=fo></div><div class=c><b>🌐 IP host hunt</b><br><small>Start from an IP such as 108.181.30.12. The app scans the neighbouring addresses on your SIM and lists the ones that accept connections: port 443 with TLS for tunnelling, port 80 for payloads.</small></div><input id=ips value="${esc(localStorage.ips||'108.181.30.12')}" placeholder="IPs or ranges, e.g. 108.181.30.12, 108.181.30.0/24"><select id=ipspan><option value=0>Same /24 block only</option><option value=1>Plus 1 neighbouring block each side</option><option value=3>Plus 3 neighbouring blocks each side</option></select><select id=ipports><option value="443">Port 443 (TLS)</option><option value="80">Port 80 (HTTP)</option><option value="443,80">Ports 443 and 80</option><option value="443,80,8080,8443">443, 80, 8080, 8443</option></select><button class=b onclick=ipHunt()>🔍 Scan IPs</button><div id=io></div>${myList()}`}
 const PFX=['api','mobile','m','app','apps','ibank','ebank','online','secure','portal','login','digital','mbanking','internet','my','www'];
-async function finderGo(){const o=$('#fo'),say=t=>o.innerHTML=`<div class=c>${esc(t)}</div>`;
+async function finderGo(reuse){const o=$('#fo'),say=t=>o.innerHTML=`<div class=c>${esc(t)}</div>`;
 try{let car='';try{car=(await P().info()).carrier||''}catch(e){}
+let list;const days=+(localStorage.fresh||180);
+if(reuse&&localStorage.cand){list=JSON.parse(localStorage.cand)}else{
 say('Collecting candidates...');const doms=new Set();
 try{(await gh('data/known_zr.json')).forEach(d=>doms.add(d))}catch(e){}
 const pages=await loadPages();for(const pg of pages){(await pageDomains(pg)).forEach(d=>doms.add(d))}
 ($('#fd').value||'').split(',').map(x=>x.trim().toLowerCase()).filter(Boolean).forEach(d=>doms.add(d));
 const dl=[...doms].slice(0,60);if(!dl.length){say('No candidate domains found. Type domains above.');return}
-const cand=new Set();
-for(let i=0;i<dl.length;i+=5){say(`Finding subdomains ${i}/${dl.length}...`);const grp=dl.slice(i,i+5);const res=await Promise.all(grp.map(crt));
-grp.forEach((d,k)=>{cand.add(d);res[k].slice(0,25).forEach(s=>cand.add(s));PFX.forEach(p=>cand.add(p+'.'+d))})}
-const list=[...cand].slice(0,700);
-const r1=await simTest(list,(i,n)=>say(`Stage 1/2: checking names ${i}/${n}...`),'dns');
+const cand=new Set(),cut=days?Date.now()-days*864e5:0;
+for(let i=0;i<dl.length;i+=5){say(`Finding recent subdomains ${i}/${dl.length}...`);const grp=dl.slice(i,i+5);const res=await Promise.all(grp.map(crt));
+grp.forEach((d,k)=>{cand.add(d);res[k].filter(s=>(certDate[s]||0)>=cut).sort((a,b)=>(certDate[b]||0)-(certDate[a]||0)).slice(0,25).forEach(s=>cand.add(s));PFX.forEach(p=>cand.add(p+'.'+d))})}
+list=[...cand].slice(0,700);localStorage.cand=JSON.stringify(list)}
+const r1=await simTest(list,(i,n)=>say(`${car}: stage 1/2, checking names ${i}/${n}...`),'dns');
 const alive=r1.results.filter(x=>x.ok).map(x=>x.host);
 if(!alive.length){say('No candidate names resolved on this SIM.');return}
-const r=await simTest(alive,(i,n)=>say(`Stage 2/2: connecting ${i}/${n} on your SIM...`),'tls');
+const r=await simTest(alive,(i,n)=>say(`${car}: stage 2/2, connecting ${i}/${n}...`),'tls');
 const passes=r.results.filter(x=>x.ok).map(x=>x.host),valid=!r.control_ok;
+const zc=JSON.parse(localStorage.zrByCar||'{}');zc[car||'unknown']={ts:Date.now(),valid,hosts:passes};localStorage.zrByCar=JSON.stringify(zc);
 let saved='';try{saved=await saveFound(passes,valid,car)}catch(e){saved='Save failed: '+e.message}
-const warn=/net\s*one|telecel/i.test(car)?'<br><small>Note: published Zimbabwe zero-rating lists (2021) mention Econet only, so few hosts may pass on '+esc(car)+'.</small>':'';
-o.innerHTML=`<div class=c><b>${passes.length} connected of ${alive.length} tested (${list.length} candidates, ${esc(car||'unknown carrier')})</b><br><small>${valid?'Valid zero-rating result: the control site failed, so these connect without data.':'Control site connected, so you still have data. Turn off your balance and run again for a real zero-rating result.'}</small><br><small>${esc(saved)}</small>${warn}</div>`+passes.map(h=>`<div class=c>${esc(h)}<div class=row><button class=b data-t="${esc(h)}" onclick="copyText(this.dataset.t)">📋 Copy</button></div></div>`).join('')+myList()}catch(e){say('Error: '+e.message)}}
+const all=[...new Set(Object.values(zc).flatMap(x=>x.hosts))];
+const chips=h=>Object.entries(zc).map(([c,x])=>`<span class=t style="background:${x.hosts.includes(h)?(x.valid?'#14532d':'#5b4b00'):'#3a1d1d'}">${esc(c)} ${x.hosts.includes(h)?'✔':'✖'}</span>`).join('');
+o.innerHTML=`<div class=c><b>${car||'SIM'}: ${passes.length} connected of ${alive.length} tested (${list.length} candidates, certificates from ${days?'last '+days+' days':'any date'})</b><br><small>${valid?'Valid zero-rating result: the control site failed, so these connect without data.':'Control site connected, so you still have data. Turn off your balance and run again for a real zero-rating result.'}</small><br><small>${esc(saved)}</small></div><button class="b g" onclick="finderGo(true)">📱 Switch mobile data to your other SIM, then tap to test the same list</button>`+all.map(h=>`<div class=c>${esc(h)}${certDate[h]?` <small>cert ${ago(certDate[h])}</small>`:''}<br>${chips(h)}<div class=row><button class=b data-t="${esc(h)}" onclick="copyText(this.dataset.t)">📋 Copy</button></div></div>`).join('')+myList()}catch(e){say('Error: '+e.message)}}
+function ipList(txt,span){const out=[],seen=new Set();txt.split(/[\s,;]+/).filter(Boolean).forEach(s=>{const m=s.match(/^(\d+)\.(\d+)\.(\d+)\.(\d+)(?:\/(\d+))?$/);if(!m)return;const a=m.slice(1,5).map(Number);if(a.some(x=>x>255))return;const pre=m[5]?+m[5]:24;if(pre<16||pre>32)return;
+const base=((a[0]*16777216)+(a[1]*65536)+(a[2]*256)+a[3]);const blk=pre>=24?1:Math.pow(2,24-pre);const first=Math.floor(base/256)-(pre>=24?0:Math.floor(base/256)%blk);
+for(let b=-span;b<blk+span;b++){const s0=(first+b)*256;for(let i=1;i<255;i++){const v=s0+i;if(v<0)continue;const ip=[Math.floor(v/16777216)%256,Math.floor(v/65536)%256,Math.floor(v/256)%256,v%256].join('.');if(!seen.has(ip)){seen.add(ip);out.push(ip)}}}});return out}
+async function ipHunt(){const o=$('#io'),say=t=>o.innerHTML=`<div class=c>${esc(t)}</div>`;
+try{let car='';try{car=(await P().info()).carrier||''}catch(e){}
+let seeds=$('#ips').value;localStorage.ips=seeds;try{(await gh('data/ip_hosts.json')).forEach(x=>seeds+=' '+x.ip)}catch(e){}
+const span=+$('#ipspan').value,ports=$('#ipports').value.split(',').map(Number);
+const list=ipList(seeds,span).slice(0,+localStorage.ipcap||768);
+if(!list.length){say('Enter an IP like 108.181.30.12 or a range like 108.181.30.0/24');return}
+const open={};
+for(const p of ports){const r=await simTest(list,(i,n)=>say(`${car}: scanning port ${p}, ${i}/${n}...`),'tcp',p);r.results.forEach(x=>{if(x.ok)(open[x.host]=open[x.host]||[]).push(p)})}
+const hits=Object.keys(open),tls=new Set();const t443=hits.filter(h=>open[h].includes(443));
+if(t443.length){const r=await simTest(t443,(i,n)=>say(`${car}: TLS check ${i}/${n}...`),'tls',443);r.results.filter(x=>x.ok).forEach(x=>tls.add(x.host))}
+const valid=!(await simTest([],null,'tls',443)).control_ok;
+const zc=JSON.parse(localStorage.ipByCar||'{}');zc[car||'unknown']={ts:Date.now(),valid,hosts:hits};localStorage.ipByCar=JSON.stringify(zc);
+let saved='';
+if(valid&&hits.length){if(typeof putJson=='function'){try{const f=await getJson('data/ip_hosts.json');hits.forEach(h=>{if(!f.data.find(x=>x.ip==h&&x.carrier==car))f.data.push({ip:h,carrier:car,ports:open[h],tls:tls.has(h),ts:Date.now()})});await putJson('data/ip_hosts.json',f.data,f.sha,'IP hosts');saved='Saved to the repo for your users.'}catch(e){saved='Share failed: '+e.message}}
+else{const my=JSON.parse(localStorage.myzr||'[]');hits.forEach(h=>{if(!my.find(x=>x.host==h))my.push({host:h,carrier:car})});localStorage.myzr=JSON.stringify(my);saved='Saved to My zero-rated list.'}}
+const other=Object.entries(zc).filter(([c])=>c!=car).map(([c,x])=>x);
+const chips=h=>Object.entries(zc).map(([c,x])=>`<span class=t style="background:${x.hosts.includes(h)?(x.valid?'#14532d':'#5b4b00'):'#3a1d1d'}">${esc(c)} ${x.hosts.includes(h)?'✔':'✖'}</span>`).join('');
+const all=[...new Set(Object.values(zc).flatMap(x=>x.hosts))];
+o.innerHTML=`<div class=c><b>${car||'SIM'}: ${hits.length} of ${list.length} IPs accept connections</b> on port${ports.length>1?'s':''} ${ports.join(', ')}<br><small>${valid?'Valid zero-rating result: the control site failed, so these connect without data.':'Control site connected, so you still have data. Turn off your balance for a real zero-rating result, or use these as reachable-server candidates for tunnelling.'}</small><br><small>${esc(saved)}</small></div><button class="b g" onclick="ipHunt()">📱 Switch mobile data to your other SIM, then tap to scan again</button>`+all.map(h=>`<div class=c><b>${esc(h)}</b><br>${(open[h]||[]).map(p=>`<span class=t>port ${p}</span>`).join('')}${tls.has(h)?'<span class=t style="background:#14532d">TLS ✔ tunnel candidate</span>':''}${(open[h]||[]).includes(80)?'<span class=t style="background:#4c1d95">HTTP ✔ payload candidate</span>':''}<br>${chips(h)}<div class=row><button class=b data-t="${esc(h)}" onclick="copyText(this.dataset.t)">📋 Copy</button>${typeof toPayload=='function'?`<button class="b g" onclick="toPayload('${esc(h)}')">🧾 Payload</button>`:''}</div></div>`).join('')}catch(e){say('Error: '+e.message)}}
+async function autoAll(){await finderGo(false);await ipHunt()}
 const PAY=h=>({ws_upgrade:`GET / HTTP/1.1[crlf]Host: ${h}[crlf]Upgrade: websocket[crlf]Connection: Upgrade[crlf][crlf]`,
 connect:`CONNECT [host_port] HTTP/1.1[crlf]Host: ${h}[crlf]Proxy-Connection: Keep-Alive[crlf][crlf]`,
 front_split:`GET / HTTP/1.1[crlf]Host: ${h}[crlf][crlf][split]CONNECT [host_port] HTTP/1.1[crlf]Host: [host][crlf][crlf]`,
@@ -138,11 +166,12 @@ function myList(){const my=JSON.parse(localStorage.myzr||'[]');return my.length?
 async function saveFound(passes,valid,car){const lv=JSON.parse(localStorage.lv||'{}'),my=JSON.parse(localStorage.myzr||'[]');
 passes.forEach(h=>{lv[h]={ok:true,ms:0,mode:valid?'no-balance':'with-data',m:localStorage.tm||'tls',carrier:car,ts:Date.now()};if(valid&&!my.find(x=>x.host==h))my.push({host:h,carrier:car})});
 localStorage.lv=JSON.stringify(lv);localStorage.myzr=JSON.stringify(my);return valid?`Saved ${passes.length} hosts to My zero-rated list.`:'Saved as reachable only (not zero-rated).'}
-async function loadHosts(){try{const d=await gh('data/hosts.json');localStorage.hc=JSON.stringify(d);return d}catch(e){if(localStorage.hc)return Object.assign(JSON.parse(localStorage.hc),{offline:true});throw e}}
+function markSeen(d){const first=!localStorage.firstSeen,fs=JSON.parse(localStorage.firstSeen||'{}');d.hosts.forEach(h=>{if(!(h.host in fs))fs[h.host]=first?0:Date.now()});localStorage.firstSeen=JSON.stringify(fs)}
+async function loadHosts(){try{const d=await gh('data/hosts.json');markSeen(d);localStorage.hc=JSON.stringify(d);return d}catch(e){if(localStorage.hc)return Object.assign(JSON.parse(localStorage.hc),{offline:true});throw e}}
 function setLv(h,x,mode){const lv=JSON.parse(localStorage.lv||'{}');lv[h]={ok:!!x.ok,ms:x.ms,mode,m:localStorage.tm||'tls',carrier:(window.sim&&sim.carrier)||'',ts:Date.now()};localStorage.lv=JSON.stringify(lv)}
 function card(h){const l=JSON.parse(localStorage.lv||'{}')[h.host];const col=h.score>70?'#4ade80':h.score>40?'#facc15':'#f87171';
 return `<div class=c><b>${esc(h.host)}</b><span class=s style="color:${col}">${h.score}</span><br><small>${esc(h.country)} ${esc(h.carrier||'')} | ${h.latency??'-'} ms | ${esc(h.tls||'')} ${esc(h.alpn||'')} | ${esc(h.ip||'')}</small><br>
-${badges(h)}${l?`<span class=t style="background:${l.ok?'#14532d':'#7f1d1d'}">SIM ${esc(l.carrier)}: ${l.ok?(l.mode=='no-balance'?'zero-rated':'tunnel ok'):'failed'} ${l.ms}ms ${esc(l.m||'tls')}</span>`:''}
+${badges(h)}${((JSON.parse(localStorage.firstSeen||'{}')[h.host]||0)>Date.now()-6048e5)?'<span class=t style="background:#7c2d12">🆕 NEW</span>':''}${l?`<span class=t style="background:${l.ok?'#14532d':'#7f1d1d'}">SIM ${esc(l.carrier)}: ${l.ok?(l.mode=='no-balance'?'zero-rated':'tunnel ok'):'failed'} ${l.ms}ms ${esc(l.m||'tls')}</span>`:''}
 ${(h.protocols||[]).map(p=>`<span class=t>${esc(p)}</span>`).join('')}
 <div class=row><button class=b data-t="${esc(h.host)}" onclick="copyText(this.dataset.t)">📋 Copy</button><button class="b g" onclick="testOne('${esc(h.host)}',this)">📶 Test on SIM</button><button class="b g" onclick="toPayload('${esc(h.host)}')">🧾 Payload</button></div></div>`}
 function toPayload(h){window.pbHost=h;tsub='Payload';cur='Tools';nav();go()}
@@ -157,10 +186,10 @@ async function hostsView(){const m=$('#m');m.innerHTML='Loading...';let d;
 try{d=await loadHosts()}catch(e){m.innerHTML=`<div class=c>Could not load hosts (${esc(e.message)}). Check the repo name in More > Settings. The repo must be public, or add a GitHub token there. After your first push, open GitHub > Actions > "Scan hosts" and wait for it to finish.</div>`;return}
 const ccs=[...new Set(d.hosts.map(x=>x.country))].sort();
 m.innerHTML=`<div class=c>${d.hosts.length} working hosts. ${d.updated?'Updated '+ago(d.updated*1000):'No scan has finished yet.'} ${d.offline?'(offline cache)':''}</div>
-<select id=cc><option value="">All countries</option>${ccs.map(c=>`<option>${c}</option>`).join('')}</select><input id=q placeholder="search host"><input id=ms type=number placeholder="min score">${testOpts()}<button class=b onclick=testShown()>📶 Test shown hosts on SIM</button><div id=l></div>`;
+<select id=cc><option value="">All countries</option>${ccs.map(c=>`<option>${c}</option>`).join('')}</select><select id=so><option value="">Best score first</option><option value=new>Newest first</option></select><input id=q placeholder="search host"><input id=ms type=number placeholder="min score">${testOpts()}<button class=b onclick=testShown()>📶 Test shown hosts on SIM</button><div id=l></div>`;
 window.drawHosts=()=>{const cc=$('#cc').value,q=$('#q').value.toLowerCase(),ms=+$('#ms').value||0;
-const f=d.hosts.filter(h=>(!cc||h.country==cc)&&h.host.includes(q)&&h.score>=ms);window.shown=f;$('#l').innerHTML=f.slice(0,150).map(card).join('')||'No matching hosts'};
-['cc','q','ms'].forEach(i=>$('#'+i).oninput=drawHosts);$('#cc').onchange=drawHosts;drawHosts()}
+const f=d.hosts.filter(h=>(!cc||h.country==cc)&&h.host.includes(q)&&h.score>=ms);if($('#so').value=='new'){const fs=JSON.parse(localStorage.firstSeen||'{}');f.sort((a,b)=>(fs[b.host]||0)-(fs[a.host]||0))}window.shown=f;$('#l').innerHTML=f.slice(0,150).map(card).join('')||'No matching hosts'};
+['cc','q','ms','so'].forEach(i=>$('#'+i).oninput=drawHosts);$('#cc').onchange=drawHosts;$('#so').onchange=drawHosts;drawHosts()}
 async function homeView(){const m=$('#m');m.innerHTML='Loading...';await loadCfg();let A=[];try{A=await gh('data/announcements.json')}catch(e){A=JSON.parse(localStorage.ann||'[]')}localStorage.ann=JSON.stringify(A);const seen=+localStorage.annSeen||0;
 m.innerHTML=`<div class=c style="background:linear-gradient(135deg,#0f2a4a,#0b3d3a)"><b style="font-size:18px">Welcome 👋</b><br><small>Find, test and share working SNI hosts.</small><div class=row style="margin-top:10px"><button class=b onclick="cur='Hosts';nav();go()">🌐 Browse hosts</button><button class="b g" onclick="msub='Submit';cur='More';nav();go()">➕ Submit a host</button></div></div>
 <h3 style="margin:16px 4px 4px">📢 Announcements</h3>${A.length?A.slice().sort((a,b)=>b.ts-a.ts).map(a=>`<div class="c ann"><div class=em>${esc(a.emoji||'📢')}</div><div><b>${esc(a.title)}</b>${a.ts>seen?' <span class=t style="background:#14532d">NEW</span>':''}<br><span>${esc(a.body)}</span><br><small>${ago(a.ts)}</small></div></div>`).join(''):'<div class=c><small>No announcements yet.</small></div>'}

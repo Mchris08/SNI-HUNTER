@@ -133,6 +133,11 @@ public class CarrierTestPlugin extends Plugin {
             r.put("dns", true);
             if (mode.equals("dns")) {
                 r.put("ok", true);
+            } else if (mode.equals("tcp")) {
+                s = new Socket();
+                net.bindSocket(s);
+                s.connect(new InetSocketAddress(addrs[0], port), timeout);
+                r.put("ok", true);
             } else if (mode.equals("http")) {
                 s = new Socket();
                 net.bindSocket(s);
