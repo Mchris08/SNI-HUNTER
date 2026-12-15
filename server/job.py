@@ -138,6 +138,10 @@ async def main():
     key = lambda r: (-(1 if r.get("zr") else 0), -r["score"])
     pub.sort(key=key); pend.sort(key=key)
     save("state.json", state); save("hosts.json", {"updated": now, "hosts": pub, "stats": {"published": len(pub), "pending": len(pend), "total": len(state), "new7": sum(1 for r in pub if r.get("first_seen", 0) > now - 7 * 86400), "web": webstats}}); save("pending.json", pend)
+    hist = [{"host": h, "ip": r.get("ip"), "carrier": r.get("carrier"), "score": r.get("score"), "last_ok": r.get("last_ok", 0), "first_seen": r.get("first_seen", 0), "fails": r.get("fails", 0), "rejected": h in rejected, "alive": bool(r.get("alive")), "origin": r.get("origin")}
+            for h, r in state.items() if (r["country"] == "ZW" or r.get("origin") == "web-ip") and h not in approved and (not r.get("alive") or h in rejected)]
+    hist.sort(key=lambda x: -(x["last_ok"] or x["first_seen"] or 0))
+    save("history.json", hist[:600])
     print("published", len(pub), "pending", len(pend), "total", len(state))
 
 asyncio.run(main())
