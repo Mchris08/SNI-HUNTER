@@ -1,30 +1,5 @@
 [
  {
-  "host": "kavha.econet.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "econet.co.zw",
-  "origin": "seed",
-  "first_seen": 1797078378,
-  "fails": 0,
-  "alive": true,
-  "score": 100,
-  "latency": 19.1,
-  "tls": "TLSv1.3",
-  "alpn": "h2",
-  "ip": "104.18.15.222",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)",
-   "gRPC over TLS"
-  ],
-  "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
   "host": "booking.econet.co.zw",
   "country": "ZW",
   "carrier": "Econet,NetOne,Telecel",
@@ -34,7 +9,7 @@
   "fails": 0,
   "alive": true,
   "score": 100,
-  "latency": 17.7,
+  "latency": 18.7,
   "tls": "TLSv1.3",
   "alpn": "h2",
   "ip": "104.18.14.222",
@@ -46,163 +21,11 @@
    "gRPC over TLS"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "ecosuregroups.econet.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "econet.co.zw",
-  "origin": "seed",
-  "first_seen": 1797078378,
-  "fails": 0,
-  "alive": true,
-  "score": 100,
-  "latency": 19.4,
-  "tls": "TLSv1.3",
-  "alpn": "h2",
-  "ip": "104.18.15.222",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)",
-   "gRPC over TLS"
-  ],
-  "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "xmpp.econet.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "econet.co.zw",
-  "origin": "seed",
-  "first_seen": 1797078378,
-  "fails": 0,
-  "alive": true,
-  "score": 100,
-  "latency": 17.7,
-  "tls": "TLSv1.3",
-  "alpn": "h2",
-  "ip": "104.18.14.222",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)",
-   "gRPC over TLS"
-  ],
-  "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "office.econet.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "econet.co.zw",
-  "origin": "seed",
-  "first_seen": 1797078378,
-  "fails": 0,
-  "alive": true,
-  "score": 100,
-  "latency": 18.9,
-  "tls": "TLSv1.3",
-  "alpn": "h2",
-  "ip": "104.18.15.222",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)",
-   "gRPC over TLS"
-  ],
-  "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "av.econet.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "econet.co.zw",
-  "origin": "seed",
-  "first_seen": 1797078378,
-  "fails": 0,
-  "alive": true,
-  "score": 100,
-  "latency": 19.4,
-  "tls": "TLSv1.3",
-  "alpn": "h2",
-  "ip": "104.18.14.222",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)",
-   "gRPC over TLS"
-  ],
-  "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "feedback.econet.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "econet.co.zw",
-  "origin": "seed",
-  "first_seen": 1797078378,
-  "fails": 0,
-  "alive": true,
-  "score": 100,
-  "latency": 18.9,
-  "tls": "TLSv1.3",
-  "alpn": "h2",
-  "ip": "104.18.14.222",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)",
-   "gRPC over TLS",
-   "HTTP payload / WebSocket upgrade on port 80",
-   "HTTP CONNECT proxy chain"
-  ],
-  "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "recruitment.econet.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "econet.co.zw",
-  "origin": "seed",
-  "first_seen": 1797078378,
-  "fails": 0,
-  "alive": true,
-  "score": 100,
-  "latency": 19.2,
-  "tls": "TLSv1.3",
-  "alpn": "h2",
-  "ip": "104.18.15.222",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)",
-   "gRPC over TLS"
-  ],
-  "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "ecosuresalesapp.econet.co.zw",
   "country": "ZW",
   "carrier": "Econet,NetOne,Telecel",
   "source": "econet.co.zw",
@@ -223,11 +46,11 @@
    "gRPC over TLS"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
-  "host": "b2bpayments.econet.co.zw",
+  "host": "ewzexpresse.econet.co.zw",
   "country": "ZW",
   "carrier": "Econet,NetOne,Telecel",
   "source": "econet.co.zw",
@@ -239,6 +62,31 @@
   "latency": 17.7,
   "tls": "TLSv1.3",
   "alpn": "h2",
+  "ip": "104.18.14.222",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)",
+   "gRPC over TLS"
+  ],
+  "http_ok": false,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "av.econet.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "econet.co.zw",
+  "origin": "seed",
+  "first_seen": 1797078378,
+  "fails": 0,
+  "alive": true,
+  "score": 100,
+  "latency": 18.3,
+  "tls": "TLSv1.3",
+  "alpn": "h2",
   "ip": "104.18.15.222",
   "protocols": [
    "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
@@ -248,8 +96,60 @@
    "gRPC over TLS"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "feedback.econet.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "econet.co.zw",
+  "origin": "seed",
+  "first_seen": 1797078378,
+  "fails": 0,
+  "alive": true,
+  "score": 100,
+  "latency": 16.6,
+  "tls": "TLSv1.3",
+  "alpn": "h2",
+  "ip": "104.18.15.222",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)",
+   "gRPC over TLS",
+   "HTTP payload / WebSocket upgrade on port 80",
+   "HTTP CONNECT proxy chain"
+  ],
+  "http_ok": true,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "recruitment.econet.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "econet.co.zw",
+  "origin": "seed",
+  "first_seen": 1797078378,
+  "fails": 0,
+  "alive": true,
+  "score": 100,
+  "latency": 16.3,
+  "tls": "TLSv1.3",
+  "alpn": "h2",
+  "ip": "104.18.14.222",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)",
+   "gRPC over TLS"
+  ],
+  "http_ok": false,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "salesassist.econet.co.zw",
@@ -273,8 +173,58 @@
    "gRPC over TLS"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "testwebrtc.econet.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "econet.co.zw",
+  "origin": "seed",
+  "first_seen": 1797078378,
+  "fails": 0,
+  "alive": true,
+  "score": 100,
+  "latency": 17.8,
+  "tls": "TLSv1.3",
+  "alpn": "h2",
+  "ip": "104.18.15.222",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)",
+   "gRPC over TLS"
+  ],
+  "http_ok": false,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "bude.econet.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "econet.co.zw",
+  "origin": "seed",
+  "first_seen": 1797078378,
+  "fails": 0,
+  "alive": true,
+  "score": 100,
+  "latency": 19.5,
+  "tls": "TLSv1.3",
+  "alpn": "h2",
+  "ip": "104.18.14.222",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)",
+   "gRPC over TLS"
+  ],
+  "http_ok": false,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "yogamezpro.econet.co.zw",
@@ -286,7 +236,7 @@
   "fails": 0,
   "alive": true,
   "score": 100,
-  "latency": 16.9,
+  "latency": 18.7,
   "tls": "TLSv1.3",
   "alpn": "h2",
   "ip": "104.18.14.222",
@@ -300,85 +250,8 @@
    "HTTP CONNECT proxy chain"
   ],
   "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "webconf.econet.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "econet.co.zw",
-  "origin": "seed",
-  "first_seen": 1797078378,
-  "fails": 0,
-  "alive": true,
-  "score": 100,
-  "latency": 17.3,
-  "tls": "TLSv1.3",
-  "alpn": "h2",
-  "ip": "104.18.15.222",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)",
-   "gRPC over TLS"
-  ],
-  "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "yonumbers.econet.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "econet.co.zw",
-  "origin": "seed",
-  "first_seen": 1797078378,
-  "fails": 0,
-  "alive": true,
-  "score": 100,
-  "latency": 19.0,
-  "tls": "TLSv1.3",
-  "alpn": "h2",
-  "ip": "104.18.15.222",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)",
-   "gRPC over TLS",
-   "HTTP payload / WebSocket upgrade on port 80",
-   "HTTP CONNECT proxy chain"
-  ],
-  "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "servicedesk.econet.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "econet.co.zw",
-  "origin": "seed",
-  "first_seen": 1797078378,
-  "fails": 0,
-  "alive": true,
-  "score": 100,
-  "latency": 19.1,
-  "tls": "TLSv1.3",
-  "alpn": "h2",
-  "ip": "104.18.15.222",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)",
-   "gRPC over TLS"
-  ],
-  "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "vansales.econet.co.zw",
@@ -390,10 +263,10 @@
   "fails": 0,
   "alive": true,
   "score": 100,
-  "latency": 20.0,
+  "latency": 19.3,
   "tls": "TLSv1.3",
   "alpn": "h2",
-  "ip": "104.18.15.222",
+  "ip": "104.18.14.222",
   "protocols": [
    "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
    "Xray/V2Ray VLESS or VMess + WS + TLS",
@@ -404,33 +277,8 @@
    "HTTP CONNECT proxy chain"
   ],
   "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "adservice.econet.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "econet.co.zw",
-  "origin": "seed",
-  "first_seen": 1797078378,
-  "fails": 0,
-  "alive": true,
-  "score": 100,
-  "latency": 19.8,
-  "tls": "TLSv1.3",
-  "alpn": "h2",
-  "ip": "104.18.14.222",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)",
-   "gRPC over TLS"
-  ],
-  "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "dsa.econet.co.zw",
@@ -442,7 +290,7 @@
   "fails": 0,
   "alive": true,
   "score": 100,
-  "latency": 18.1,
+  "latency": 18.6,
   "tls": "TLSv1.3",
   "alpn": "h2",
   "ip": "104.18.15.222",
@@ -454,11 +302,11 @@
    "gRPC over TLS"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
-  "host": "scratchandwin.econet.co.zw",
+  "host": "ecosureauto.econet.co.zw",
   "country": "ZW",
   "carrier": "Econet,NetOne,Telecel",
   "source": "econet.co.zw",
@@ -467,7 +315,7 @@
   "fails": 0,
   "alive": true,
   "score": 100,
-  "latency": 19.2,
+  "latency": 16.7,
   "tls": "TLSv1.3",
   "alpn": "h2",
   "ip": "104.18.15.222",
@@ -476,195 +324,14 @@
    "Xray/V2Ray VLESS or VMess + WS + TLS",
    "Trojan (TLS)",
    "VLESS + TLS1.3 (low fingerprint)",
-   "gRPC over TLS",
-   "HTTP payload / WebSocket upgrade on port 80",
-   "HTTP CONNECT proxy chain"
-  ],
-  "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "queuemanagement.econet.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "econet.co.zw",
-  "origin": "seed",
-  "first_seen": 1797078378,
-  "fails": 0,
-  "alive": true,
-  "score": 100,
-  "latency": 19.9,
-  "tls": "TLSv1.3",
-  "alpn": "h2",
-  "ip": "104.18.14.222",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)",
    "gRPC over TLS"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "ecocash.econet.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "econet.co.zw",
-  "origin": "seed",
-  "first_seen": 1797078378,
-  "fails": 0,
-  "alive": true,
-  "score": 100,
-  "latency": 17.3,
-  "tls": "TLSv1.3",
-  "alpn": "h2",
-  "ip": "104.18.15.222",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)",
-   "gRPC over TLS"
-  ],
-  "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "yogamezbox.econet.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "econet.co.zw",
-  "origin": "seed",
-  "first_seen": 1797078378,
-  "fails": 0,
-  "alive": true,
-  "score": 100,
-  "latency": 17.6,
-  "tls": "TLSv1.3",
-  "alpn": "h2",
-  "ip": "104.18.14.222",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)",
-   "gRPC over TLS",
-   "HTTP payload / WebSocket upgrade on port 80",
-   "HTTP CONNECT proxy chain"
-  ],
-  "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "ussd.econet.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "econet.co.zw",
-  "origin": "seed",
-  "first_seen": 1797078378,
-  "fails": 0,
-  "alive": true,
-  "score": 100,
-  "latency": 18.3,
-  "tls": "TLSv1.3",
-  "alpn": "h2",
-  "ip": "104.18.15.222",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)",
-   "gRPC over TLS"
-  ],
-  "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "traveler.econet.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "econet.co.zw",
-  "origin": "seed",
-  "first_seen": 1797078378,
-  "fails": 0,
-  "alive": true,
-  "score": 100,
-  "latency": 16.6,
-  "tls": "TLSv1.3",
-  "alpn": "h2",
-  "ip": "104.18.14.222",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)",
-   "gRPC over TLS"
-  ],
-  "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "payonline.econet.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "econet.co.zw",
-  "origin": "seed",
-  "first_seen": 1797078378,
-  "fails": 0,
-  "alive": true,
-  "score": 100,
-  "latency": 19.0,
-  "tls": "TLSv1.3",
-  "alpn": "h2",
-  "ip": "104.18.14.222",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)",
-   "gRPC over TLS",
-   "HTTP payload / WebSocket upgrade on port 80",
-   "HTTP CONNECT proxy chain"
-  ],
-  "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "ess.econet.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "econet.co.zw",
-  "origin": "seed",
-  "first_seen": 1797078378,
-  "fails": 0,
-  "alive": true,
-  "score": 100,
-  "latency": 17.6,
-  "tls": "TLSv1.3",
-  "alpn": "h2",
-  "ip": "104.18.15.222",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)",
-   "gRPC over TLS"
-  ],
-  "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "ecosuregroupsapi.econet.co.zw",
   "country": "ZW",
   "carrier": "Econet,NetOne,Telecel",
   "source": "econet.co.zw",
@@ -685,8 +352,85 @@
    "gRPC over TLS"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "yogamezbox.econet.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "econet.co.zw",
+  "origin": "seed",
+  "first_seen": 1797078378,
+  "fails": 0,
+  "alive": true,
+  "score": 100,
+  "latency": 19.3,
+  "tls": "TLSv1.3",
+  "alpn": "h2",
+  "ip": "104.18.14.222",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)",
+   "gRPC over TLS",
+   "HTTP payload / WebSocket upgrade on port 80",
+   "HTTP CONNECT proxy chain"
+  ],
+  "http_ok": true,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "kyc.econet.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "econet.co.zw",
+  "origin": "seed",
+  "first_seen": 1797078378,
+  "fails": 0,
+  "alive": true,
+  "score": 100,
+  "latency": 18.6,
+  "tls": "TLSv1.3",
+  "alpn": "h2",
+  "ip": "104.18.15.222",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)",
+   "gRPC over TLS"
+  ],
+  "http_ok": false,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "ecosuregroupsapi.econet.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "econet.co.zw",
+  "origin": "seed",
+  "first_seen": 1797078378,
+  "fails": 0,
+  "alive": true,
+  "score": 100,
+  "latency": 19.7,
+  "tls": "TLSv1.3",
+  "alpn": "h2",
+  "ip": "104.18.14.222",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)",
+   "gRPC over TLS"
+  ],
+  "http_ok": false,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "stewardbank.co.zw",
@@ -698,7 +442,7 @@
   "fails": 0,
   "alive": true,
   "score": 100,
-  "latency": 14.8,
+  "latency": 15.7,
   "tls": "TLSv1.3",
   "alpn": "h2",
   "ip": "192.124.249.59",
@@ -712,8 +456,80 @@
    "HTTP CONNECT proxy chain"
   ],
   "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "portal.econet.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "econet.co.zw",
+  "first_seen": 1797076453,
+  "fails": 0,
+  "alive": true,
+  "score": 99,
+  "latency": 40.2,
+  "tls": "TLSv1.3",
+  "alpn": "h2",
+  "ip": "104.18.15.222",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)",
+   "gRPC over TLS"
+  ],
+  "http_ok": false,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "econet.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "econet.co.zw",
+  "first_seen": 1797076453,
+  "fails": 0,
+  "alive": true,
+  "score": 99,
+  "latency": 47.7,
+  "tls": "TLSv1.3",
+  "alpn": "h2",
+  "ip": "104.18.14.222",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)",
+   "gRPC over TLS"
+  ],
+  "http_ok": false,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "cdn.econet.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "econet.co.zw",
+  "first_seen": 1797076453,
+  "fails": 0,
+  "alive": true,
+  "score": 99,
+  "latency": 39.9,
+  "tls": "TLSv1.3",
+  "alpn": "h2",
+  "ip": "104.18.14.222",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)",
+   "gRPC over TLS"
+  ],
+  "http_ok": false,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "pay.ecocash.co.zw",
@@ -724,59 +540,7 @@
   "fails": 0,
   "alive": true,
   "score": 99,
-  "latency": 53.6,
-  "tls": "TLSv1.3",
-  "alpn": "h2",
-  "ip": "104.18.19.195",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)",
-   "gRPC over TLS",
-   "HTTP payload / WebSocket upgrade on port 80",
-   "HTTP CONNECT proxy chain"
-  ],
-  "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "www.ecocash.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "ecocash.co.zw",
-  "first_seen": 1797076453,
-  "fails": 0,
-  "alive": true,
-  "score": 99,
-  "latency": 59.2,
-  "tls": "TLSv1.3",
-  "alpn": "h2",
-  "ip": "104.18.19.195",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)",
-   "gRPC over TLS",
-   "HTTP payload / WebSocket upgrade on port 80",
-   "HTTP CONNECT proxy chain"
-  ],
-  "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "ecocash.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "ecocash.co.zw",
-  "first_seen": 1797076453,
-  "fails": 0,
-  "alive": true,
-  "score": 99,
-  "latency": 54.8,
+  "latency": 57.0,
   "tls": "TLSv1.3",
   "alpn": "h2",
   "ip": "104.18.18.195",
@@ -790,86 +554,8 @@
    "HTTP CONNECT proxy chain"
   ],
   "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "www.cloudflare.com",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "ecocash.co.zw",
-  "first_seen": 1797076453,
-  "fails": 0,
-  "alive": true,
-  "score": 99,
-  "latency": 52.4,
-  "tls": "TLSv1.3",
-  "alpn": "h2",
-  "ip": "104.16.124.96",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)",
-   "gRPC over TLS",
-   "HTTP payload / WebSocket upgrade on port 80",
-   "HTTP CONNECT proxy chain"
-  ],
-  "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "herald.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "herald.co.zw",
-  "first_seen": 1797076453,
-  "fails": 0,
-  "alive": true,
-  "score": 99,
-  "latency": 48.7,
-  "tls": "TLSv1.3",
-  "alpn": "h2",
-  "ip": "104.21.70.33",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)",
-   "gRPC over TLS",
-   "HTTP payload / WebSocket upgrade on port 80",
-   "HTTP CONNECT proxy chain"
-  ],
-  "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "www.herald.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "herald.co.zw",
-  "first_seen": 1797076453,
-  "fails": 0,
-  "alive": true,
-  "score": 99,
-  "latency": 57.6,
-  "tls": "TLSv1.3",
-  "alpn": "h2",
-  "ip": "104.21.70.33",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)",
-   "gRPC over TLS",
-   "HTTP payload / WebSocket upgrade on port 80",
-   "HTTP CONNECT proxy chain"
-  ],
-  "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "challenges.cloudflare.com",
@@ -880,7 +566,7 @@
   "fails": 0,
   "alive": true,
   "score": 99,
-  "latency": 44.9,
+  "latency": 58.2,
   "tls": "TLSv1.3",
   "alpn": "h2",
   "ip": "104.18.95.41",
@@ -894,8 +580,8 @@
    "HTTP CONNECT proxy chain"
   ],
   "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "news.pindula.co.zw",
@@ -907,7 +593,7 @@
   "fails": 0,
   "alive": true,
   "score": 99,
-  "latency": 39.7,
+  "latency": 38.8,
   "tls": "TLSv1.3",
   "alpn": "h2",
   "ip": "185.124.160.10",
@@ -921,35 +607,8 @@
    "HTTP CONNECT proxy chain"
   ],
   "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "tools.techzim.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "techzim.co.zw",
-  "origin": "seed",
-  "first_seen": 1797076998,
-  "fails": 0,
-  "alive": true,
-  "score": 99,
-  "latency": 40.6,
-  "tls": "TLSv1.3",
-  "alpn": "h2",
-  "ip": "104.21.65.209",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)",
-   "gRPC over TLS",
-   "HTTP payload / WebSocket upgrade on port 80",
-   "HTTP CONNECT proxy chain"
-  ],
-  "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "startups.techzim.co.zw",
@@ -961,10 +620,10 @@
   "fails": 0,
   "alive": true,
   "score": 99,
-  "latency": 36.7,
+  "latency": 37.9,
   "tls": "TLSv1.3",
   "alpn": "h2",
-  "ip": "216.198.79.65",
+  "ip": "64.29.17.65",
   "protocols": [
    "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
    "Xray/V2Ray VLESS or VMess + WS + TLS",
@@ -975,8 +634,8 @@
    "HTTP CONNECT proxy chain"
   ],
   "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "smssandbox.econet.co.zw",
@@ -988,7 +647,7 @@
   "fails": 0,
   "alive": true,
   "score": 99,
-  "latency": 24.6,
+  "latency": 29.4,
   "tls": "TLSv1.3",
   "alpn": "h2",
   "ip": "104.18.15.222",
@@ -1000,35 +659,8 @@
    "gRPC over TLS"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "developer.econet.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "econet.co.zw",
-  "origin": "seed",
-  "first_seen": 1797078378,
-  "fails": 0,
-  "alive": true,
-  "score": 99,
-  "latency": 52.0,
-  "tls": "TLSv1.3",
-  "alpn": "h2",
-  "ip": "104.21.41.182",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)",
-   "gRPC over TLS",
-   "HTTP payload / WebSocket upgrade on port 80",
-   "HTTP CONNECT proxy chain"
-  ],
-  "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "smsapi.econet.co.zw",
@@ -1040,10 +672,10 @@
   "fails": 0,
   "alive": true,
   "score": 99,
-  "latency": 45.8,
+  "latency": 28.4,
   "tls": "TLSv1.3",
   "alpn": "h2",
-  "ip": "104.18.14.222",
+  "ip": "104.18.15.222",
   "protocols": [
    "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
    "Xray/V2Ray VLESS or VMess + WS + TLS",
@@ -1052,8 +684,8 @@
    "gRPC over TLS"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "access.econet.co.zw",
@@ -1065,7 +697,7 @@
   "fails": 0,
   "alive": true,
   "score": 99,
-  "latency": 39.9,
+  "latency": 27.4,
   "tls": "TLSv1.3",
   "alpn": "h2",
   "ip": "104.18.15.222",
@@ -1077,8 +709,8 @@
    "gRPC over TLS"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "payments.econet.co.zw",
@@ -1090,10 +722,10 @@
   "fails": 0,
   "alive": true,
   "score": 99,
-  "latency": 37.7,
+  "latency": 24.3,
   "tls": "TLSv1.3",
   "alpn": "h2",
-  "ip": "104.18.15.222",
+  "ip": "104.18.14.222",
   "protocols": [
    "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
    "Xray/V2Ray VLESS or VMess + WS + TLS",
@@ -1102,8 +734,8 @@
    "gRPC over TLS"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "yofootballpro.econet.co.zw",
@@ -1115,10 +747,10 @@
   "fails": 0,
   "alive": true,
   "score": 99,
-  "latency": 37.7,
+  "latency": 32.9,
   "tls": "TLSv1.3",
   "alpn": "h2",
-  "ip": "104.18.15.222",
+  "ip": "104.18.14.222",
   "protocols": [
    "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
    "Xray/V2Ray VLESS or VMess + WS + TLS",
@@ -1129,8 +761,8 @@
    "HTTP CONNECT proxy chain"
   ],
   "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "test-autinmobi.econet.co.zw",
@@ -1142,10 +774,10 @@
   "fails": 0,
   "alive": true,
   "score": 99,
-  "latency": 24.7,
+  "latency": 26.8,
   "tls": "TLSv1.3",
   "alpn": "h2",
-  "ip": "104.18.14.222",
+  "ip": "104.18.15.222",
   "protocols": [
    "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
    "Xray/V2Ray VLESS or VMess + WS + TLS",
@@ -1154,8 +786,8 @@
    "gRPC over TLS"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "fleet360.econet.co.zw",
@@ -1167,10 +799,10 @@
   "fails": 0,
   "alive": true,
   "score": 99,
-  "latency": 27.8,
+  "latency": 27.7,
   "tls": "TLSv1.3",
   "alpn": "h2",
-  "ip": "104.18.14.222",
+  "ip": "104.18.15.222",
   "protocols": [
    "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
    "Xray/V2Ray VLESS or VMess + WS + TLS",
@@ -1181,8 +813,8 @@
    "HTTP CONNECT proxy chain"
   ],
   "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "yogamezxr.econet.co.zw",
@@ -1194,10 +826,10 @@
   "fails": 0,
   "alive": true,
   "score": 99,
-  "latency": 47.7,
+  "latency": 26.5,
   "tls": "TLSv1.3",
   "alpn": "h2",
-  "ip": "104.18.14.222",
+  "ip": "104.18.15.222",
   "protocols": [
    "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
    "Xray/V2Ray VLESS or VMess + WS + TLS",
@@ -1208,8 +840,8 @@
    "HTTP CONNECT proxy chain"
   ],
   "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "mycheckapp.econet.co.zw",
@@ -1221,7 +853,7 @@
   "fails": 0,
   "alive": true,
   "score": 99,
-  "latency": 37.0,
+  "latency": 24.4,
   "tls": "TLSv1.3",
   "alpn": "h2",
   "ip": "104.18.15.222",
@@ -1235,8 +867,62 @@
    "HTTP CONNECT proxy chain"
   ],
   "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "apiresponder-hr1.econet.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "econet.co.zw",
+  "origin": "seed",
+  "first_seen": 1797078378,
+  "fails": 0,
+  "alive": true,
+  "score": 99,
+  "latency": 58.1,
+  "tls": "TLSv1.3",
+  "alpn": "h2",
+  "ip": "23.44.136.22",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)",
+   "gRPC over TLS",
+   "HTTP payload / WebSocket upgrade on port 80",
+   "HTTP CONNECT proxy chain"
+  ],
+  "http_ok": true,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "ecocloud.econet.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "econet.co.zw",
+  "origin": "seed",
+  "first_seen": 1797078378,
+  "fails": 0,
+  "alive": true,
+  "score": 99,
+  "latency": 58.8,
+  "tls": "TLSv1.3",
+  "alpn": "h2",
+  "ip": "23.206.121.208",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)",
+   "gRPC over TLS",
+   "HTTP payload / WebSocket upgrade on port 80",
+   "HTTP CONNECT proxy chain"
+  ],
+  "http_ok": true,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "myeconetapp.econet.co.zw",
@@ -1248,7 +934,7 @@
   "fails": 0,
   "alive": true,
   "score": 99,
-  "latency": 33.3,
+  "latency": 21.8,
   "tls": "TLSv1.3",
   "alpn": "h2",
   "ip": "104.18.14.222",
@@ -1260,8 +946,8 @@
    "gRPC over TLS"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "yogamezhunt.econet.co.zw",
@@ -1273,7 +959,7 @@
   "fails": 0,
   "alive": true,
   "score": 99,
-  "latency": 30.7,
+  "latency": 24.5,
   "tls": "TLSv1.3",
   "alpn": "h2",
   "ip": "104.18.15.222",
@@ -1287,8 +973,8 @@
    "HTTP CONNECT proxy chain"
   ],
   "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "innovations.econet.co.zw",
@@ -1300,7 +986,7 @@
   "fails": 0,
   "alive": true,
   "score": 99,
-  "latency": 31.4,
+  "latency": 25.2,
   "tls": "TLSv1.3",
   "alpn": "h2",
   "ip": "104.18.14.222",
@@ -1312,188 +998,11 @@
    "gRPC over TLS"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "webbridge.econet.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "econet.co.zw",
-  "origin": "seed",
-  "first_seen": 1797078378,
-  "fails": 0,
-  "alive": true,
-  "score": 99,
-  "latency": 33.1,
-  "tls": "TLSv1.3",
-  "alpn": "h2",
-  "ip": "104.18.14.222",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)",
-   "gRPC over TLS"
-  ],
-  "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "wona.econet.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "econet.co.zw",
-  "origin": "seed",
-  "first_seen": 1797078378,
-  "fails": 0,
-  "alive": true,
-  "score": 99,
-  "latency": 33.6,
-  "tls": "TLSv1.3",
-  "alpn": "h2",
-  "ip": "104.18.14.222",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)",
-   "gRPC over TLS",
-   "HTTP payload / WebSocket upgrade on port 80",
-   "HTTP CONNECT proxy chain"
-  ],
-  "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "yamuraibusinessfinder.econet.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "econet.co.zw",
-  "origin": "seed",
-  "first_seen": 1797078378,
-  "fails": 0,
-  "alive": true,
-  "score": 99,
-  "latency": 27.5,
-  "tls": "TLSv1.3",
-  "alpn": "h2",
-  "ip": "104.18.14.222",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)",
-   "gRPC over TLS"
-  ],
-  "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "ecosureapp.econet.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "econet.co.zw",
-  "origin": "seed",
-  "first_seen": 1797078378,
-  "fails": 0,
-  "alive": true,
-  "score": 99,
-  "latency": 35.8,
-  "tls": "TLSv1.3",
-  "alpn": "h2",
-  "ip": "104.18.14.222",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)",
-   "gRPC over TLS"
-  ],
-  "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "applications.econet.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "econet.co.zw",
-  "origin": "seed",
-  "first_seen": 1797078378,
-  "fails": 0,
-  "alive": true,
-  "score": 99,
-  "latency": 31.2,
-  "tls": "TLSv1.3",
-  "alpn": "h2",
-  "ip": "104.18.14.222",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)",
-   "gRPC over TLS"
-  ],
-  "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "healthcode.econet.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "econet.co.zw",
-  "origin": "seed",
-  "first_seen": 1797078378,
-  "fails": 0,
-  "alive": true,
-  "score": 99,
-  "latency": 34.4,
-  "tls": "TLSv1.3",
-  "alpn": "h2",
-  "ip": "104.18.15.222",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)",
-   "gRPC over TLS"
-  ],
-  "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "www.smartdealer.econet.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "econet.co.zw",
-  "origin": "seed",
-  "first_seen": 1797078378,
-  "fails": 0,
-  "alive": true,
-  "score": 99,
-  "latency": 26.7,
-  "tls": "TLSv1.3",
-  "alpn": "h2",
-  "ip": "104.18.15.222",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)",
-   "gRPC over TLS"
-  ],
-  "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "gaiatest.econet.co.zw",
   "country": "ZW",
   "carrier": "Econet,NetOne,Telecel",
   "source": "econet.co.zw",
@@ -1514,8 +1023,210 @@
    "gRPC over TLS"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "wona.econet.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "econet.co.zw",
+  "origin": "seed",
+  "first_seen": 1797078378,
+  "fails": 0,
+  "alive": true,
+  "score": 99,
+  "latency": 27.3,
+  "tls": "TLSv1.3",
+  "alpn": "h2",
+  "ip": "104.18.15.222",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)",
+   "gRPC over TLS",
+   "HTTP payload / WebSocket upgrade on port 80",
+   "HTTP CONNECT proxy chain"
+  ],
+  "http_ok": true,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "yamuraibusinessfinder.econet.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "econet.co.zw",
+  "origin": "seed",
+  "first_seen": 1797078378,
+  "fails": 0,
+  "alive": true,
+  "score": 99,
+  "latency": 25.0,
+  "tls": "TLSv1.3",
+  "alpn": "h2",
+  "ip": "104.18.14.222",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)",
+   "gRPC over TLS"
+  ],
+  "http_ok": false,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "ecosureapp.econet.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "econet.co.zw",
+  "origin": "seed",
+  "first_seen": 1797078378,
+  "fails": 0,
+  "alive": true,
+  "score": 99,
+  "latency": 24.6,
+  "tls": "TLSv1.3",
+  "alpn": "h2",
+  "ip": "104.18.15.222",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)",
+   "gRPC over TLS"
+  ],
+  "http_ok": false,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "applications.econet.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "econet.co.zw",
+  "origin": "seed",
+  "first_seen": 1797078378,
+  "fails": 0,
+  "alive": true,
+  "score": 99,
+  "latency": 24.3,
+  "tls": "TLSv1.3",
+  "alpn": "h2",
+  "ip": "104.18.14.222",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)",
+   "gRPC over TLS"
+  ],
+  "http_ok": false,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "healthcode.econet.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "econet.co.zw",
+  "origin": "seed",
+  "first_seen": 1797078378,
+  "fails": 0,
+  "alive": true,
+  "score": 99,
+  "latency": 23.4,
+  "tls": "TLSv1.3",
+  "alpn": "h2",
+  "ip": "104.18.14.222",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)",
+   "gRPC over TLS"
+  ],
+  "http_ok": false,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "www.smartdealer.econet.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "econet.co.zw",
+  "origin": "seed",
+  "first_seen": 1797078378,
+  "fails": 0,
+  "alive": true,
+  "score": 99,
+  "latency": 26.3,
+  "tls": "TLSv1.3",
+  "alpn": "h2",
+  "ip": "104.18.14.222",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)",
+   "gRPC over TLS"
+  ],
+  "http_ok": false,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "gaiatest.econet.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "econet.co.zw",
+  "origin": "seed",
+  "first_seen": 1797078378,
+  "fails": 0,
+  "alive": true,
+  "score": 99,
+  "latency": 25.6,
+  "tls": "TLSv1.3",
+  "alpn": "h2",
+  "ip": "104.18.14.222",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)",
+   "gRPC over TLS"
+  ],
+  "http_ok": false,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "kavha.econet.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "econet.co.zw",
+  "origin": "seed",
+  "first_seen": 1797078378,
+  "fails": 0,
+  "alive": true,
+  "score": 99,
+  "latency": 20.1,
+  "tls": "TLSv1.3",
+  "alpn": "h2",
+  "ip": "104.18.14.222",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)",
+   "gRPC over TLS"
+  ],
+  "http_ok": false,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "mykidzhub.econet.co.zw",
@@ -1527,7 +1238,7 @@
   "fails": 0,
   "alive": true,
   "score": 99,
-  "latency": 29.4,
+  "latency": 21.2,
   "tls": "TLSv1.3",
   "alpn": "h2",
   "ip": "104.18.14.222",
@@ -1541,8 +1252,8 @@
    "HTTP CONNECT proxy chain"
   ],
   "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "epg.econet.co.zw",
@@ -1554,10 +1265,10 @@
   "fails": 0,
   "alive": true,
   "score": 99,
-  "latency": 20.6,
+  "latency": 23.2,
   "tls": "TLSv1.3",
   "alpn": "h2",
-  "ip": "104.18.15.222",
+  "ip": "104.18.14.222",
   "protocols": [
    "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
    "Xray/V2Ray VLESS or VMess + WS + TLS",
@@ -1566,8 +1277,8 @@
    "gRPC over TLS"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "kioskfiscal.econet.co.zw",
@@ -1579,32 +1290,7 @@
   "fails": 0,
   "alive": true,
   "score": 99,
-  "latency": 21.6,
-  "tls": "TLSv1.3",
-  "alpn": "h2",
-  "ip": "104.18.14.222",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)",
-   "gRPC over TLS"
-  ],
-  "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "ewzexpresse.econet.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "econet.co.zw",
-  "origin": "seed",
-  "first_seen": 1797078378,
-  "fails": 0,
-  "alive": true,
-  "score": 99,
-  "latency": 23.0,
+  "latency": 23.8,
   "tls": "TLSv1.3",
   "alpn": "h2",
   "ip": "104.18.15.222",
@@ -1616,11 +1302,11 @@
    "gRPC over TLS"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
-  "host": "dialin.econet.co.zw",
+  "host": "ecosuregroups.econet.co.zw",
   "country": "ZW",
   "carrier": "Econet,NetOne,Telecel",
   "source": "econet.co.zw",
@@ -1629,10 +1315,10 @@
   "fails": 0,
   "alive": true,
   "score": 99,
-  "latency": 21.0,
+  "latency": 24.6,
   "tls": "TLSv1.3",
   "alpn": "h2",
-  "ip": "104.18.14.222",
+  "ip": "104.18.15.222",
   "protocols": [
    "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
    "Xray/V2Ray VLESS or VMess + WS + TLS",
@@ -1641,63 +1327,11 @@
    "gRPC over TLS"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
-  "host": "b2b.econet.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "econet.co.zw",
-  "origin": "seed",
-  "first_seen": 1797078378,
-  "fails": 0,
-  "alive": true,
-  "score": 99,
-  "latency": 22.9,
-  "tls": "TLSv1.3",
-  "alpn": "h2",
-  "ip": "104.18.14.222",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)",
-   "gRPC over TLS"
-  ],
-  "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "www.mykidzhub.econet.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "econet.co.zw",
-  "origin": "seed",
-  "first_seen": 1797078378,
-  "fails": 0,
-  "alive": true,
-  "score": 99,
-  "latency": 25.4,
-  "tls": "TLSv1.3",
-  "alpn": "h2",
-  "ip": "104.18.14.222",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)",
-   "gRPC over TLS",
-   "HTTP payload / WebSocket upgrade on port 80",
-   "HTTP CONNECT proxy chain"
-  ],
-  "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "testwebrtc.econet.co.zw",
+  "host": "office.econet.co.zw",
   "country": "ZW",
   "carrier": "Econet,NetOne,Telecel",
   "source": "econet.co.zw",
@@ -1718,11 +1352,11 @@
    "gRPC over TLS"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
-  "host": "bude.econet.co.zw",
+  "host": "dialin.econet.co.zw",
   "country": "ZW",
   "carrier": "Econet,NetOne,Telecel",
   "source": "econet.co.zw",
@@ -1731,7 +1365,7 @@
   "fails": 0,
   "alive": true,
   "score": 99,
-  "latency": 21.0,
+  "latency": 28.0,
   "tls": "TLSv1.3",
   "alpn": "h2",
   "ip": "104.18.15.222",
@@ -1743,8 +1377,110 @@
    "gRPC over TLS"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "b2b.econet.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "econet.co.zw",
+  "origin": "seed",
+  "first_seen": 1797078378,
+  "fails": 0,
+  "alive": true,
+  "score": 99,
+  "latency": 23.2,
+  "tls": "TLSv1.3",
+  "alpn": "h2",
+  "ip": "104.18.14.222",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)",
+   "gRPC over TLS"
+  ],
+  "http_ok": false,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "ecosuresalesapp.econet.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "econet.co.zw",
+  "origin": "seed",
+  "first_seen": 1797078378,
+  "fails": 0,
+  "alive": true,
+  "score": 99,
+  "latency": 20.7,
+  "tls": "TLSv1.3",
+  "alpn": "h2",
+  "ip": "104.18.15.222",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)",
+   "gRPC over TLS"
+  ],
+  "http_ok": false,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "b2bpayments.econet.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "econet.co.zw",
+  "origin": "seed",
+  "first_seen": 1797078378,
+  "fails": 0,
+  "alive": true,
+  "score": 99,
+  "latency": 21.8,
+  "tls": "TLSv1.3",
+  "alpn": "h2",
+  "ip": "104.18.14.222",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)",
+   "gRPC over TLS"
+  ],
+  "http_ok": false,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "www.mykidzhub.econet.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "econet.co.zw",
+  "origin": "seed",
+  "first_seen": 1797078378,
+  "fails": 0,
+  "alive": true,
+  "score": 99,
+  "latency": 23.0,
+  "tls": "TLSv1.3",
+  "alpn": "h2",
+  "ip": "104.18.14.222",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)",
+   "gRPC over TLS",
+   "HTTP payload / WebSocket upgrade on port 80",
+   "HTTP CONNECT proxy chain"
+  ],
+  "http_ok": true,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "www.subscriber.econet.co.zw",
@@ -1756,7 +1492,7 @@
   "fails": 0,
   "alive": true,
   "score": 99,
-  "latency": 24.0,
+  "latency": 20.9,
   "tls": "TLSv1.3",
   "alpn": "h2",
   "ip": "104.18.15.222",
@@ -1768,8 +1504,8 @@
    "gRPC over TLS"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "portal-hr1.econet.co.zw",
@@ -1781,10 +1517,10 @@
   "fails": 0,
   "alive": true,
   "score": 99,
-  "latency": 45.8,
+  "latency": 46.7,
   "tls": "TLSv1.3",
   "alpn": "h2",
-  "ip": "23.33.42.73",
+  "ip": "23.206.121.208",
   "protocols": [
    "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
    "Xray/V2Ray VLESS or VMess + WS + TLS",
@@ -1795,61 +1531,11 @@
    "HTTP CONNECT proxy chain"
   ],
   "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
-  "host": "ecosureauto.econet.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "econet.co.zw",
-  "origin": "seed",
-  "first_seen": 1797078378,
-  "fails": 0,
-  "alive": true,
-  "score": 99,
-  "latency": 21.9,
-  "tls": "TLSv1.3",
-  "alpn": "h2",
-  "ip": "104.18.14.222",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)",
-   "gRPC over TLS"
-  ],
-  "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "sandbox.b2bpayments.econet.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "econet.co.zw",
-  "origin": "seed",
-  "first_seen": 1797078378,
-  "fails": 0,
-  "alive": true,
-  "score": 99,
-  "latency": 20.5,
-  "tls": "TLSv1.3",
-  "alpn": "h2",
-  "ip": "104.18.14.222",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)",
-   "gRPC over TLS"
-  ],
-  "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "smsbot.econet.co.zw",
+  "host": "webconf.econet.co.zw",
   "country": "ZW",
   "carrier": "Econet,NetOne,Telecel",
   "source": "econet.co.zw",
@@ -1870,8 +1556,212 @@
    "gRPC over TLS"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "yonumbers.econet.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "econet.co.zw",
+  "origin": "seed",
+  "first_seen": 1797078378,
+  "fails": 0,
+  "alive": true,
+  "score": 99,
+  "latency": 23.7,
+  "tls": "TLSv1.3",
+  "alpn": "h2",
+  "ip": "104.18.14.222",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)",
+   "gRPC over TLS",
+   "HTTP payload / WebSocket upgrade on port 80",
+   "HTTP CONNECT proxy chain"
+  ],
+  "http_ok": true,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "servicedesk.econet.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "econet.co.zw",
+  "origin": "seed",
+  "first_seen": 1797078378,
+  "fails": 0,
+  "alive": true,
+  "score": 99,
+  "latency": 22.3,
+  "tls": "TLSv1.3",
+  "alpn": "h2",
+  "ip": "104.18.14.222",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)",
+   "gRPC over TLS"
+  ],
+  "http_ok": false,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "adservice.econet.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "econet.co.zw",
+  "origin": "seed",
+  "first_seen": 1797078378,
+  "fails": 0,
+  "alive": true,
+  "score": 99,
+  "latency": 21.0,
+  "tls": "TLSv1.3",
+  "alpn": "h2",
+  "ip": "104.18.15.222",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)",
+   "gRPC over TLS"
+  ],
+  "http_ok": false,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "scratchandwin.econet.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "econet.co.zw",
+  "origin": "seed",
+  "first_seen": 1797078378,
+  "fails": 0,
+  "alive": true,
+  "score": 99,
+  "latency": 21.9,
+  "tls": "TLSv1.3",
+  "alpn": "h2",
+  "ip": "104.18.15.222",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)",
+   "gRPC over TLS",
+   "HTTP payload / WebSocket upgrade on port 80",
+   "HTTP CONNECT proxy chain"
+  ],
+  "http_ok": true,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "queuemanagement.econet.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "econet.co.zw",
+  "origin": "seed",
+  "first_seen": 1797078378,
+  "fails": 0,
+  "alive": true,
+  "score": 99,
+  "latency": 21.8,
+  "tls": "TLSv1.3",
+  "alpn": "h2",
+  "ip": "104.18.15.222",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)",
+   "gRPC over TLS"
+  ],
+  "http_ok": false,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "ussd.econet.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "econet.co.zw",
+  "origin": "seed",
+  "first_seen": 1797078378,
+  "fails": 0,
+  "alive": true,
+  "score": 99,
+  "latency": 23.6,
+  "tls": "TLSv1.3",
+  "alpn": "h2",
+  "ip": "104.18.14.222",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)",
+   "gRPC over TLS"
+  ],
+  "http_ok": false,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "sandbox.b2bpayments.econet.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "econet.co.zw",
+  "origin": "seed",
+  "first_seen": 1797078378,
+  "fails": 0,
+  "alive": true,
+  "score": 99,
+  "latency": 33.1,
+  "tls": "TLSv1.3",
+  "alpn": "h2",
+  "ip": "104.18.14.222",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)",
+   "gRPC over TLS"
+  ],
+  "http_ok": false,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "smsbot.econet.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "econet.co.zw",
+  "origin": "seed",
+  "first_seen": 1797078378,
+  "fails": 0,
+  "alive": true,
+  "score": 99,
+  "latency": 26.7,
+  "tls": "TLSv1.3",
+  "alpn": "h2",
+  "ip": "104.18.15.222",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)",
+   "gRPC over TLS"
+  ],
+  "http_ok": false,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "interview.econet.co.zw",
@@ -1883,7 +1773,7 @@
   "fails": 0,
   "alive": true,
   "score": 99,
-  "latency": 21.5,
+  "latency": 20.6,
   "tls": "TLSv1.3",
   "alpn": "h2",
   "ip": "104.18.15.222",
@@ -1895,8 +1785,8 @@
    "gRPC over TLS"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "thumbs-hr1.econet.co.zw",
@@ -1908,10 +1798,10 @@
   "fails": 0,
   "alive": true,
   "score": 99,
-  "latency": 41.8,
+  "latency": 52.7,
   "tls": "TLSv1.3",
   "alpn": "h2",
-  "ip": "23.49.250.138",
+  "ip": "23.206.121.207",
   "protocols": [
    "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
    "Xray/V2Ray VLESS or VMess + WS + TLS",
@@ -1922,35 +1812,8 @@
    "HTTP CONNECT proxy chain"
   ],
   "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "auth-hr1.econet.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "econet.co.zw",
-  "origin": "seed",
-  "first_seen": 1797078378,
-  "fails": 0,
-  "alive": true,
-  "score": 99,
-  "latency": 42.7,
-  "tls": "TLSv1.3",
-  "alpn": "h2",
-  "ip": "23.33.42.77",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)",
-   "gRPC over TLS",
-   "HTTP payload / WebSocket upgrade on port 80",
-   "HTTP CONNECT proxy chain"
-  ],
-  "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "customerfeedback.econet.co.zw",
@@ -1962,7 +1825,7 @@
   "fails": 0,
   "alive": true,
   "score": 99,
-  "latency": 22.5,
+  "latency": 22.9,
   "tls": "TLSv1.3",
   "alpn": "h2",
   "ip": "104.18.14.222",
@@ -1974,8 +1837,8 @@
    "gRPC over TLS"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "lungisa.econet.co.zw",
@@ -1987,7 +1850,7 @@
   "fails": 0,
   "alive": true,
   "score": 99,
-  "latency": 21.1,
+  "latency": 24.9,
   "tls": "TLSv1.3",
   "alpn": "h2",
   "ip": "104.18.14.222",
@@ -2001,8 +1864,8 @@
    "HTTP CONNECT proxy chain"
   ],
   "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "buddiebeatz.econet.co.zw",
@@ -2014,10 +1877,10 @@
   "fails": 0,
   "alive": true,
   "score": 99,
-  "latency": 20.8,
+  "latency": 24.7,
   "tls": "TLSv1.3",
   "alpn": "h2",
-  "ip": "104.18.14.222",
+  "ip": "104.18.15.222",
   "protocols": [
    "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
    "Xray/V2Ray VLESS or VMess + WS + TLS",
@@ -2026,8 +1889,8 @@
    "gRPC over TLS"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "ecocashapp.econet.co.zw",
@@ -2039,57 +1902,7 @@
   "fails": 0,
   "alive": true,
   "score": 99,
-  "latency": 21.3,
-  "tls": "TLSv1.3",
-  "alpn": "h2",
-  "ip": "104.18.15.222",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)",
-   "gRPC over TLS"
-  ],
-  "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "wellness.econet.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "econet.co.zw",
-  "origin": "seed",
-  "first_seen": 1797078378,
-  "fails": 0,
-  "alive": true,
-  "score": 99,
-  "latency": 20.3,
-  "tls": "TLSv1.3",
-  "alpn": "h2",
-  "ip": "104.18.15.222",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)",
-   "gRPC over TLS"
-  ],
-  "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "omnicontact.econet.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "econet.co.zw",
-  "origin": "seed",
-  "first_seen": 1797078378,
-  "fails": 0,
-  "alive": true,
-  "score": 99,
-  "latency": 20.6,
+  "latency": 24.2,
   "tls": "TLSv1.3",
   "alpn": "h2",
   "ip": "104.18.14.222",
@@ -2101,11 +1914,11 @@
    "gRPC over TLS"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
-  "host": "kyc.econet.co.zw",
+  "host": "wellness.econet.co.zw",
   "country": "ZW",
   "carrier": "Econet,NetOne,Telecel",
   "source": "econet.co.zw",
@@ -2114,7 +1927,109 @@
   "fails": 0,
   "alive": true,
   "score": 99,
-  "latency": 22.2,
+  "latency": 24.0,
+  "tls": "TLSv1.3",
+  "alpn": "h2",
+  "ip": "104.18.14.222",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)",
+   "gRPC over TLS"
+  ],
+  "http_ok": false,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "omnicontact.econet.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "econet.co.zw",
+  "origin": "seed",
+  "first_seen": 1797078378,
+  "fails": 0,
+  "alive": true,
+  "score": 99,
+  "latency": 21.9,
+  "tls": "TLSv1.3",
+  "alpn": "h2",
+  "ip": "104.18.14.222",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)",
+   "gRPC over TLS"
+  ],
+  "http_ok": false,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "traveler.econet.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "econet.co.zw",
+  "origin": "seed",
+  "first_seen": 1797078378,
+  "fails": 0,
+  "alive": true,
+  "score": 99,
+  "latency": 29.9,
+  "tls": "TLSv1.3",
+  "alpn": "h2",
+  "ip": "104.18.14.222",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)",
+   "gRPC over TLS"
+  ],
+  "http_ok": false,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "payonline.econet.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "econet.co.zw",
+  "origin": "seed",
+  "first_seen": 1797078378,
+  "fails": 0,
+  "alive": true,
+  "score": 99,
+  "latency": 24.5,
+  "tls": "TLSv1.3",
+  "alpn": "h2",
+  "ip": "104.18.15.222",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)",
+   "gRPC over TLS",
+   "HTTP payload / WebSocket upgrade on port 80",
+   "HTTP CONNECT proxy chain"
+  ],
+  "http_ok": true,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "ess.econet.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "econet.co.zw",
+  "origin": "seed",
+  "first_seen": 1797078378,
+  "fails": 0,
+  "alive": true,
+  "score": 99,
+  "latency": 25.0,
   "tls": "TLSv1.3",
   "alpn": "h2",
   "ip": "104.18.15.222",
@@ -2126,8 +2041,8 @@
    "gRPC over TLS"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "yep.cbz.co.zw",
@@ -2139,7 +2054,34 @@
   "fails": 0,
   "alive": true,
   "score": 99,
-  "latency": 40.5,
+  "latency": 57.4,
+  "tls": "TLSv1.3",
+  "alpn": "h2",
+  "ip": "104.21.51.109",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)",
+   "gRPC over TLS",
+   "HTTP payload / WebSocket upgrade on port 80",
+   "HTTP CONNECT proxy chain"
+  ],
+  "http_ok": true,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "apply.cbz.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "cbz.co.zw",
+  "origin": "seed",
+  "first_seen": 1797078378,
+  "fails": 0,
+  "alive": true,
+  "score": 99,
+  "latency": 33.4,
   "tls": "TLSv1.3",
   "alpn": "h2",
   "ip": "172.67.179.126",
@@ -2153,134 +2095,8 @@
    "HTTP CONNECT proxy chain"
   ],
   "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "viewforms.cbz.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "cbz.co.zw",
-  "origin": "seed",
-  "first_seen": 1797078378,
-  "fails": 0,
-  "alive": true,
-  "score": 99,
-  "latency": 48.9,
-  "tls": "TLSv1.3",
-  "alpn": "h2",
-  "ip": "104.21.51.109",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)",
-   "gRPC over TLS",
-   "HTTP payload / WebSocket upgrade on port 80",
-   "HTTP CONNECT proxy chain"
-  ],
-  "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "apply.cbz.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "cbz.co.zw",
-  "origin": "seed",
-  "first_seen": 1797078378,
-  "fails": 0,
-  "alive": true,
-  "score": 99,
-  "latency": 35.5,
-  "tls": "TLSv1.3",
-  "alpn": "h2",
-  "ip": "104.21.51.109",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)",
-   "gRPC over TLS",
-   "HTTP payload / WebSocket upgrade on port 80",
-   "HTTP CONNECT proxy chain"
-  ],
-  "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "portal.econet.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "econet.co.zw",
-  "first_seen": 1797076453,
-  "fails": 0,
-  "alive": true,
-  "score": 98,
-  "latency": 71.8,
-  "tls": "TLSv1.3",
-  "alpn": "h2",
-  "ip": "104.18.14.222",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)",
-   "gRPC over TLS"
-  ],
-  "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "econet.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "econet.co.zw",
-  "first_seen": 1797076453,
-  "fails": 0,
-  "alive": true,
-  "score": 98,
-  "latency": 74.7,
-  "tls": "TLSv1.3",
-  "alpn": "h2",
-  "ip": "104.18.14.222",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)",
-   "gRPC over TLS"
-  ],
-  "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "cdn.econet.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "econet.co.zw",
-  "first_seen": 1797076453,
-  "fails": 0,
-  "alive": true,
-  "score": 98,
-  "latency": 72.1,
-  "tls": "TLSv1.3",
-  "alpn": "h2",
-  "ip": "104.18.14.222",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)",
-   "gRPC over TLS"
-  ],
-  "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "mail.zol.co.zw",
@@ -2291,7 +2107,7 @@
   "fails": 0,
   "alive": true,
   "score": 98,
-  "latency": 60.9,
+  "latency": 74.8,
   "tls": "TLSv1.3",
   "alpn": "h2",
   "ip": "216.40.42.5",
@@ -2305,11 +2121,11 @@
    "HTTP CONNECT proxy chain"
   ],
   "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
-  "host": "selfcare.ecocash.co.zw",
+  "host": "www.ecocash.co.zw",
   "country": "ZW",
   "carrier": "Econet,NetOne,Telecel",
   "source": "ecocash.co.zw",
@@ -2317,7 +2133,7 @@
   "fails": 0,
   "alive": true,
   "score": 98,
-  "latency": 60.4,
+  "latency": 68.5,
   "tls": "TLSv1.3",
   "alpn": "h2",
   "ip": "104.18.18.195",
@@ -2331,11 +2147,168 @@
    "HTTP CONNECT proxy chain"
   ],
   "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
-  "host": "apiresponder-hr1.econet.co.zw",
+  "host": "selfcare.ecocash.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "ecocash.co.zw",
+  "first_seen": 1797076453,
+  "fails": 0,
+  "alive": true,
+  "score": 98,
+  "latency": 69.7,
+  "tls": "TLSv1.3",
+  "alpn": "h2",
+  "ip": "104.18.19.195",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)",
+   "gRPC over TLS",
+   "HTTP payload / WebSocket upgrade on port 80",
+   "HTTP CONNECT proxy chain"
+  ],
+  "http_ok": true,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "ecocash.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "ecocash.co.zw",
+  "first_seen": 1797076453,
+  "fails": 0,
+  "alive": true,
+  "score": 98,
+  "latency": 80.1,
+  "tls": "TLSv1.3",
+  "alpn": "h2",
+  "ip": "104.18.19.195",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)",
+   "gRPC over TLS",
+   "HTTP payload / WebSocket upgrade on port 80",
+   "HTTP CONNECT proxy chain"
+  ],
+  "http_ok": true,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "www.cloudflare.com",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "ecocash.co.zw",
+  "first_seen": 1797076453,
+  "fails": 0,
+  "alive": true,
+  "score": 98,
+  "latency": 69.0,
+  "tls": "TLSv1.3",
+  "alpn": "h2",
+  "ip": "104.16.123.96",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)",
+   "gRPC over TLS",
+   "HTTP payload / WebSocket upgrade on port 80",
+   "HTTP CONNECT proxy chain"
+  ],
+  "http_ok": true,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "herald.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "herald.co.zw",
+  "first_seen": 1797076453,
+  "fails": 0,
+  "alive": true,
+  "score": 98,
+  "latency": 79.9,
+  "tls": "TLSv1.3",
+  "alpn": "h2",
+  "ip": "104.21.70.33",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)",
+   "gRPC over TLS",
+   "HTTP payload / WebSocket upgrade on port 80",
+   "HTTP CONNECT proxy chain"
+  ],
+  "http_ok": true,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "www.herald.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "herald.co.zw",
+  "first_seen": 1797076453,
+  "fails": 0,
+  "alive": true,
+  "score": 98,
+  "latency": 83.2,
+  "tls": "TLSv1.3",
+  "alpn": "h2",
+  "ip": "172.67.218.210",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)",
+   "gRPC over TLS",
+   "HTTP payload / WebSocket upgrade on port 80",
+   "HTTP CONNECT proxy chain"
+  ],
+  "http_ok": true,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "tools.techzim.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "techzim.co.zw",
+  "origin": "seed",
+  "first_seen": 1797076998,
+  "fails": 0,
+  "alive": true,
+  "score": 98,
+  "latency": 80.2,
+  "tls": "TLSv1.3",
+  "alpn": "h2",
+  "ip": "104.21.65.209",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)",
+   "gRPC over TLS",
+   "HTTP payload / WebSocket upgrade on port 80",
+   "HTTP CONNECT proxy chain"
+  ],
+  "http_ok": true,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "developer.econet.co.zw",
   "country": "ZW",
   "carrier": "Econet,NetOne,Telecel",
   "source": "econet.co.zw",
@@ -2344,10 +2317,10 @@
   "fails": 0,
   "alive": true,
   "score": 98,
-  "latency": 80.8,
+  "latency": 64.6,
   "tls": "TLSv1.3",
   "alpn": "h2",
-  "ip": "23.49.250.166",
+  "ip": "104.21.41.182",
   "protocols": [
    "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
    "Xray/V2Ray VLESS or VMess + WS + TLS",
@@ -2358,11 +2331,11 @@
    "HTTP CONNECT proxy chain"
   ],
   "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
-  "host": "ecocloud.econet.co.zw",
+  "host": "auth-hr1.econet.co.zw",
   "country": "ZW",
   "carrier": "Econet,NetOne,Telecel",
   "source": "econet.co.zw",
@@ -2370,11 +2343,11 @@
   "first_seen": 1797078378,
   "fails": 0,
   "alive": true,
-  "score": 97,
-  "latency": 109.2,
+  "score": 98,
+  "latency": 86.1,
   "tls": "TLSv1.3",
   "alpn": "h2",
-  "ip": "23.33.42.77",
+  "ip": "23.44.131.217",
   "protocols": [
    "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
    "Xray/V2Ray VLESS or VMess + WS + TLS",
@@ -2385,8 +2358,35 @@
    "HTTP CONNECT proxy chain"
   ],
   "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "viewforms.cbz.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "cbz.co.zw",
+  "origin": "seed",
+  "first_seen": 1797078378,
+  "fails": 0,
+  "alive": true,
+  "score": 98,
+  "latency": 70.1,
+  "tls": "TLSv1.3",
+  "alpn": "h2",
+  "ip": "172.67.179.126",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)",
+   "gRPC over TLS",
+   "HTTP payload / WebSocket upgrade on port 80",
+   "HTTP CONNECT proxy chain"
+  ],
+  "http_ok": true,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "email.zol.co.zw",
@@ -2398,10 +2398,10 @@
   "fails": 0,
   "alive": true,
   "score": 97,
-  "latency": 128.3,
+  "latency": 128.5,
   "tls": "TLSv1.3",
   "alpn": "h2",
-  "ip": "54.183.0.47",
+  "ip": "13.52.43.40",
   "protocols": [
    "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
    "Xray/V2Ray VLESS or VMess + WS + TLS",
@@ -2412,8 +2412,8 @@
    "HTTP CONNECT proxy chain"
   ],
   "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "portal.stanbicbank.co.zw",
@@ -2425,10 +2425,10 @@
   "fails": 0,
   "alive": true,
   "score": 97,
-  "latency": 128.0,
+  "latency": 112.0,
   "tls": "TLSv1.3",
   "alpn": "h2",
-  "ip": "23.49.250.147",
+  "ip": "23.44.131.202",
   "protocols": [
    "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
    "Xray/V2Ray VLESS or VMess + WS + TLS",
@@ -2437,8 +2437,8 @@
    "gRPC over TLS"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "playandwin.econet.co.zw",
@@ -2450,7 +2450,7 @@
   "fails": 0,
   "alive": true,
   "score": 96,
-  "latency": 160.8,
+  "latency": 154.0,
   "tls": "TLSv1.3",
   "alpn": "h2",
   "ip": "52.50.202.93",
@@ -2464,8 +2464,8 @@
    "HTTP CONNECT proxy chain"
   ],
   "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "facilities.econet.co.zw",
@@ -2477,7 +2477,7 @@
   "fails": 0,
   "alive": true,
   "score": 96,
-  "latency": 161.8,
+  "latency": 155.9,
   "tls": "TLSv1.3",
   "alpn": "h2",
   "ip": "52.40.250.164",
@@ -2491,8 +2491,34 @@
    "HTTP CONNECT proxy chain"
   ],
   "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "telecel.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "telecel.co.zw",
+  "first_seen": 1797076453,
+  "fails": 0,
+  "alive": true,
+  "score": 95,
+  "latency": 202.6,
+  "tls": "TLSv1.3",
+  "alpn": "h2",
+  "ip": "192.124.249.165",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)",
+   "gRPC over TLS",
+   "HTTP payload / WebSocket upgrade on port 80",
+   "HTTP CONNECT proxy chain"
+  ],
+  "http_ok": true,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "tracking.service.fbc.co.zw",
@@ -2504,32 +2530,7 @@
   "fails": 0,
   "alive": true,
   "score": 95,
-  "latency": 189.7,
-  "tls": "TLSv1.3",
-  "alpn": "h2",
-  "ip": "18.198.218.66",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)",
-   "gRPC over TLS"
-  ],
-  "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "tracking.contact.fbc.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "fbc.co.zw",
-  "origin": "seed",
-  "first_seen": 1797076998,
-  "fails": 0,
-  "alive": true,
-  "score": 95,
-  "latency": 185.6,
+  "latency": 202.2,
   "tls": "TLSv1.3",
   "alpn": "h2",
   "ip": "18.198.163.56",
@@ -2541,8 +2542,33 @@
    "gRPC over TLS"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "tracking.contact.fbc.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "fbc.co.zw",
+  "origin": "seed",
+  "first_seen": 1797076998,
+  "fails": 0,
+  "alive": true,
+  "score": 95,
+  "latency": 191.6,
+  "tls": "TLSv1.3",
+  "alpn": "h2",
+  "ip": "18.198.218.66",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)",
+   "gRPC over TLS"
+  ],
+  "http_ok": false,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "www.telecel.co.zw",
@@ -2553,7 +2579,7 @@
   "fails": 0,
   "alive": true,
   "score": 94,
-  "latency": 254.8,
+  "latency": 252.6,
   "tls": "TLSv1.3",
   "alpn": "h2",
   "ip": "95.216.88.154",
@@ -2567,8 +2593,8 @@
    "HTTP CONNECT proxy chain"
   ],
   "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "rewards.cbz.co.zw",
@@ -2580,10 +2606,10 @@
   "fails": 0,
   "alive": true,
   "score": 91,
-  "latency": 156.2,
+  "latency": 153.5,
   "tls": "TLSv1.3",
   "alpn": null,
-  "ip": "54.228.78.104",
+  "ip": "52.212.90.227",
   "protocols": [
    "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
    "Xray/V2Ray VLESS or VMess + WS + TLS",
@@ -2593,8 +2619,8 @@
    "HTTP CONNECT proxy chain"
   ],
   "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "mirror.zol.co.zw",
@@ -2606,7 +2632,7 @@
   "fails": 0,
   "alive": true,
   "score": 90,
-  "latency": 392.5,
+  "latency": 394.8,
   "tls": "TLSv1.3",
   "alpn": "h2",
   "ip": "197.155.77.1",
@@ -2620,8 +2646,8 @@
    "HTTP CONNECT proxy chain"
   ],
   "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "www.quatrohaus.com",
@@ -2633,7 +2659,7 @@
   "fails": 0,
   "alive": true,
   "score": 89,
-  "latency": 427.7,
+  "latency": 431.3,
   "tls": "TLSv1.3",
   "alpn": "h2",
   "ip": "139.84.236.168",
@@ -2647,8 +2673,8 @@
    "HTTP CONNECT proxy chain"
   ],
   "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "nedbank.co.zw",
@@ -2660,7 +2686,7 @@
   "fails": 0,
   "alive": true,
   "score": 89,
-  "latency": 434.0,
+  "latency": 430.2,
   "tls": "TLSv1.3",
   "alpn": "h2",
   "ip": "150.171.109.5",
@@ -2674,8 +2700,8 @@
    "HTTP CONNECT proxy chain"
   ],
   "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "apps.netone.co.zw",
@@ -2686,7 +2712,7 @@
   "fails": 0,
   "alive": true,
   "score": 88,
-  "latency": 469.3,
+  "latency": 473.4,
   "tls": "TLSv1.3",
   "alpn": "h2",
   "ip": "102.128.78.43",
@@ -2698,8 +2724,8 @@
    "gRPC over TLS"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "thepulse.fbc.co.zw",
@@ -2711,7 +2737,7 @@
   "fails": 0,
   "alive": true,
   "score": 88,
-  "latency": 469.5,
+  "latency": 472.7,
   "tls": "TLSv1.3",
   "alpn": "h2",
   "ip": "196.216.224.208",
@@ -2723,8 +2749,8 @@
    "gRPC over TLS"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "bes.fbc.co.zw",
@@ -2736,7 +2762,7 @@
   "fails": 0,
   "alive": true,
   "score": 88,
-  "latency": 465.4,
+  "latency": 466.6,
   "tls": "TLSv1.3",
   "alpn": "h2",
   "ip": "196.216.224.208",
@@ -2748,8 +2774,8 @@
    "gRPC over TLS"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "diasurance.fbc.co.zw",
@@ -2761,7 +2787,7 @@
   "fails": 0,
   "alive": true,
   "score": 88,
-  "latency": 469.6,
+  "latency": 472.0,
   "tls": "TLSv1.3",
   "alpn": "h2",
   "ip": "196.216.224.208",
@@ -2773,8 +2799,8 @@
    "gRPC over TLS"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "xcally.fbc.co.zw",
@@ -2786,7 +2812,7 @@
   "fails": 0,
   "alive": true,
   "score": 88,
-  "latency": 473.3,
+  "latency": 468.7,
   "tls": "TLSv1.3",
   "alpn": "h2",
   "ip": "196.216.224.184",
@@ -2798,33 +2824,8 @@
    "gRPC over TLS"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "econetplatinum.econet.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "econet.co.zw",
-  "origin": "seed",
-  "first_seen": 1797078378,
-  "fails": 0,
-  "alive": true,
-  "score": 88,
-  "latency": 495.9,
-  "tls": "TLSv1.3",
-  "alpn": "h2",
-  "ip": "217.15.118.35",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)",
-   "gRPC over TLS"
-  ],
-  "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "loyaltymobi.econet.co.zw",
@@ -2836,7 +2837,7 @@
   "fails": 0,
   "alive": true,
   "score": 88,
-  "latency": 462.1,
+  "latency": 468.6,
   "tls": "TLSv1.3",
   "alpn": "h2",
   "ip": "77.246.51.121",
@@ -2848,35 +2849,8 @@
    "gRPC over TLS"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "econetm2m.econet.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "econet.co.zw",
-  "origin": "seed",
-  "first_seen": 1797078378,
-  "fails": 0,
-  "alive": true,
-  "score": 88,
-  "latency": 498.2,
-  "tls": "TLSv1.3",
-  "alpn": "h2",
-  "ip": "217.15.118.192",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)",
-   "gRPC over TLS",
-   "HTTP payload / WebSocket upgrade on port 80",
-   "HTTP CONNECT proxy chain"
-  ],
-  "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "digital.econet.co.zw",
@@ -2888,7 +2862,7 @@
   "fails": 0,
   "alive": true,
   "score": 88,
-  "latency": 467.1,
+  "latency": 466.5,
   "tls": "TLSv1.3",
   "alpn": "h2",
   "ip": "41.60.53.84",
@@ -2900,8 +2874,8 @@
    "gRPC over TLS"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "callstatus.econet.co.zw",
@@ -2913,7 +2887,7 @@
   "fails": 0,
   "alive": true,
   "score": 88,
-  "latency": 491.2,
+  "latency": 495.0,
   "tls": "TLSv1.3",
   "alpn": "h2",
   "ip": "217.15.118.196",
@@ -2927,8 +2901,8 @@
    "HTTP CONNECT proxy chain"
   ],
   "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "sage300ess.econet.co.zw",
@@ -2940,7 +2914,7 @@
   "fails": 0,
   "alive": true,
   "score": 88,
-  "latency": 494.8,
+  "latency": 499.8,
   "tls": "TLSv1.3",
   "alpn": "h2",
   "ip": "217.15.118.63",
@@ -2952,8 +2926,34 @@
    "gRPC over TLS"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "www.winners.econet.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "econet.co.zw",
+  "origin": "seed",
+  "first_seen": 1797078378,
+  "fails": 0,
+  "alive": true,
+  "score": 88,
+  "latency": 255.0,
+  "tls": "TLSv1.2",
+  "alpn": "h2",
+  "ip": "8.208.121.79",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "gRPC over TLS",
+   "HTTP payload / WebSocket upgrade on port 80",
+   "HTTP CONNECT proxy chain"
+  ],
+  "http_ok": true,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "mobilemessaging.econet.co.zw",
@@ -2965,7 +2965,7 @@
   "fails": 0,
   "alive": true,
   "score": 88,
-  "latency": 491.9,
+  "latency": 496.9,
   "tls": "TLSv1.3",
   "alpn": "h2",
   "ip": "217.15.118.160",
@@ -2977,8 +2977,8 @@
    "gRPC over TLS"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "assessments.cbz.co.zw",
@@ -2990,7 +2990,7 @@
   "fails": 0,
   "alive": true,
   "score": 88,
-  "latency": 466.6,
+  "latency": 471.5,
   "tls": "TLSv1.3",
   "alpn": "h2",
   "ip": "41.173.192.53",
@@ -3004,8 +3004,8 @@
    "HTTP CONNECT proxy chain"
   ],
   "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "draws.zol.co.zw",
@@ -3017,7 +3017,7 @@
   "fails": 0,
   "alive": true,
   "score": 88,
-  "latency": 469.7,
+  "latency": 468.9,
   "tls": "TLSv1.3",
   "alpn": "h2",
   "ip": "197.211.237.153",
@@ -3031,8 +3031,8 @@
    "HTTP CONNECT proxy chain"
   ],
   "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "mail.pindula.co.zw",
@@ -3044,7 +3044,7 @@
   "fails": 0,
   "alive": true,
   "score": 87,
-  "latency": 275.4,
+  "latency": 286.6,
   "tls": "TLSv1.2",
   "alpn": "h2",
   "ip": "185.124.160.47",
@@ -3057,8 +3057,8 @@
    "HTTP CONNECT proxy chain"
   ],
   "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "pindula.co.zw",
@@ -3070,7 +3070,7 @@
   "fails": 0,
   "alive": true,
   "score": 87,
-  "latency": 271.2,
+  "latency": 282.7,
   "tls": "TLSv1.2",
   "alpn": "h2",
   "ip": "185.124.160.47",
@@ -3083,8 +3083,8 @@
    "HTTP CONNECT proxy chain"
   ],
   "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "www.pindula.co.zw",
@@ -3096,7 +3096,7 @@
   "fails": 0,
   "alive": true,
   "score": 87,
-  "latency": 270.0,
+  "latency": 281.9,
   "tls": "TLSv1.2",
   "alpn": "h2",
   "ip": "185.124.160.47",
@@ -3109,8 +3109,8 @@
    "HTTP CONNECT proxy chain"
   ],
   "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "ceshhar.econet.co.zw",
@@ -3122,7 +3122,7 @@
   "fails": 0,
   "alive": true,
   "score": 87,
-  "latency": 507.6,
+  "latency": 517.8,
   "tls": "TLSv1.3",
   "alpn": "h2",
   "ip": "217.15.118.240",
@@ -3134,8 +3134,60 @@
    "gRPC over TLS"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "econetplatinum.econet.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "econet.co.zw",
+  "origin": "seed",
+  "first_seen": 1797078378,
+  "fails": 0,
+  "alive": true,
+  "score": 87,
+  "latency": 513.2,
+  "tls": "TLSv1.3",
+  "alpn": "h2",
+  "ip": "217.15.118.35",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)",
+   "gRPC over TLS"
+  ],
+  "http_ok": false,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "econetm2m.econet.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "econet.co.zw",
+  "origin": "seed",
+  "first_seen": 1797078378,
+  "fails": 0,
+  "alive": true,
+  "score": 87,
+  "latency": 515.4,
+  "tls": "TLSv1.3",
+  "alpn": "h2",
+  "ip": "217.15.118.192",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)",
+   "gRPC over TLS",
+   "HTTP payload / WebSocket upgrade on port 80",
+   "HTTP CONNECT proxy chain"
+  ],
+  "http_ok": true,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "yogamezhub.econet.co.zw",
@@ -3147,7 +3199,7 @@
   "fails": 0,
   "alive": true,
   "score": 87,
-  "latency": 532.9,
+  "latency": 524.7,
   "tls": "TLSv1.3",
   "alpn": "h2",
   "ip": "217.15.118.81",
@@ -3159,8 +3211,8 @@
    "gRPC over TLS"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "www.wiki.pindula.co.zw",
@@ -3172,7 +3224,7 @@
   "fails": 0,
   "alive": true,
   "score": 87,
-  "latency": 267.2,
+  "latency": 271.5,
   "tls": "TLSv1.2",
   "alpn": "h2",
   "ip": "185.124.160.47",
@@ -3185,8 +3237,8 @@
    "HTTP CONNECT proxy chain"
   ],
   "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "admin.pindula.co.zw",
@@ -3198,7 +3250,7 @@
   "fails": 0,
   "alive": true,
   "score": 87,
-  "latency": 264.8,
+  "latency": 270.9,
   "tls": "TLSv1.2",
   "alpn": "h2",
   "ip": "185.124.160.134",
@@ -3211,8 +3263,8 @@
    "HTTP CONNECT proxy chain"
   ],
   "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "wiki.pindula.co.zw",
@@ -3224,7 +3276,7 @@
   "fails": 0,
   "alive": true,
   "score": 87,
-  "latency": 275.6,
+  "latency": 272.9,
   "tls": "TLSv1.2",
   "alpn": "h2",
   "ip": "185.124.160.47",
@@ -3237,8 +3289,8 @@
    "HTTP CONNECT proxy chain"
   ],
   "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "parsoid.pindula.co.zw",
@@ -3250,7 +3302,7 @@
   "fails": 0,
   "alive": true,
   "score": 87,
-  "latency": 275.3,
+  "latency": 270.7,
   "tls": "TLSv1.2",
   "alpn": "h2",
   "ip": "185.124.160.47",
@@ -3263,34 +3315,8 @@
    "HTTP CONNECT proxy chain"
   ],
   "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "www.winners.econet.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "econet.co.zw",
-  "origin": "seed",
-  "first_seen": 1797078378,
-  "fails": 0,
-  "alive": true,
-  "score": 86,
-  "latency": 305.4,
-  "tls": "TLSv1.2",
-  "alpn": "h2",
-  "ip": "8.208.121.79",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "gRPC over TLS",
-   "HTTP payload / WebSocket upgrade on port 80",
-   "HTTP CONNECT proxy chain"
-  ],
-  "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "firstcapitalbank.co.zw",
@@ -3302,7 +3328,7 @@
   "fails": 0,
   "alive": true,
   "score": 86,
-  "latency": 544.6,
+  "latency": 543.4,
   "tls": "TLSv1.3",
   "alpn": "h2",
   "ip": "102.222.106.68",
@@ -3316,8 +3342,8 @@
    "HTTP CONNECT proxy chain"
   ],
   "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "api.econet.co.zw",
@@ -3328,7 +3354,7 @@
   "fails": 0,
   "alive": true,
   "score": 83,
-  "latency": 465.5,
+  "latency": 482.6,
   "tls": "TLSv1.3",
   "alpn": "http/1.1",
   "ip": "217.15.122.100",
@@ -3339,8 +3365,8 @@
    "VLESS + TLS1.3 (low fingerprint)"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "www.netone.co.zw",
@@ -3351,7 +3377,7 @@
   "fails": 0,
   "alive": true,
   "score": 83,
-  "latency": 481.7,
+  "latency": 476.7,
   "tls": "TLSv1.3",
   "alpn": "http/1.1",
   "ip": "102.128.78.36",
@@ -3362,8 +3388,8 @@
    "VLESS + TLS1.3 (low fingerprint)"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "netone.co.zw",
@@ -3374,7 +3400,7 @@
   "fails": 0,
   "alive": true,
   "score": 83,
-  "latency": 468.1,
+  "latency": 472.1,
   "tls": "TLSv1.3",
   "alpn": "http/1.1",
   "ip": "102.128.78.36",
@@ -3385,8 +3411,8 @@
    "VLESS + TLS1.3 (low fingerprint)"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "whatsapp.netone.co.zw",
@@ -3398,7 +3424,7 @@
   "fails": 0,
   "alive": true,
   "score": 83,
-  "latency": 472.4,
+  "latency": 461.7,
   "tls": "TLSv1.3",
   "alpn": "http/1.1",
   "ip": "102.128.78.144",
@@ -3409,8 +3435,8 @@
    "VLESS + TLS1.3 (low fingerprint)"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "zero.pindula.co.zw",
@@ -3422,7 +3448,7 @@
   "fails": 0,
   "alive": true,
   "score": 83,
-  "latency": 253.1,
+  "latency": 249.0,
   "tls": "TLSv1.2",
   "alpn": "http/1.1",
   "ip": "34.105.233.25",
@@ -3434,8 +3460,8 @@
    "HTTP CONNECT proxy chain"
   ],
   "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "api.techzim.co.zw",
@@ -3447,7 +3473,7 @@
   "fails": 0,
   "alive": true,
   "score": 83,
-  "latency": 250.8,
+  "latency": 247.7,
   "tls": "TLSv1.2",
   "alpn": "http/1.1",
   "ip": "34.105.233.25",
@@ -3459,8 +3485,8 @@
    "HTTP CONNECT proxy chain"
   ],
   "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "internetbanking.fbc.co.zw",
@@ -3472,7 +3498,7 @@
   "fails": 0,
   "alive": true,
   "score": 83,
-  "latency": 468.2,
+  "latency": 472.0,
   "tls": "TLSv1.3",
   "alpn": "http/1.1",
   "ip": "196.216.224.210",
@@ -3483,8 +3509,8 @@
    "VLESS + TLS1.3 (low fingerprint)"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "mambure202.fbc.co.zw",
@@ -3496,7 +3522,7 @@
   "fails": 0,
   "alive": true,
   "score": 83,
-  "latency": 464.6,
+  "latency": 461.0,
   "tls": "TLSv1.3",
   "alpn": "http/1.1",
   "ip": "196.216.224.180",
@@ -3507,8 +3533,8 @@
    "VLESS + TLS1.3 (low fingerprint)"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "yamurailearn.econet.co.zw",
@@ -3520,7 +3546,7 @@
   "fails": 0,
   "alive": true,
   "score": 83,
-  "latency": 478.8,
+  "latency": 467.5,
   "tls": "TLSv1.3",
   "alpn": "http/1.1",
   "ip": "41.60.53.79",
@@ -3531,8 +3557,8 @@
    "VLESS + TLS1.3 (low fingerprint)"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "evfm.econet.co.zw",
@@ -3544,7 +3570,7 @@
   "fails": 0,
   "alive": true,
   "score": 83,
-  "latency": 463.7,
+  "latency": 465.9,
   "tls": "TLSv1.3",
   "alpn": "http/1.1",
   "ip": "41.60.53.69",
@@ -3555,8 +3581,8 @@
    "VLESS + TLS1.3 (low fingerprint)"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "yamurailearnx.econet.co.zw",
@@ -3568,7 +3594,7 @@
   "fails": 0,
   "alive": true,
   "score": 83,
-  "latency": 465.2,
+  "latency": 465.3,
   "tls": "TLSv1.3",
   "alpn": "http/1.1",
   "ip": "41.60.53.58",
@@ -3579,8 +3605,8 @@
    "VLESS + TLS1.3 (low fingerprint)"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "shopautomation.econet.co.zw",
@@ -3592,7 +3618,7 @@
   "fails": 0,
   "alive": true,
   "score": 83,
-  "latency": 467.0,
+  "latency": 463.9,
   "tls": "TLSv1.3",
   "alpn": "http/1.1",
   "ip": "41.60.53.99",
@@ -3603,8 +3629,8 @@
    "VLESS + TLS1.3 (low fingerprint)"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "onlineshop.econet.co.zw",
@@ -3616,7 +3642,7 @@
   "fails": 0,
   "alive": true,
   "score": 83,
-  "latency": 461.0,
+  "latency": 460.4,
   "tls": "TLSv1.3",
   "alpn": "http/1.1",
   "ip": "41.60.53.52",
@@ -3629,56 +3655,8 @@
    "HTTP CONNECT proxy chain"
   ],
   "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "devops.econet.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "econet.co.zw",
-  "origin": "seed",
-  "first_seen": 1797078378,
-  "fails": 0,
-  "alive": true,
-  "score": 83,
-  "latency": 498.8,
-  "tls": "TLSv1.3",
-  "alpn": "http/1.1",
-  "ip": "217.15.118.210",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)"
-  ],
-  "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "incmanagement.econet.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "econet.co.zw",
-  "origin": "seed",
-  "first_seen": 1797078378,
-  "fails": 0,
-  "alive": true,
-  "score": 83,
-  "latency": 499.4,
-  "tls": "TLSv1.3",
-  "alpn": "http/1.1",
-  "ip": "217.15.118.223",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)"
-  ],
-  "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "chatbot.econet.co.zw",
@@ -3690,7 +3668,7 @@
   "fails": 0,
   "alive": true,
   "score": 83,
-  "latency": 494.0,
+  "latency": 496.8,
   "tls": "TLSv1.3",
   "alpn": "http/1.1",
   "ip": "217.15.118.144",
@@ -3701,32 +3679,8 @@
    "VLESS + TLS1.3 (low fingerprint)"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "sdp.web.econet.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "econet.co.zw",
-  "origin": "seed",
-  "first_seen": 1797078378,
-  "fails": 0,
-  "alive": true,
-  "score": 83,
-  "latency": 493.4,
-  "tls": "TLSv1.3",
-  "alpn": "http/1.1",
-  "ip": "217.15.118.241",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)"
-  ],
-  "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "testonboarding.cbz.co.zw",
@@ -3738,7 +3692,7 @@
   "fails": 0,
   "alive": true,
   "score": 83,
-  "latency": 470.9,
+  "latency": 468.5,
   "tls": "TLSv1.3",
   "alpn": "http/1.1",
   "ip": "41.173.192.51",
@@ -3749,8 +3703,8 @@
    "VLESS + TLS1.3 (low fingerprint)"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "cbzonline.cbz.co.zw",
@@ -3762,7 +3716,7 @@
   "fails": 0,
   "alive": true,
   "score": 83,
-  "latency": 469.1,
+  "latency": 467.4,
   "tls": "TLSv1.3",
   "alpn": "http/1.1",
   "ip": "41.173.192.50",
@@ -3773,32 +3727,8 @@
    "VLESS + TLS1.3 (low fingerprint)"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "nmbz.co.zw",
-  "country": "ZW",
-  "carrier": "",
-  "source": "known-zr",
-  "origin": "known zero-rated list",
-  "first_seen": 1797187965,
-  "fails": 0,
-  "alive": true,
-  "score": 83,
-  "latency": 479.5,
-  "tls": "TLSv1.3",
-  "alpn": "http/1.1",
-  "ip": "197.155.228.113",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)"
-  ],
-  "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "api-prod.developer.econet.co.zw",
@@ -3810,10 +3740,10 @@
   "fails": 0,
   "alive": true,
   "score": 82,
-  "latency": 276.0,
+  "latency": 279.3,
   "tls": "TLSv1.2",
   "alpn": "http/1.1",
-  "ip": "3.76.205.47",
+  "ip": "3.72.78.33",
   "protocols": [
    "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
    "Xray/V2Ray VLESS or VMess + WS + TLS",
@@ -3822,8 +3752,104 @@
    "HTTP CONNECT proxy chain"
   ],
   "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "devops.econet.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "econet.co.zw",
+  "origin": "seed",
+  "first_seen": 1797078378,
+  "fails": 0,
+  "alive": true,
+  "score": 82,
+  "latency": 514.0,
+  "tls": "TLSv1.3",
+  "alpn": "http/1.1",
+  "ip": "217.15.118.210",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)"
+  ],
+  "http_ok": false,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "incmanagement.econet.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "econet.co.zw",
+  "origin": "seed",
+  "first_seen": 1797078378,
+  "fails": 0,
+  "alive": true,
+  "score": 82,
+  "latency": 506.6,
+  "tls": "TLSv1.3",
+  "alpn": "http/1.1",
+  "ip": "217.15.118.223",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)"
+  ],
+  "http_ok": false,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "sdp.web.econet.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "econet.co.zw",
+  "origin": "seed",
+  "first_seen": 1797078378,
+  "fails": 0,
+  "alive": true,
+  "score": 82,
+  "latency": 503.4,
+  "tls": "TLSv1.3",
+  "alpn": "http/1.1",
+  "ip": "217.15.118.241",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)"
+  ],
+  "http_ok": false,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "mail.fbc.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "fbc.co.zw",
+  "origin": "seed",
+  "first_seen": 1797076998,
+  "fails": 0,
+  "alive": true,
+  "score": 78,
+  "latency": 694.9,
+  "tls": "TLSv1.3",
+  "alpn": null,
+  "ip": "196.216.224.12",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)"
+  ],
+  "http_ok": false,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "obdx.cbz.co.zw",
@@ -3835,7 +3861,7 @@
   "fails": 0,
   "alive": true,
   "score": 78,
-  "latency": 697.6,
+  "latency": 694.3,
   "tls": "TLSv1.3",
   "alpn": null,
   "ip": "41.173.193.87",
@@ -3846,8 +3872,8 @@
    "VLESS + TLS1.3 (low fingerprint)"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "ravpn.cbz.co.zw",
@@ -3859,7 +3885,7 @@
   "fails": 0,
   "alive": true,
   "score": 78,
-  "latency": 697.9,
+  "latency": 696.8,
   "tls": "TLSv1.3",
   "alpn": null,
   "ip": "41.173.215.119",
@@ -3870,56 +3896,8 @@
    "VLESS + TLS1.3 (low fingerprint)"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "autodiscover.fbc.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "fbc.co.zw",
-  "origin": "seed",
-  "first_seen": 1797076998,
-  "fails": 0,
-  "alive": true,
-  "score": 77,
-  "latency": 704.1,
-  "tls": "TLSv1.3",
-  "alpn": null,
-  "ip": "196.216.224.12",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)"
-  ],
-  "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "mail.fbc.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "fbc.co.zw",
-  "origin": "seed",
-  "first_seen": 1797076998,
-  "fails": 0,
-  "alive": true,
-  "score": 77,
-  "latency": 712.7,
-  "tls": "TLSv1.3",
-  "alpn": null,
-  "ip": "196.216.224.12",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "VLESS + TLS1.3 (low fingerprint)"
-  ],
-  "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "merchantservices.cbz.co.zw",
@@ -3931,7 +3909,7 @@
   "fails": 0,
   "alive": true,
   "score": 77,
-  "latency": 695.2,
+  "latency": 694.5,
   "tls": "TLSv1.2",
   "alpn": "h2",
   "ip": "196.43.115.35",
@@ -3942,8 +3920,8 @@
    "gRPC over TLS"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "mail.netone.co.zw",
@@ -3954,7 +3932,7 @@
   "fails": 0,
   "alive": true,
   "score": 76,
-  "latency": 700.9,
+  "latency": 712.7,
   "tls": "TLSv1.2",
   "alpn": "h2",
   "ip": "102.128.78.39",
@@ -3965,8 +3943,8 @@
    "gRPC over TLS"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "myeconetdev.econet.co.zw",
@@ -3978,7 +3956,7 @@
   "fails": 0,
   "alive": true,
   "score": 76,
-  "latency": 754.7,
+  "latency": 778.9,
   "tls": "TLSv1.3",
   "alpn": "http/1.1",
   "ip": "217.15.118.202",
@@ -3989,8 +3967,8 @@
    "VLESS + TLS1.3 (low fingerprint)"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "paida.econet.co.zw",
@@ -4002,7 +3980,7 @@
   "fails": 0,
   "alive": true,
   "score": 76,
-  "latency": 753.7,
+  "latency": 773.2,
   "tls": "TLSv1.3",
   "alpn": "http/1.1",
   "ip": "217.15.118.222",
@@ -4013,8 +3991,8 @@
    "VLESS + TLS1.3 (low fingerprint)"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "forum.cbz.co.zw",
@@ -4026,7 +4004,7 @@
   "fails": 0,
   "alive": true,
   "score": 76,
-  "latency": 716.6,
+  "latency": 721.0,
   "tls": "TLSv1.2",
   "alpn": "h2",
   "ip": "129.232.186.100",
@@ -4039,79 +4017,56 @@
    "HTTP CONNECT proxy chain"
   ],
   "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
-  "host": "img.zol.co.zw",
+  "host": "erecharge.econet.co.zw",
   "country": "ZW",
   "carrier": "Econet,NetOne,Telecel",
-  "source": "zol.co.zw",
-  "first_seen": 1797076453,
-  "fails": 0,
-  "alive": true,
-  "score": 71,
-  "latency": 708.5,
-  "tls": "TLSv1.2",
-  "alpn": null,
-  "ip": "196.201.1.42",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "HTTP payload / WebSocket upgrade on port 80",
-   "HTTP CONNECT proxy chain"
-  ],
-  "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "selfcare.zol.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "zol.co.zw",
-  "first_seen": 1797076453,
-  "fails": 0,
-  "alive": true,
-  "score": 71,
-  "latency": 712.0,
-  "tls": "TLSv1.2",
-  "alpn": null,
-  "ip": "196.201.1.42",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)",
-   "HTTP payload / WebSocket upgrade on port 80",
-   "HTTP CONNECT proxy chain"
-  ],
-  "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "orgonemoney.netone.co.zw",
-  "country": "ZW",
-  "carrier": "Econet,NetOne,Telecel",
-  "source": "netone.co.zw",
+  "source": "econet.co.zw",
   "origin": "seed",
-  "first_seen": 1797076998,
+  "first_seen": 1797078378,
   "fails": 0,
   "alive": true,
-  "score": 71,
-  "latency": 700.3,
+  "score": 75,
+  "latency": 769.4,
   "tls": "TLSv1.2",
-  "alpn": null,
-  "ip": "102.128.78.25",
+  "alpn": "h2",
+  "ip": "217.15.118.194",
   "protocols": [
    "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
    "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)"
+   "Trojan (TLS)",
+   "gRPC over TLS"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "nmbz.co.zw",
+  "country": "ZW",
+  "carrier": "",
+  "source": "known-zr",
+  "origin": "known zero-rated list",
+  "first_seen": 1797187965,
+  "fails": 0,
+  "alive": true,
+  "score": 74,
+  "latency": 822.5,
+  "tls": "TLSv1.3",
+  "alpn": "http/1.1",
+  "ip": "197.155.228.113",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "VLESS + TLS1.3 (low fingerprint)"
+  ],
+  "http_ok": false,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "propertymanagement.fbc.co.zw",
@@ -4122,8 +4077,8 @@
   "first_seen": 1797076998,
   "fails": 0,
   "alive": true,
-  "score": 71,
-  "latency": 705.1,
+  "score": 72,
+  "latency": 692.8,
   "tls": "TLSv1.2",
   "alpn": "http/1.1",
   "ip": "196.216.224.207",
@@ -4133,8 +4088,8 @@
    "Trojan (TLS)"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "ibanking.fbc.co.zw",
@@ -4145,8 +4100,8 @@
   "first_seen": 1797076998,
   "fails": 0,
   "alive": true,
-  "score": 71,
-  "latency": 702.4,
+  "score": 72,
+  "latency": 698.3,
   "tls": "TLSv1.2",
   "alpn": "http/1.1",
   "ip": "196.216.224.10",
@@ -4156,8 +4111,8 @@
    "Trojan (TLS)"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "consent.fbc.co.zw",
@@ -4168,8 +4123,8 @@
   "first_seen": 1797076998,
   "fails": 0,
   "alive": true,
-  "score": 71,
-  "latency": 703.3,
+  "score": 72,
+  "latency": 694.1,
   "tls": "TLSv1.2",
   "alpn": "http/1.1",
   "ip": "196.216.224.200",
@@ -4179,8 +4134,8 @@
    "Trojan (TLS)"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "portal.fbc.co.zw",
@@ -4191,8 +4146,8 @@
   "first_seen": 1797076998,
   "fails": 0,
   "alive": true,
-  "score": 71,
-  "latency": 702.6,
+  "score": 72,
+  "latency": 700.0,
   "tls": "TLSv1.2",
   "alpn": "http/1.1",
   "ip": "196.216.224.176",
@@ -4202,8 +4157,79 @@
    "Trojan (TLS)"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "api.stewardbank.co.zw",
+  "country": "ZW",
+  "carrier": "",
+  "source": "known-zr",
+  "origin": "known zero-rated list",
+  "first_seen": 1797187965,
+  "fails": 0,
+  "alive": true,
+  "score": 72,
+  "latency": 694.7,
+  "tls": "TLSv1.2",
+  "alpn": "http/1.1",
+  "ip": "154.120.243.225",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)"
+  ],
+  "http_ok": false,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "img.zol.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "zol.co.zw",
+  "first_seen": 1797076453,
+  "fails": 0,
+  "alive": true,
+  "score": 71,
+  "latency": 724.6,
+  "tls": "TLSv1.2",
+  "alpn": null,
+  "ip": "196.201.1.42",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "HTTP payload / WebSocket upgrade on port 80",
+   "HTTP CONNECT proxy chain"
+  ],
+  "http_ok": true,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "selfcare.zol.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "zol.co.zw",
+  "first_seen": 1797076453,
+  "fails": 0,
+  "alive": true,
+  "score": 71,
+  "latency": 732.9,
+  "tls": "TLSv1.2",
+  "alpn": null,
+  "ip": "196.201.1.42",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)",
+   "HTTP payload / WebSocket upgrade on port 80",
+   "HTTP CONNECT proxy chain"
+  ],
+  "http_ok": true,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "pg.cbz.co.zw",
@@ -4215,7 +4241,7 @@
   "fails": 0,
   "alive": true,
   "score": 71,
-  "latency": 715.6,
+  "latency": 719.9,
   "tls": "TLSv1.2",
   "alpn": "http/1.1",
   "ip": "196.43.97.180",
@@ -4225,31 +4251,8 @@
    "Trojan (TLS)"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
- },
- {
-  "host": "api.stewardbank.co.zw",
-  "country": "ZW",
-  "carrier": "",
-  "source": "known-zr",
-  "origin": "known zero-rated list",
-  "first_seen": 1797187965,
-  "fails": 0,
-  "alive": true,
-  "score": 71,
-  "latency": 702.8,
-  "tls": "TLSv1.2",
-  "alpn": "http/1.1",
-  "ip": "154.120.243.225",
-  "protocols": [
-   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
-   "Xray/V2Ray VLESS or VMess + WS + TLS",
-   "Trojan (TLS)"
-  ],
-  "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "cbzmobile.cbz.co.zw",
@@ -4260,8 +4263,8 @@
   "first_seen": 1797078378,
   "fails": 0,
   "alive": true,
-  "score": 70,
-  "latency": 741.5,
+  "score": 71,
+  "latency": 710.9,
   "tls": "TLSv1.2",
   "alpn": null,
   "ip": "41.173.193.89",
@@ -4271,8 +4274,31 @@
    "Trojan (TLS)"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
+ },
+ {
+  "host": "orgonemoney.netone.co.zw",
+  "country": "ZW",
+  "carrier": "Econet,NetOne,Telecel",
+  "source": "netone.co.zw",
+  "origin": "seed",
+  "first_seen": 1797076998,
+  "fails": 0,
+  "alive": true,
+  "score": 64,
+  "latency": 1017.3,
+  "tls": "TLSv1.2",
+  "alpn": null,
+  "ip": "102.128.78.25",
+  "protocols": [
+   "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
+   "Xray/V2Ray VLESS or VMess + WS + TLS",
+   "Trojan (TLS)"
+  ],
+  "http_ok": false,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "bancabc.co.zw",
@@ -4283,45 +4309,47 @@
   "first_seen": 1797187965,
   "fails": 0,
   "alive": true,
-  "score": 57,
-  "latency": 114.3,
+  "score": 58,
+  "latency": 92.7,
   "tls": "TLSv1.3",
   "alpn": "h2",
-  "ip": "102.205.235.142",
+  "ip": "66.29.138.15",
   "protocols": [
    "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
    "Xray/V2Ray VLESS or VMess + WS + TLS",
    "Trojan (TLS)",
    "VLESS + TLS1.3 (low fingerprint)",
-   "gRPC over TLS"
+   "gRPC over TLS",
+   "HTTP payload / WebSocket upgrade on port 80",
+   "HTTP CONNECT proxy chain"
   ],
-  "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "http_ok": true,
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
-  "host": "erecharge.econet.co.zw",
+  "host": "autodiscover.fbc.co.zw",
   "country": "ZW",
   "carrier": "Econet,NetOne,Telecel",
-  "source": "econet.co.zw",
+  "source": "fbc.co.zw",
   "origin": "seed",
-  "first_seen": 1797078378,
+  "first_seen": 1797076998,
   "fails": 0,
   "alive": true,
-  "score": 56,
-  "latency": 738.0,
-  "tls": "TLSv1.2",
-  "alpn": "h2",
-  "ip": "217.15.118.194",
+  "score": 57,
+  "latency": 702.9,
+  "tls": "TLSv1.3",
+  "alpn": null,
+  "ip": "196.216.224.12",
   "protocols": [
    "SSL/TLS SNI tunnel (HTTP Injector / stunnel)",
    "Xray/V2Ray VLESS or VMess + WS + TLS",
    "Trojan (TLS)",
-   "gRPC over TLS"
+   "VLESS + TLS1.3 (low fingerprint)"
   ],
   "http_ok": false,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "mobileintelligence.econet.co.zw",
@@ -4342,8 +4370,8 @@
    "HTTP CONNECT proxy chain"
   ],
   "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "autodiscover.econet.co.zw",
@@ -4358,14 +4386,14 @@
   "latency": null,
   "tls": null,
   "alpn": null,
-  "ip": "52.96.183.232",
+  "ip": "52.96.173.136",
   "protocols": [
    "HTTP payload / WebSocket upgrade on port 80",
    "HTTP CONNECT proxy chain"
   ],
   "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "autodiscover.cbz.co.zw",
@@ -4380,14 +4408,14 @@
   "latency": null,
   "tls": null,
   "alpn": null,
-  "ip": "52.96.88.40",
+  "ip": "52.96.111.8",
   "protocols": [
    "HTTP payload / WebSocket upgrade on port 80",
    "HTTP CONNECT proxy chain"
   ],
   "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  },
  {
   "host": "digital.cbz.co.zw",
@@ -4408,7 +4436,7 @@
    "HTTP CONNECT proxy chain"
   ],
   "http_ok": true,
-  "last_checked": 1797341378,
-  "last_ok": 1797341378
+  "last_checked": 1797346450,
+  "last_ok": 1797346450
  }
 ]
