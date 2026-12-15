@@ -84,6 +84,7 @@ async def main():
             for s in [d] + (await scanner.subdomains(d, brute=False))[:60]:
                 add(s, pg.get("country", "GLOBAL"), pg.get("carriers", []), pg["url"], "discovered")
 
+    webstats = {}
     try:
         wq = load("web_queries.json", {})
         web = await webdisc.discover(wq)
@@ -94,8 +95,10 @@ async def main():
             add(ip, "GLOBAL", wq.get("carriers", []), "web", "web-ip")
         web["updated"] = now
         save("web_candidates.json", web)
-        print("web discovery", len(web["domains"]), "domains", len(web["ips"]), "ips", len(web["sources"]), "sources")
+        webstats = {"domains": len(web["domains"]), "ips": len(web["ips"]), "sources": len(web["sources"]), "log": web.get("log", [])}
+        print("web discovery", web.get("log"), len(web["domains"]), "domains", len(web["ips"]), "ips", len(web["sources"]), "sources")
     except Exception as e:
+        webstats = {"error": str(e)[:200]}
         print("web discovery failed", e)
 
     zmap = {}
@@ -134,7 +137,7 @@ async def main():
             pub.append(r)
     key = lambda r: (-(1 if r.get("zr") else 0), -r["score"])
     pub.sort(key=key); pend.sort(key=key)
-    save("state.json", state); save("hosts.json", {"updated": now, "hosts": pub}); save("pending.json", pend)
+    save("state.json", state); save("hosts.json", {"updated": now, "hosts": pub, "stats": {"published": len(pub), "pending": len(pend), "total": len(state), "new7": sum(1 for r in pub if r.get("first_seen", 0) > now - 7 * 86400), "web": webstats}}); save("pending.json", pend)
     print("published", len(pub), "pending", len(pend), "total", len(state))
 
 asyncio.run(main())

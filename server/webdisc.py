@@ -1,4 +1,4 @@
-import asyncio, re, ipaddress, os
+import asyncio, re, ipaddress, os, base64
 from urllib.parse import quote, urlparse, parse_qs, unquote
 import httpx
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120 Safari/537.36"}
@@ -41,10 +41,54 @@ def ddg_links(html):
             out.append(u)
     return out
 
-async def search_web(c, q):
+def bing_url(u):
+    if "bing.com/ck/a" in u:
+        v = parse_qs(urlparse(u).query).get("u")
+        if v and v[0].startswith("a1"):
+            s = v[0][2:]
+            try:
+                return base64.urlsafe_b64decode(s + "=" * (-len(s) % 4)).decode()
+            except Exception:
+                return ""
+        return ""
+    return u
+
+def generic_links(html, skip):
+    out = []
+    for h in re.findall(r'href="(https?://[^"]+)"', html):
+        h = bing_url(h.replace("&amp;", "&"))
+        host = urlparse(h).hostname or ""
+        if not h.startswith("http") or any(s in host for s in skip) or h in out:
+            continue
+        out.append(h)
+    return out
+
+async def search_web(c, q, log=None):
+    engines = [
+        ("ddg", lambda: c.post("https://html.duckduckgo.com/html/", data={"q": q, "df": "m"}), lambda t: ddg_links(t)),
+        ("mojeek", lambda: c.get("https://www.mojeek.com/search", params={"q": q}), lambda t: generic_links(t, ("mojeek",))),
+        ("bing", lambda: c.get("https://www.bing.com/search", params={"q": q, "filters": 'ex1:"ez3"'}), lambda t: generic_links(t, ("bing.", "microsoft.", "msn."))),
+    ]
+    for name, req, parse in engines:
+        try:
+            r = await req()
+            links = parse(r.text)[:8]
+            if log is not None:
+                log.append("%s %s: %d links" % (name, q[:30], len(links)))
+            if links:
+                return links
+        except Exception as e:
+            if log is not None:
+                log.append("%s failed: %s" % (name, str(e)[:60]))
+    return []
+
+async def search_repos(c, q, tok):
+    if not tok:
+        return []
     try:
-        r = await c.post("https://html.duckduckgo.com/html/", data={"q": q, "df": "m"})
-        return ddg_links(r.text)[:8]
+        r = await c.get("https://api.github.com/search/repositories", params={"q": q, "sort": "updated", "per_page": 5},
+                        headers={"Authorization": "Bearer " + tok, "Accept": "application/vnd.github+json"})
+        return [("https://api.github.com/repos/%s/readme" % it["full_name"], True) for it in r.json().get("items", [])]
     except Exception:
         return []
 
@@ -65,7 +109,7 @@ async def search_github(c, q, tok):
 
 async def fetch(c, url):
     try:
-        r = await c.get(url)
+        r = await c.get(url, headers={"Accept": "application/vnd.github.raw+json", "Authorization": "Bearer " + os.environ.get("GH_TOKEN", "")} if "api.github.com" in url else None)
         if "text" in r.headers.get("content-type", "text") or "json" in r.headers.get("content-type", ""):
             return r.text[:300000]
     except Exception:
@@ -74,15 +118,16 @@ async def fetch(c, url):
 
 async def discover(cfg):
     tok = os.environ.get("GH_TOKEN", "")
-    doms, ips, srcs = set(), set(), []
+    doms, ips, srcs, log = set(), set(), [], []
     async with httpx.AsyncClient(timeout=25, follow_redirects=True, headers=UA) as c:
         jobs = []
         for q in cfg.get("web", [])[:8]:
-            for u in await search_web(c, q):
+            for u in await search_web(c, q, log):
                 jobs.append((u, False))
             await asyncio.sleep(2)
         for q in cfg.get("github", [])[:6]:
             jobs += await search_github(c, q, tok)
+            jobs += await search_repos(c, q, tok)
             await asyncio.sleep(7)
         seen = set()
         for u, whole in jobs[:80]:
@@ -97,4 +142,4 @@ async def discover(cfg):
             if d or i:
                 srcs.append({"url": u, "domains": len(d), "ips": len(i)})
             doms |= set(list(d)[:60]); ips |= set(list(i)[:40])
-    return {"domains": sorted(doms)[:300], "ips": sorted(ips)[:100], "sources": srcs}
+    return {"domains": sorted(doms)[:300], "ips": sorted(ips)[:100], "sources": srcs, "log": log[:20]}
