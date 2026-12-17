@@ -1,19 +1,342 @@
 {
  "web": [
-  "zero rated websites Zimbabwe Econet",
-  "NetOne zero rated sites Zimbabwe",
-  "Econet free browsing sites list",
-  "SNI bug host Zimbabwe NetOne Econet",
-  "zero rated apps Zimbabwe banks no data"
+  {
+   "q": "Econet Zimbabwe zero rated websites list",
+   "carriers": [
+    "Econet"
+   ]
+  },
+  {
+   "q": "Econet Zimbabwe sni bug host",
+   "carriers": [
+    "Econet"
+   ]
+  },
+  {
+   "q": "Econet free browsing hosts payload",
+   "carriers": [
+    "Econet"
+   ]
+  },
+  {
+   "q": "Econet ip address bug host ssh vless",
+   "carriers": [
+    "Econet"
+   ]
+  },
+  {
+   "q": "NetOne Zimbabwe zero rated websites list",
+   "carriers": [
+    "NetOne"
+   ]
+  },
+  {
+   "q": "NetOne Zimbabwe sni bug host",
+   "carriers": [
+    "NetOne"
+   ]
+  },
+  {
+   "q": "NetOne free browsing hosts payload",
+   "carriers": [
+    "NetOne"
+   ]
+  },
+  {
+   "q": "NetOne ip address bug host ssh vless",
+   "carriers": [
+    "NetOne"
+   ]
+  },
+  {
+   "q": "Telecel Zimbabwe zero rated websites list",
+   "carriers": [
+    "Telecel"
+   ]
+  },
+  {
+   "q": "Telecel Zimbabwe sni bug host",
+   "carriers": [
+    "Telecel"
+   ]
+  },
+  {
+   "q": "Telecel free browsing hosts payload",
+   "carriers": [
+    "Telecel"
+   ]
+  },
+  {
+   "q": "Telecel ip address bug host ssh vless",
+   "carriers": [
+    "Telecel"
+   ]
+  },
+  {
+   "q": "Vodacom South Africa zero rated websites list",
+   "carriers": [
+    "Vodacom"
+   ]
+  },
+  {
+   "q": "Vodacom South Africa sni bug host",
+   "carriers": [
+    "Vodacom"
+   ]
+  },
+  {
+   "q": "Vodacom free browsing hosts payload",
+   "carriers": [
+    "Vodacom"
+   ]
+  },
+  {
+   "q": "Vodacom ip address bug host ssh vless",
+   "carriers": [
+    "Vodacom"
+   ]
+  },
+  {
+   "q": "MTN South Africa zero rated websites list",
+   "carriers": [
+    "MTN"
+   ]
+  },
+  {
+   "q": "MTN South Africa sni bug host",
+   "carriers": [
+    "MTN"
+   ]
+  },
+  {
+   "q": "MTN free browsing hosts payload",
+   "carriers": [
+    "MTN"
+   ]
+  },
+  {
+   "q": "MTN ip address bug host ssh vless",
+   "carriers": [
+    "MTN"
+   ]
+  },
+  {
+   "q": "Airtel Zambia zero rated websites list",
+   "carriers": [
+    "Airtel"
+   ]
+  },
+  {
+   "q": "Airtel Zambia sni bug host",
+   "carriers": [
+    "Airtel"
+   ]
+  },
+  {
+   "q": "Airtel free browsing hosts payload",
+   "carriers": [
+    "Airtel"
+   ]
+  },
+  {
+   "q": "Airtel ip address bug host ssh vless",
+   "carriers": [
+    "Airtel"
+   ]
+  },
+  {
+   "q": "Safaricom Kenya zero rated websites list",
+   "carriers": [
+    "Safaricom"
+   ]
+  },
+  {
+   "q": "Safaricom Kenya sni bug host",
+   "carriers": [
+    "Safaricom"
+   ]
+  },
+  {
+   "q": "Safaricom free browsing hosts payload",
+   "carriers": [
+    "Safaricom"
+   ]
+  },
+  {
+   "q": "Safaricom ip address bug host ssh vless",
+   "carriers": [
+    "Safaricom"
+   ]
+  },
+  {
+   "q": "Orange Africa zero rated websites list",
+   "carriers": [
+    "Orange"
+   ]
+  },
+  {
+   "q": "Orange Africa sni bug host",
+   "carriers": [
+    "Orange"
+   ]
+  },
+  {
+   "q": "Orange free browsing hosts payload",
+   "carriers": [
+    "Orange"
+   ]
+  },
+  {
+   "q": "Orange ip address bug host ssh vless",
+   "carriers": [
+    "Orange"
+   ]
+  },
+  {
+   "q": "Glo Nigeria zero rated websites list",
+   "carriers": [
+    "Glo"
+   ]
+  },
+  {
+   "q": "Glo Nigeria sni bug host",
+   "carriers": [
+    "Glo"
+   ]
+  },
+  {
+   "q": "Glo free browsing hosts payload",
+   "carriers": [
+    "Glo"
+   ]
+  },
+  {
+   "q": "Glo ip address bug host ssh vless",
+   "carriers": [
+    "Glo"
+   ]
+  },
+  {
+   "q": "Telkom South Africa zero rated websites list",
+   "carriers": [
+    "Telkom"
+   ]
+  },
+  {
+   "q": "Telkom South Africa sni bug host",
+   "carriers": [
+    "Telkom"
+   ]
+  },
+  {
+   "q": "Telkom free browsing hosts payload",
+   "carriers": [
+    "Telkom"
+   ]
+  },
+  {
+   "q": "Telkom ip address bug host ssh vless",
+   "carriers": [
+    "Telkom"
+   ]
+  },
+  {
+   "q": "zero rated websites Zimbabwe banks no data",
+   "carriers": [
+    "Econet",
+    "NetOne"
+   ]
+  },
+  {
+   "q": "Zimbabwe zero rated apps free data",
+   "carriers": [
+    "Econet",
+    "NetOne",
+    "Telecel"
+   ]
+  },
+  {
+   "q": "free internet tweaks Zimbabwe",
+   "carriers": [
+    "Econet",
+    "NetOne"
+   ]
+  }
  ],
  "github": [
-  "netone sni",
-  "econet sni bug host",
-  "zimbabwe zero rated host",
-  "netone bug host"
+  {
+   "q": "netone sni",
+   "carriers": [
+    "NetOne"
+   ]
+  },
+  {
+   "q": "econet sni bug host",
+   "carriers": [
+    "Econet"
+   ]
+  },
+  {
+   "q": "zimbabwe zero rated host",
+   "carriers": [
+    "Econet",
+    "NetOne"
+   ]
+  },
+  {
+   "q": "netone bug host",
+   "carriers": [
+    "NetOne"
+   ]
+  },
+  {
+   "q": "econet zero rated",
+   "carriers": [
+    "Econet"
+   ]
+  },
+  {
+   "q": "telecel sni",
+   "carriers": [
+    "Telecel"
+   ]
+  },
+  {
+   "q": "vodacom sni bug host",
+   "carriers": [
+    "Vodacom"
+   ]
+  },
+  {
+   "q": "mtn sni bug host",
+   "carriers": [
+    "MTN"
+   ]
+  },
+  {
+   "q": "airtel sni bug host",
+   "carriers": [
+    "Airtel"
+   ]
+  },
+  {
+   "q": "safaricom bug host",
+   "carriers": [
+    "Safaricom"
+   ]
+  },
+  {
+   "q": "bug host list",
+   "carriers": []
+  },
+  {
+   "q": "zero rated websites list",
+   "carriers": []
+  }
  ],
  "carriers": [
   "Econet",
   "NetOne"
- ]
+ ],
+ "pages": []
 }

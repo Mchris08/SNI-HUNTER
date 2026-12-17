@@ -13,7 +13,7 @@ concurrency:
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -27,7 +27,7 @@ jobs:
         run: |
           git config user.name "snihunter-bot"
           git config user.email "bot@users.noreply.github.com"
-          mkdir -p /tmp/out && cp data/hosts.json data/pending.json data/state.json data/web_candidates.json /tmp/out/
+          mkdir -p /tmp/out && cp data/hosts.json data/pending.json data/state.json data/web_candidates.json data/expanded.json data/swept.json /tmp/out/
           for i in 1 2 3 4 5; do
             git fetch origin main
             git reset --hard origin/main

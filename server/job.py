@@ -10,6 +10,10 @@ SLD = {"co", "ac", "org", "gov", "net", "com", "edu"}
 NOISE = ("google", "gstatic", "facebook", "twitter", "linkedin", "youtube", "instagram", "wordpress", "wp.com", "w3.org",
          "schema.org", "cloudflare", "doubleclick", "gravatar", "jquery", "bootstrapcdn", "apple.com", "microsoft", "bit.ly", "amazonaws", "yahoo")
 BADEXT = {"png", "jpg", "jpeg", "gif", "svg", "css", "js", "html", "php", "webp", "json", "xml", "map", "ico", "woff", "woff2"}
+CDN = ("104.16.", "104.17.", "104.18.", "104.19.", "104.2", "172.64.", "172.65.", "172.66.", "172.67.", "172.68.", "172.69.", "172.70.", "172.71.",
+       "173.245.", "188.114.", "162.158.", "162.159.", "141.101.", "108.162.", "190.93.", "198.41.", "103.21.", "103.22.", "103.31.",
+       "151.101.", "142.250.", "172.217.", "216.58.", "74.125.", "3.", "13.", "34.", "35.", "52.", "54.")
+IPRE = re.compile(r"^\d+\.\d+\.\d+\.\d+$")
 DOM = re.compile(r"(?<![@\w.-])((?:[a-z0-9-]{1,63}\.)+[a-z]{2,10})(?![\w-])", re.I)
 KEY = re.compile(r"zero[- ]?rat|free access|data[- ]free|free of charge|without (?:using )?data", re.I)
 
@@ -60,7 +64,7 @@ async def main():
         h = h.lower().strip()
         if len(h) > 100 or " " in h or "/" in h or h in state:
             return
-        state[h] = {"host": h, "country": "ZW" if h.endswith(".zw") else cc, "carrier": ",".join(carriers),
+        state[h] = {"host": h, "kind": "ip" if IPRE.match(h) else "site", "country": "ZW" if h.endswith(".zw") else cc, "carrier": ",".join(carriers),
                     "source": src, "origin": origin, "first_seen": now, "fails": 0}
 
     for cc, v in seeds.items():
@@ -78,28 +82,71 @@ async def main():
 
     for pg in load("discovery_pages.json", []):
         own = base(urlparse(pg["url"]).hostname or "")
-        for d in sorted(await find_on_page(pg["url"], own, pg.get("all", False)))[:300]:
+        for d in sorted(await find_on_page(pg["url"], own, pg.get("all", False)))[:1000]:
             if not await resolves(d):
                 continue
-            for s in [d] + (await scanner.subdomains(d, brute=False))[:60]:
+            for s in [d] + (await scanner.subdomains(d, brute=False))[:200]:
                 add(s, pg.get("country", "GLOBAL"), pg.get("carriers", []), pg["url"], "discovered")
 
     webstats = {}
+    web = {}
     try:
         wq = load("web_queries.json", {})
         web = await webdisc.discover(wq)
-        for d in web["domains"]:
-            if await resolves(d):
-                add(d, "ZW" if d.endswith(".zw") else "GLOBAL", wq.get("carriers", []), "web", "web-discovered")
+        wc = web.get("carriers", {})
+        rs = await asyncio.gather(*[resolves(d) for d in web["domains"]])
+        for d, ok in zip(web["domains"], rs):
+            if ok:
+                add(d, "ZW" if d.endswith(".zw") else "GLOBAL", wc.get(d) or wq.get("carriers", []), "web", "web-discovered")
         for ip in web["ips"]:
-            add(ip, "GLOBAL", wq.get("carriers", []), "web", "web-ip")
+            add(ip, "GLOBAL", wc.get(ip) or wq.get("carriers", []), "web", "web-ip")
         web["updated"] = now
         save("web_candidates.json", web)
-        webstats = {"domains": len(web["domains"]), "ips": len(web["ips"]), "sources": len(web["sources"]), "log": web.get("log", [])}
+        webstats = {"pages": web.get("pages_read", 0), "domains": len(web["domains"]), "ips": len(web["ips"]), "sources": len(web["sources"]), "log": web.get("log", [])}
         print("web discovery", web.get("log"), len(web["domains"]), "domains", len(web["ips"]), "ips", len(web["sources"]), "sources")
     except Exception as e:
         webstats = {"error": str(e)[:200]}
         print("web discovery failed", e)
+
+    expanded = set(load("expanded.json", []))
+    todo = {}
+    for h, r in list(state.items()):
+        if r.get("origin") in ("web-discovered", "known zero-rated list", "verified-sibling", "discovered", "user-submitted", "expanded") and not IPRE.match(h):
+            b = base(h)
+            if b not in expanded and b not in todo:
+                todo[b] = r
+    esem = asyncio.Semaphore(4)
+    async def expand(b, r):
+        async with esem:
+            subs = await scanner.subdomains(b, brute=False)
+        for s in subs[:400]:
+            add(s, r.get("country", "GLOBAL"), [x for x in r.get("carrier", "").split(",") if x], b, "expanded")
+        expanded.add(b)
+    await asyncio.gather(*[expand(b, r) for b, r in list(todo.items())[:120]])
+    save("expanded.json", sorted(expanded))
+    webstats["expanded"] = min(len(todo), 120)
+
+    swept = load("swept.json", {})
+    seedips = []
+    for x in load("ip_hosts.json", []):
+        seedips.append((x["ip"], [x.get("carrier", "")]))
+    for r in state.values():
+        if r.get("ip") and (r.get("zr") or r.get("origin") in ("web-ip", "ip-range")) and r.get("alive"):
+            seedips.append((r["ip"], [x for x in r.get("carrier", "").split(",") if x]))
+    for ip in (web.get("ips", []) if isinstance(web, dict) else []):
+        seedips.append((ip, []))
+    blocks = {}
+    for ip, cs in seedips:
+        b = ".".join(ip.split(".")[:3])
+        if not (b + ".").startswith(CDN) and now - swept.get(b, 0) > 6 * 86400 and b not in blocks:
+            blocks[b] = cs
+    found = await scanner.sweep(list(blocks)[:40])
+    for b in list(blocks)[:40]:
+        swept[b] = now
+    for ip in found[:1500]:
+        add(ip, "GLOBAL", blocks.get(".".join(ip.split(".")[:3]), []), ".".join(ip.split(".")[:3]) + ".0/24", "ip-range")
+    save("swept.json", swept)
+    webstats["ip_sweep"] = {"blocks": len(blocks), "open443": len(found)}
 
     zmap = {}
     for z in load("zero_rated.json", []):
@@ -112,7 +159,7 @@ async def main():
         if h in state:
             state[h]["zr"] = ",".join(sorted(cs))
 
-    sem = asyncio.Semaphore(60)
+    sem = asyncio.Semaphore(200)
     async def one(h):
         async with sem:
             d = await scanner.test_host(h)
@@ -131,7 +178,8 @@ async def main():
     for h, r in state.items():
         if not r.get("alive") or h in rejected:
             continue
-        if r["country"] == "ZW" or r.get("origin") == "web-ip":
+        r["kind"] = "ip" if IPRE.match(h) else "site"
+        if r["country"] == "ZW" or r.get("origin") in ("web-ip", "ip-range"):
             (pub if h in approved else pend).append(r)
         else:
             pub.append(r)
@@ -139,7 +187,7 @@ async def main():
     pub.sort(key=key); pend.sort(key=key)
     save("state.json", state); save("hosts.json", {"updated": now, "hosts": pub, "stats": {"published": len(pub), "pending": len(pend), "total": len(state), "new7": sum(1 for r in pub if r.get("first_seen", 0) > now - 7 * 86400), "web": webstats}}); save("pending.json", pend)
     hist = [{"host": h, "ip": r.get("ip"), "carrier": r.get("carrier"), "score": r.get("score"), "last_ok": r.get("last_ok", 0), "first_seen": r.get("first_seen", 0), "fails": r.get("fails", 0), "rejected": h in rejected, "alive": bool(r.get("alive")), "origin": r.get("origin")}
-            for h, r in state.items() if (r["country"] == "ZW" or r.get("origin") == "web-ip") and h not in approved and (not r.get("alive") or h in rejected)]
+            for h, r in state.items() if (r["country"] == "ZW" or r.get("origin") in ("web-ip", "ip-range")) and h not in approved and (not r.get("alive") or h in rejected)]
     hist.sort(key=lambda x: -(x["last_ok"] or x["first_seen"] or 0))
     save("history.json", hist[:600])
     print("published", len(pub), "pending", len(pend), "total", len(state))

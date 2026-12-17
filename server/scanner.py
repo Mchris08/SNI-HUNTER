@@ -100,3 +100,16 @@ async def crawl_links(domain):
     except Exception:
         pass
     return sorted(out)
+
+async def sweep(blocks, conc=500, timeout=2.5):
+    sem = asyncio.Semaphore(conc)
+    found = []
+    async def chk(ip):
+        async with sem:
+            try:
+                r, w = await asyncio.wait_for(asyncio.open_connection(ip, 443), timeout)
+                w.close(); found.append(ip)
+            except Exception:
+                pass
+    await asyncio.gather(*[chk("%s.%d" % (b, i)) for b in blocks for i in range(1, 255)])
+    return sorted(found)
