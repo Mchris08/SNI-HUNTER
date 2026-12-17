@@ -1,18 +1,34 @@
 {
  "domains": [
+  "--adlc.rxfptr",
+  "--adlc.txfptr",
   "-this.xhrcbstart",
-  "1000202014-768x512.web",
-  "1x-1.jpg-1536x1024.we",
+  "0.stn",
+  "0523da02.api.splkmobile.com",
+  "1.0.net.stn",
+  "10-dev-v18-mastercoinbase4py.api.mendix.com",
+  "163-0-3-6.dev.ibotta.com",
+  "17-121-116-86.api.mendix.com",
+  "1kk.jesus",
+  "262-75.dev.ibotta.com",
+  "357-72.api.mendix.com",
+  "414-3.api.mendix.com",
+  "43c6.dev.ibotta.com",
+  "5-774-6.api.mendix.com",
+  "5q9c.dev.ibotta.com",
+  "890-8.api.mendix.com",
   "a.alternate",
   "a.basestate",
   "a.child",
   "a.child.statenode",
   "a.child.tag",
   "a.consumer",
-  "a.contentwindow.document",
   "a.current",
+  "a.data",
+  "a.data.payload",
   "a.dehydrated",
   "a.effects",
+  "a.filter",
   "a.firstchild",
   "a.flags",
   "a.innerhtml",
@@ -20,58 +36,258 @@
   "a.length",
   "a.memoizedst",
   "a.next",
+  "a.nic.coop",
+  "a.nic.feedback",
+  "a.nic.ibm",
+  "a.nic.li",
+  "a.nic.lv",
   "a.nodename",
   "a.pending",
-  "a.plans",
-  "a.plans.filter",
   "a.push",
+  "a.realsrv.com",
   "a.render",
   "a.shared",
   "a.statenode",
+  "a.subject",
   "a.type",
+  "a.vg.dyntld.net",
+  "a0.nic.bet",
+  "a0.nic.emerck",
+  "a0.nic.hkt",
+  "a0.nic.homes",
+  "a0.nic.ollo",
+  "a0.nic.pet",
+  "a0.nic.rich",
+  "a0.nic.uconnect",
+  "a2.nic.alibaba",
+  "a2.nic.apple",
+  "a2.nic.green",
+  "a2.nic.jio",
+  "a2.nic.locker",
+  "a2.nic.nra",
+  "a2.nic.vote",
+  "a6vdsd1e.api.mendix.com",
+  "a987-2ww1.d.ibotta.com",
+  "abwe.api.mendix.com",
+  "acanit.api.mendix.com",
+  "accesscorporate-apps.api.mendix.com",
+  "accessmanagerdev.reimbursements.jetblue.com",
+  "accessstorelink-tunnel-mx.d.ibotta.com",
+  "accesssystemcache-s3-euwmediaconfig-helpdesk.reimbursements.jetblue.com",
+  "account-nodetemp-storage.reimbursements.jetblue.com",
+  "account-v2csmiembrostunnel-mx.d.ibotta.com",
+  "accounts-api-dev1.reimbursements.jetblue.com",
   "active.addclass",
+  "ad-service-gateway.ibops.net",
+  "ad.monetate.net",
+  "addresseepaper.com",
+  "adlc.cts",
+  "adlc.idle",
+  "adlc.rxap",
+  "adlc.rxffc",
+  "adlc.rxfifo",
+  "adlc.rxfptr",
+  "adlc.txfifo",
+  "adlc.txfptr",
+  "adlc.txftl",
+  "admin.back",
+  "admincorporateclients-backupconfig.reimbursements.jetblue.com",
+  "adr1-westeurope-alert.routing-dev.tomtomgroup.com",
+  "adr4-westeurope-prom.routing-dev.tomtomgroup.com",
+  "ads.bullionyield.com",
+  "ads.stickyadstv.com",
+  "adservetx.media.net",
+  "adsessionserv.com",
+  "aexp-dev.api.mendix.com",
+  "age.dev.ibotta.com",
+  "agentdesktop-stg.jetblue.com",
+  "airflow-1327.dev.orbis-binding.tomtomgroup.com",
+  "airflow-1337.dev.orbis-binding.tomtomgroup.com",
+  "airport.xsql",
   "ajax.send",
+  "ak-test.olc-palanok-dev.fnr.tomtom.com",
+  "ak.us",
+  "al.no",
+  "albuquerque.dev.ibotta.com",
+  "alemadi.reimbursements.jetblue.com",
+  "alert-fed-blue.dev.horizon.tomtom.com",
+  "alert-t2-blue.dev.horizon.tomtom.com",
+  "alertmanager.dev.orbis-binding.tomtomgroup.com",
+  "alertmanager.koziorow1-westeurope.routing-dev.tomtomgroup.com",
+  "alpha-weblab.reimbursements.jetblue.com",
+  "alseta.api.mendix.com",
+  "analytics.gokwik.co",
+  "analytics.live.com",
+  "analytics.nike.com",
+  "analytics.tiktok.com",
+  "ando.nara.jp",
+  "answer.supported",
+  "aosastgsvcs-primary.jetblue.com",
+  "aotstcj.d.ibotta.com",
+  "ap-project-team-hm.reimbursements.jetblue.com",
+  "apc0bmdm03.d.ibotta.com",
+  "apdns3.nic.smart",
+  "api-canary.int.staging.ibops.net",
+  "api-test-blue.dev.horizon.tomtom.com",
+  "api.appcues.net",
+  "api.barrel.int.ibops.net",
+  "api.cats.pay.staging.ibops.net",
+  "api.eu-west-1.aiv-delivery.net",
+  "api.iterable.com",
   "api.kimonix.com",
-  "api.w.org",
+  "api.prod.autostream-az.tomtom.com",
+  "api.statsig.com",
+  "api.traffic-centre.tomtom.com",
+  "api2.branch.io",
+  "apold.opensholdft.redhat.des-non-prod.rnd.mendix.com",
+  "app.adjust.world",
   "app.econe",
   "app.econet",
   "app.econete",
+  "app.posthog.com",
+  "appdev-ci.rnd.mendix.com",
+  "appear-in44.d.ibotta.com",
+  "appnext.com",
+  "approvals.mendix.com",
+  "apps.admob.com",
+  "appstore.mendix.com",
+  "april21.dev.ibotta.com",
+  "aptgateway.api.mendix.com",
+  "aqd.jetblue.com",
+  "aquaparc.reimbursements.jetblue.com",
+  "arai.shizuoka.jp",
+  "argocd.pbitem-2189.bifrost-dev.tomtomgroup.com",
+  "arguments.length",
+  "array.isar",
   "array.isarray",
-  "asiprogram.com",
+  "artfut.com",
+  "ascoli-piceno.it",
+  "ashok.api.mendix.com",
   "assert.areequal",
   "assert.istrue",
+  "asso.gp",
+  "async.reimbursements.jetblue.com",
+  "atlas.mendix.com",
+  "atlassoa.d.ibotta.com",
+  "atllyncfe02.api.mendix.com",
+  "atom-ws.orbis-demo-layer.orbis.tomtom.com",
+  "atom-ws.speed-restrictions.orbis.tomtom.com",
+  "atsquad.d.ibotta.com",
+  "audienceplay.com",
+  "auth-betatracking-external-domain.reimbursements.jetblue.com",
+  "auth.rnd.mendix.com",
+  "auth02.ns.uu.net",
+  "authwebdemo.api.mendix.com",
   "autosizesscript.async",
   "autosizesscript.src",
+  "avm1.reimbursements.jetblue.com",
+  "avocat.fr",
+  "avoues.fr",
+  "aws.demdex.net",
+  "awsconfig.d.ibotta.com",
+  "awsync.yandex.ru",
+  "azbil-ba.api.mendix.com",
+  "b-aws.aol.com",
   "b.alternate",
   "b.callback",
   "b.child",
   "b.classname",
   "b.classname.replace",
   "b.context",
+  "b.dns-servers.vn",
+  "b.dns.tw",
   "b.flags",
+  "b.gd.dyntld.net",
   "b.handle",
+  "b.legacy",
   "b.name",
   "b.next",
+  "b.nic.frl",
+  "b.nic.nu",
+  "b.nic.site",
+  "b.nic.space",
+  "b.nic.stc",
+  "b.nic.walter",
   "b.payload",
   "b.stack",
   "b.statenode",
   "b.tag",
   "b.type",
   "b.value",
-  "bal.com",
+  "b0.nic.apple",
+  "b0.nic.bnl",
+  "b0.nic.boats",
+  "b0.nic.cipriani",
+  "b0.nic.fiat",
+  "b0.nic.iveco",
+  "b0.nic.me",
+  "b0.nic.poker",
+  "b0.nic.showtime",
+  "b1t-eudc1.zemanta.com",
+  "b2.aero.afilias-nst.org",
+  "b2.in.afilias-nst.in",
+  "baiduspider-116-179-32-50.d.ibotta.com",
+  "baiduspider-116-179-37-86.d.ibotta.com",
   "base64url.replace",
+  "bbc8.reimbursements.jetblue.com",
+  "bc.ca",
+  "bcbwitest.jetblue.com",
+  "beacons4.gvt2.com",
+  "beebmem.cpp",
+  "beebrx.buff",
+  "beebrx.eh",
+  "beebrx.eh.cb",
+  "beebrx.eh.destnet",
+  "beebrx.eh.deststn",
+  "beebrx.eh.port",
+  "beebrx.eh.srcnet",
+  "beebrx.eh.srcstn",
+  "beebrx.pointer",
+  "beebtx.buff",
+  "beebtx.eh",
+  "beebtx.eh.cb",
+  "beebtx.eh.destnet",
+  "beebtx.eh.deststn",
+  "beebtx.eh.port",
+  "beebtx.pointer",
+  "beftp.tomtomgroup.com",
+  "beta-archive-salesbetatemp-exchangedns.reimbursements.jetblue.com",
+  "beta4-a.reimbursements.jetblue.com",
+  "bid47q6.d.ibotta.com",
+  "bidbroid.g2afse.com",
+  "bigdata.reimbursements.jetblue.com",
+  "bit.so",
+  "bitbucket-webhook-proxy.reimbursements.jetblue.com",
+  "biz.at",
+  "bizoffice.reimbursements.jetblue.com",
+  "blogdns.com",
+  "blogspot.cf",
+  "blogspot.com.ar",
+  "blogspot.no",
+  "bluespider.api.mendix.com",
   "body.plugin",
-  "breadcrumbs.yoast",
+  "botprod1-ivrcs.d.ibotta.com",
+  "bounder-16668.orbis-binding.tomtomgroup.com",
+  "bounder-24917.orbis-binding.tomtomgroup.com",
+  "bpg-auth-tst.d.ibotta.com",
+  "branch.io",
+  "breakfree.tomtom.com",
   "btn.innerhtml",
+  "btomatest4.api.mendix.com",
+  "bugfender.com",
   "bugs.pocetude.com",
   "bugs.reowls.de",
-  "button.default",
+  "bump-cancun-helm-version.dev.tti-cancun.tomtomgroup.com",
+  "buzen.fukuoka.jp",
+  "c.bing.com",
   "c.callback",
   "c.charcodeat",
   "c.createref",
   "c.eventtime",
   "c.forwardref",
+  "c.hu",
   "c.if",
+  "c.jt",
   "c.la",
   "c.lane",
   "c.lazy",
@@ -79,281 +295,1061 @@
   "c.mo.all",
   "c.mo.failures",
   "c.mo.none",
+  "c.msn.com",
   "c.next",
+  "c.nic.boots",
+  "c.nic.ch",
+  "c.nic.fo",
+  "c.nic.olayan",
+  "c.nic.sapo",
+  "c.nic.stc",
   "c.payload",
+  "c.push",
   "c.tag",
+  "c.thains.co.th",
+  "c.timeout",
   "c.type",
   "c.usecontext",
   "c.useeffect",
+  "c0.nic.archi",
+  "c0.nic.cbs",
+  "c0.nic.dunlop",
+  "c0.nic.pet",
+  "c0.nic.vegas",
+  "c0.nic.weibo",
+  "c6.us-east-1.staging.monolith-staging.int.staging.ibops.net",
+  "c6addc66.api.mendix.com",
   "ca.bind",
   "ca.com",
+  "cahsieh.d.ibotta.com",
+  "call.command",
+  "call.version",
+  "camo-ret-test2.reimbursements.jetblue.com",
+  "cancun-3022-ui-theme-elevation.dev.tti-cancun.tomtomgroup.com",
+  "cancun-3763-ui-tags-input.dev.tti-cancun.tomtomgroup.com",
+  "cancun-3825-shape-viewer-bug-f.dev.tti-cancun.tomtomgroup.com",
+  "cancun-3837-settings-affect-ev.dev.tti-cancun.tomtomgroup.com",
+  "cancun-4014-fcd-test-gps-trace.dev.tti-cancun.tomtomgroup.com",
+  "cancun-4092-caap-bridge-proxy.dev.tti-cancun.tomtomgroup.com",
+  "cancun-4483-add-icons-with-lin.dev.tti-cancun.tomtomgroup.com",
+  "cancun-4562-switch-account.dev.tti-cancun.tomtomgroup.com",
+  "cancun-4564-open-sourc.gateway.tti-cancun.tomtomgroup.com",
+  "cancun-4678-add-sd-map-major-r.dev.tti-cancun.tomtomgroup.com",
+  "caps-server.anzu.io",
+  "cc.hi.us",
+  "cc.mi.us",
+  "cdkzc2eqwg.api.mendix.com",
+  "cdn-settings.segment.com",
+  "cdn.appdynamics.com",
+  "cdn.automatad.com",
+  "cdn.gbqofs.com",
   "cdn.jsdelivr.net",
   "cdn.shopify.com",
-  "celgroup.com",
+  "cdn.simpli.fi",
   "cenius.ai",
-  "ckgroundobserver.observe",
+  "certify-js.alexametrics.com",
+  "cf-guid-resolver-prod-3-us-east-1.mendix.com",
+  "cf24.d.ibotta.com",
+  "chakri.reimbursements.jetblue.com",
+  "changehistory-dev-fd2.reimbursements.jetblue.com",
+  "chat-gateway196-prod-gws-rds-external-readonly-uat.d.ibotta.com",
+  "chef-vpn-monitoring-configstorebackups-www-test.d.ibotta.com",
+  "chefinternalcms.api.mendix.com",
+  "chefusermaster-backups-www-test.api.mendix.com",
+  "chelyabinsk.ru",
+  "chesapeakebay.museum",
+  "childlikeform.com",
+  "chino.nagano.jp",
+  "choices.trustarc.com",
+  "ci-m.reimbursements.jetblue.com",
+  "cig1w342-apply.d.ibotta.com",
+  "cig1w350-deposits.api.mendix.com",
+  "cit-audit-service.dev.hosteddelivery.tomtom.com",
+  "citi.demdex.net",
+  "city.hu",
+  "civilwar.museum",
+  "cleaned.split",
+  "client.query",
   "clientplatform.platform",
-  "cme-logo-with-20yrs-for-website.png-1536x394.we",
+  "clients.fitanalytics.com",
+  "clk.omgt1.com",
+  "clone.plan.tomtom.com",
+  "cloud.mendix.com",
+  "cloudfront-sync-beta.d.ibotta.com",
+  "cloudsites.api.mendix.com",
+  "cluster-68e473de-46d0-4.dev.ibotta.com",
+  "cmrj.d.ibotta.com",
+  "cmsdam-dev.travelproducts.jetblue.com",
+  "cnawslogindev.reimbursements.jetblue.com",
+  "coldstore-scary-gerry.api.mendix.com",
+  "collection.decibelinsight.net",
+  "collector.xhamster.com",
+  "com-smart-0-account-digital-system-host-applications-retail.d.ibotta.com",
+  "com.by",
   "com.cha0tik.kato",
-  "com.net",
+  "com.ci",
+  "com.co",
+  "com.eg",
+  "com.mt",
+  "com.pa",
   "com.plumspzoo",
   "com.rheem",
   "com.ruud",
   "com.termux",
+  "com.uz",
+  "com.vn",
+  "commencement.d.ibotta.com",
   "concordvoice.com",
+  "conf.au",
+  "config-extranet-database-officebackups-domain.reimbursements.jetblue.com",
+  "config-gateway-11-72.dev.ibotta.com",
+  "config.parsely.com",
+  "configvipstatus.dev.ibotta.com",
+  "configwikiuser-v4-englishmediaconfig-helpdesk.dev.ibotta.com",
+  "confluence-customers-production.d.ibotta.com",
+  "confluencemybackups.api.mendix.com",
+  "connect-nl.tomtom.com",
+  "connet-au.tomtom.com",
   "console.error",
-  "console.log",
-  "cx-portal-libra.netone.jp",
+  "console.warn",
+  "contract-desktop1.d.ibotta.com",
+  "conway.dev.ibotta.com",
+  "cos14.reimbursements.jetblue.com",
+  "couchdb.dev.tti-cancun.tomtomgroup.com",
+  "crazykitchen.api.mendix.com",
+  "crystalblue.jetblue.com",
+  "cs-k8sweb-r52.dev.ibotta.com",
+  "csi-systest.reimbursements.jetblue.com",
+  "cta-service-cms2.hubspot.com",
+  "ctr2.dev.ibotta.com",
+  "culwc.jetblue.com",
+  "curatedcrowdsourcing.dev.ibotta.com",
+  "customers-systemprivate-awspaymentsstorage.reimbursements.jetblue.com",
+  "custportal.dev.ibotta.com",
+  "cybqa.pesapal.com",
+  "czb-46-westeurope.ngs-dev.tomtomgroup.com",
+  "czb-50-westeurope-prom.ngs-dev.tomtomgroup.com",
+  "czb-91-westeurope-alert.ngs-dev.tomtomgroup.com",
   "d.basestate",
   "d.effects",
-  "d.innerhtml",
+  "d.legacy",
+  "d.location.protocol",
+  "d.monetate.net",
+  "d.monic.mo",
+  "d.ngtld.cn",
+  "d.nic.compare",
+  "d.nic.courses",
+  "d.nic.gent",
+  "d.nic.latrobe",
+  "d.nic.seek",
+  "d.nic.sucks",
+  "d.nic.tickets",
+  "d.nic.wiki",
   "d.return",
   "d.shared",
-  "datalayer.push",
+  "d.tid",
+  "d.va",
+  "daffa.info",
+  "daggerhastimoto.d.ibotta.com",
+  "dal04.api.mendix.com",
+  "data-service.reimbursements.jetblue.com",
   "date.now",
+  "db-infomediaconfig-helpdesk.dev.ibotta.com",
+  "db1auth-antiviruspre.api.mendix.com",
+  "dbsm.reimbursements.jetblue.com",
+  "dbsservice.reimbursements.jetblue.com",
+  "dbt.d.ibotta.com",
+  "dca1.dev.ibotta.com",
+  "dcam.reimbursements.jetblue.com",
+  "dctrack-stage.api.mendix.com",
+  "de-archive-cm.d.ibotta.com",
+  "de.com",
+  "dealshare.sng.link",
+  "debug-txej7o.api.mendix.com",
+  "debugstagingen-users.d.ibotta.com",
+  "decibelinsight.net",
   "default.asp",
-  "descriptor.enumerable",
+  "demand.alpha.aridns.net.au",
+  "demo-dbmsstaticb2bsystem.d.ibotta.com",
+  "dep312.ngs-dev.tomtomgroup.com",
+  "dep357.ngs-dev.tomtomgroup.com",
+  "deploylogsauth-mirror-my-oceania.reimbursements.jetblue.com",
+  "detroit.museum",
+  "dev-mapshare.tomtom.com",
+  "developer.registry.mendix.com",
+  "devicenotices.api.mendix.com",
+  "dgcache.public.eu-west-1.maps-imagery.tomtom.com",
+  "diagnosis.ad.intl.xiaomi.com",
+  "dih.tomtom.com",
+  "dirk.dev.tti-cancun.tomtomgroup.com",
+  "dis.criteo.com",
+  "discovermore.g2afse.com",
+  "dk.anima",
+  "dlink530tx.oldest",
+  "dns2.nic.net.bw",
+  "dns3.nic.bentley",
+  "dns3.nic.bradesco",
+  "dns3.nic.fashion",
+  "dns3.nic.fishing",
+  "dns3.nic.wedding",
+  "dns4.nic.bentley",
+  "dns4.nic.uk",
+  "dnsa.nic.fit",
+  "dnsc.nic.comcast",
+  "dnsd.nic.london",
+  "dnsrequest.tomtomgroup.com",
   "docs.sigstore.dev",
   "document.body",
-  "document.body.outerhtml",
   "document.cookie.match",
-  "document.cookie.split",
   "document.head",
-  "document.head.outerhtml",
+  "document.location",
   "document.prototype",
+  "document.referrer",
   "document.write",
-  "dsc07434-2048x1535.jp",
+  "docusign.mendix.com",
+  "domain.com",
+  "domda.api.mendix.com",
+  "dr.demento",
+  "drammen.no",
+  "drpt.reimbursements.jetblue.com",
+  "ds-aksb-a.akamaihd.net",
+  "dscloud.mobi",
+  "dsdsrvd.na.teleatlas.com",
+  "dt-cmaatest-grafana.d.ibotta.com",
+  "dt-hello-k8-example-prometheus.sre-dev.tomtomgroup.com",
+  "dts-prometheus-reac.sre-dev.tomtomgroup.com",
+  "durpsm01.dev.ibotta.com",
+  "dwrider.d.ibotta.com",
+  "dxctrunners48aa0.reimbursements.jetblue.com",
   "e.basestate",
   "e.block.id",
   "e.body",
   "e.bytelength",
   "e.callback",
-  "e.canvas.wid",
-  "e.clearrect",
+  "e.dns.id",
   "e.effects",
+  "e.el",
   "e.errormsg",
   "e.experimental.register",
+  "e.hostname",
+  "e.how",
   "e.init.ajax",
+  "e.legacy",
   "e.length",
   "e.loaded",
   "e.message",
   "e.onclick",
   "e.onkeydown",
+  "e.payload",
   "e.push",
   "e.readystate",
+  "e.referrer",
   "e.requestid",
   "e.shared.pending",
   "e.size",
+  "e.src",
   "e.status",
+  "e.subject",
   "e.tag",
   "e.type",
   "e.updater",
-  "ecelglobal.com",
-  "ecelgroup.com",
-  "econet.cli",
-  "econet.clima",
-  "econet.climate",
-  "econet.climate.nc",
-  "econet.climate.ncsu",
+  "e.url",
+  "e.zf",
+  "e2c40.gcp.gvt2.com",
+  "ead.reimbursements.jetblue.com",
+  "eagle1.dev.ibotta.com",
+  "easier-tests.dev.tti-cancun.tomtomgroup.com",
+  "eastlink.d.ibotta.com",
+  "ebxcdn.com",
+  "ec2-lux-api-cpt61.reimbursements.jetblue.com",
+  "ec2-us-west-2.reimbursements.jetblue.com",
+  "econet.cfg",
   "econetcontrols.mysh",
   "econetcontrols.myshopify.com",
+  "econetrx.ah",
+  "econetrx.ah.cb",
+  "econetrx.ah.port",
+  "econetrx.ah.type",
+  "econetrx.buff",
+  "econetrx.eh.destnet",
+  "econetrx.eh.deststn",
+  "econetrx.pointer",
+  "econetrx.raw",
+  "econettx.ah",
+  "econettx.ah.cb",
+  "econettx.ah.handle",
+  "econettx.ah.pad",
+  "econettx.ah.port",
+  "econettx.ah.type",
+  "econettx.buff",
+  "econettx.destnet",
+  "econettx.deststn",
+  "econettx.pointer",
+  "econettx.port",
+  "edeneva.api.mendix.com",
+  "edu.bi",
+  "edu.cw",
+  "edu.ps",
+  "edu.sc",
+  "edu.st",
+  "egis.d.ibotta.com",
   "egl200-1200x3.web",
-  "elecelglobal.com",
-  "elecelgroup.com",
+  "eimdev.api.mendix.com",
+  "ekurs.reimbursements.jetblue.com",
+  "elasticbeanstalk-34a6.api.mendix.com",
   "element.classlist.add",
   "element.classlist.remove",
-  "elementskit-heading.default",
-  "elementskit-social-media.default",
-  "elglobal.com",
-  "elgroup.com",
+  "elm-200-33.api.mendix.com",
   "em.com",
+  "ema.tomtomgroup.com",
+  "en.wi",
+  "engine.saasler.com",
+  "engineering-dataaccess-customers-backupconfig.reimbursements.jetblue.com",
+  "english.lproj",
+  "enroll.tomtomgroup.com",
   "ent.cookie.match",
-  "etoneintl.com",
-  "events.foreach",
+  "enterprisinnovation.d.ibotta.com",
+  "env.java",
+  "eu.com",
+  "europe.preprod.azure.reine.move.tomtom.com",
+  "eurwbn-134-232-58-48.api.mendix.com",
+  "eurwbn.d.ibotta.com",
+  "evenes.no",
+  "event.data",
+  "event.detail",
+  "event.source",
+  "event.source.postmessa",
+  "events.tomtomgroup.com",
   "eventslistenerscript.async",
   "eventslistenerscript.src",
-  "ex.message",
+  "ews-next02.api.mendix.com",
+  "existingorfallbackfromcode.slice",
+  "ext.spirt",
+  "ext2.reimbursements.jetblue.com",
   "extensions.shopifycdn.com",
+  "extreme-ip-lookup.com",
   "f-droid.org",
   "f.callback",
   "f.comp",
+  "f.data",
   "f.eventtime",
+  "f.filter",
   "f.lane",
   "f.message",
+  "f.monetate.net",
   "f.next",
-  "f.parentnode",
   "f.payload",
   "f.stack",
   "f.tag",
+  "f1yv.d.ibotta.com",
+  "f5-sha2.tomtom.com",
+  "fallback-to-genesis-geocoder.dev.tti-cancun.tomtomgroup.com",
+  "fatf1-1.reimbursements.jetblue.com",
+  "fbcn5-1.reimbursements.jetblue.com",
+  "fbgw18-1.dev.ibotta.com",
+  "fcd-external-policy.gateway.tti-cancun.tomtomgroup.com",
+  "fd.io",
+  "feature-client.restriction.prod.maps-amf.tomtom.com",
+  "fedex.demdex.net",
   "feedback.local.ndjson",
   "fetchdocument.aspx",
+  "fexwkfk4.d.ibotta.com",
+  "fgnm1-1.api.mendix.com",
   "files.rh",
   "files.rheem",
+  "fin.ec",
+  "finance-app.d.ibotta.com",
+  "financeonestatus.api.mendix.com",
+  "firenze.it",
+  "fk.jetblue.com",
+  "floro.no",
+  "fmsssoza11.reimbursements.jetblue.com",
+  "fndn-new.d.ibotta.com",
+  "fnql1-1.api.mendix.com",
   "font-awesome.mi",
-  "fonts.go",
+  "forde.no",
   "form.action",
   "form.method",
+  "forms-na1.hsforms.com",
+  "forsand.no",
+  "fr.support.telematics.tomtom.com",
+  "freestar.config",
+  "fremont-6-0.reimbursements.jetblue.com",
+  "french.lproj",
+  "frontstage-pr828.idp.tomtomgroup.com",
+  "frontstage-pr865.idp.tomtomgroup.com",
+  "fsjk4-1.reimbursements.jetblue.com",
+  "fthe5-1.d.ibotta.com",
+  "ftpq1-1.reimbursements.jetblue.com",
+  "fusion-persister.fdp.oneway.21591.prod.maps-amf.tomtom.com",
+  "fxprostatus.api.mendix.com",
+  "fykz1-2.api.mendix.com",
+  "g.action",
+  "g.data",
+  "g.dns.jp",
+  "g.errors",
+  "g.errors.foreach",
   "g.gm",
   "g.gm.location.href",
+  "g.hostname",
   "g.lr",
   "g.next",
+  "g.overrides",
+  "g.overrides.intranet",
   "g.ri",
-  "g93.9fd.myftpupload.com",
-  "genericajax.asmx",
+  "gcrproxy.api.mendix.com",
+  "gdpr-test.datalake.mendix.com",
+  "german.lproj",
   "getglbid.getcookie",
   "getglbid.handle",
   "getglbid.parsejwt",
-  "global.com",
+  "gh-event-dev.dx-rc.tomtomgroup.com",
   "globalimageserver.com",
-  "gmpg.org",
-  "group.com",
+  "gnc.reimbursements.jetblue.com",
+  "go.thehub-amazon.com",
+  "goals01e.d.ibotta.com",
+  "goldmine44.reimbursements.jetblue.com",
+  "gotigersgo.evenue.net",
+  "gov.ba",
+  "gov.bo",
+  "gov.lk",
+  "gov.pk",
+  "gov.ua",
+  "gpas.reimbursements.jetblue.com",
+  "gr-d.ics.forth.gr",
+  "grafana.adr-1949.bifrost-dev.tomtomgroup.com",
+  "grafana.pbitem-2253.bifrost-dev.tomtomgroup.com",
+  "grdns.ics.forth.gr",
+  "greta.reimbursements.jetblue.com",
+  "groupe37deux.d.ibotta.com",
+  "groups.tomtom.com",
+  "grubhub3jaguar-mobil.reimbursements.jetblue.com",
   "grupo.econete",
+  "gs-loc-ms12a06.dev.ibotta.com",
+  "gs.tm.no",
+  "gsp30-st14-pod09-r01.d.ibotta.com",
   "gtm.start",
+  "gu.cctld.authdns.ripe.net",
+  "guidance.mendix.com",
+  "gwhqstoap22.api.mendix.com",
+  "h-135-197-231-89.reimbursements.jetblue.com",
+  "h-135-207-14-32.reimbursements.jetblue.com",
+  "h-135-207-176-9.d.ibotta.com",
+  "h-135-207-246-70.apps.mendix.com",
+  "h-135-207-48-17.d.ibotta.com",
+  "h-135-207-54-65.d.ibotta.com",
+  "h-135-207-6-51.reimbursements.jetblue.com",
+  "h-135-207-61-30.api.mendix.com",
   "h.hj",
   "h.next",
+  "h.nic.rs",
   "h.push",
   "h.return",
   "h.statenode",
   "h.statenode.context",
   "h.type",
+  "h135-207-220-40.d.ibotta.com",
+  "h135-207-231-80.reimbursements.jetblue.com",
+  "h135-207-57-21.dev.ibotta.com",
   "ha.component",
-  "heading.default",
+  "hanyu.saitama.jp",
+  "hapley.reimbursements.jetblue.com",
+  "hattfjelldal.no",
+  "hawaii.museum",
+  "he1.ns.ua",
+  "header.images",
+  "hedwig.mep.tomtom.com",
+  "hembygdsforbund.museum",
+  "hibabes.d.ibotta.com",
+  "hikari.yamaguchi.jp",
   "his.src",
+  "historisch.museum",
+  "hitachinaka.ibaraki.jp",
+  "hk.org",
+  "home.cfml",
+  "honeywellinternationalinc.demdex.net",
   "hop.com",
-  "hrmos.co",
+  "host-141-116-188-55.api.mendix.com",
+  "hosteurope.de",
+  "hs-scripts.com",
+  "hssfs-m19.reimbursements.jetblue.com",
+  "hssloadfs-m06.d.ibotta.com",
+  "hssloadfs-m11.api.mendix.com",
+  "http-dictionary-reference-com5.dev.ibotta.com",
+  "http-dictionary-reference-com9-1.d.ibotta.com",
+  "http-m--internet--org-tokopedia-com30.reimbursements.jetblue.com",
+  "http-telenornews-pk-1-2.d.ibotta.com",
+  "http-uk-ask-com-76.api.mendix.com",
+  "http-www-rappler-com2-3.d.ibotta.com",
+  "https-abs-twimg-com-54.reimbursements.jetblue.com",
+  "https-informagenie-com.d.ibotta.com",
+  "https-m-olx-ph02.reimbursements.jetblue.com",
+  "https-www-buzzfeed-com33.reimbursements.jetblue.com",
+  "hu.com",
+  "hub.discussions.tomtom.com",
+  "hueadsxml.com",
+  "hxe-0-1-8.reimbursements.jetblue.com",
+  "hxpl.dev.ibotta.com",
+  "hyogo.jp",
+  "i.dns.cn",
+  "i.faphouse.com",
   "i.headers",
+  "i.ho",
+  "i.how",
+  "i.jt",
+  "i.subject",
   "i.test",
   "i.xpid",
-  "image.default",
+  "iad.appboy.com",
+  "iam-user-authn-bug-tenantuuidcre.d.ibotta.com",
+  "iant.length",
+  "ibeat.indiatimes.com",
+  "ibis.fitanalytics.com",
+  "ibscocom.dev.ibotta.com",
+  "id-ask-com.reimbursements.jetblue.com",
+  "id-ds-a03.reimbursements.jetblue.com",
+  "ifsbenwebaz02.d.ibotta.com",
+  "iftttplatform.services.solaris.test.tomtom.com",
+  "igknights.o18.click",
+  "iirturnh.htwa",
+  "ikata.ehime.jp",
+  "images.viglink.com",
   "img.emoji",
+  "img.en25.com",
   "img.shields.io",
-  "img.you",
+  "impc07.reimbursements.jetblue.com",
+  "in-5.api.mendix.com",
+  "in.eu.org",
+  "in.rileys.panties",
+  "in1-spiky.wzrkt.com",
+  "in1.clevertap-prod.com",
+  "inagi.tokyo.jp",
+  "inashiki.ibaraki.jp",
+  "index.cfml",
+  "indigoaviation.sc.omtrdc.net",
+  "individual-ntsa.api.mendix.com",
+  "info.at",
+  "info.ht",
+  "inftp.tomtomgroup.com",
   "input.type",
-  "internet-60mo-228x300.pn",
-  "j.async",
+  "int.eu.org",
+  "int.spirit",
+  "internalapps-perf.api.mendix.com",
+  "internalnew-europe-us.d.ibotta.com",
+  "internalpreferenceserp.api.mendix.com",
+  "intfeb6prdeng.it.jetblue.com",
+  "intg.snapchat.com",
+  "inttest-f7ccf81.reimbursements.jetblue.com",
+  "ipc-vendorrestrictions-portal.reimbursements.jetblue.com",
+  "ipredictive.com",
+  "ipv4-c001-bhx003-talktalk-isp.api.mendix.com",
+  "ipv4-c001-cia002-wind-isp.api.mendix.com",
+  "ipv4-c001-hkg002-hgc-isp.api.mendix.com",
+  "ipv4-c001-man003-sky-isp.d.ibotta.com",
+  "ipv4-c001-pbc001-telmex-isp.d.ibotta.com",
+  "ipv4-c001-sjc003-dev-ix.api.mendix.com",
+  "ipv4-c001-xfw001-vodafonede-isp.reimbursements.jetblue.com",
+  "ipv4-c002-lhr004-talktalk-isp.dev.ibotta.com",
+  "ipv4-c003-tpe001-ix.reimbursements.jetblue.com",
+  "ipv4-c004-mia005-dev-ix.api.mendix.com",
+  "ipv4-c005-bue001-nflxoc-isp.reimbursements.jetblue.com",
+  "ipv4-c031-was001-ix.api.mendix.com",
+  "ipv4-c053-tpa001-ix.reimbursements.jetblue.com",
+  "ipv4-c082-mad001-ix.api.mendix.com",
+  "ipv4-c121-cdg001-ix.reimbursements.jetblue.com",
+  "ipv6-c049-bru001-ix.reimbursements.jetblue.com",
+  "ipv6-c125-fra002-ix.d.ibotta.com",
+  "is-a-geek.org",
+  "is-a-hard-worker.com",
+  "is-an-anarchist.com",
+  "is-very-evil.org",
+  "it.todo",
+  "italian.lproj",
+  "itc3.api.mendix.com",
+  "item.eventname",
+  "item.payload",
+  "items.length",
+  "items.push",
+  "items.slice",
+  "itms11-contentdelivery.dev.ibotta.com",
+  "iveland.no",
+  "ivpn-uklon5.api.mendix.com",
+  "iwatsuki.saitama.jp",
+  "izooto.com",
+  "izumiotsu.osaka.jp",
   "j.jt",
-  "j.src",
+  "jabbo00.reimbursements.jetblue.com",
+  "jan23b.api.mendix.com",
+  "jctv37-alert.ts-dev.tomtomgroup.com",
+  "jeep-mx-5-5.d.ibotta.com",
+  "jenkins-preprod.nds.tomtom.com",
+  "jenkins-private.reimbursements.jetblue.com",
+  "jioads.akamaized.net",
+  "jobswhois.verisign-grs.com",
+  "johncovered.dev.ibotta.com",
+  "joneshoward.api.mendix.com",
+  "jprs.jp",
+  "jrss-215-70-198-45.reimbursements.jetblue.com",
+  "jrss-215-73-172-80.d.ibotta.com",
+  "js.hsleadflows.net",
+  "jsc.mgid.com",
   "json.parse",
+  "json.str",
   "json.stringify",
+  "jw02k02.reimbursements.jetblue.com",
+  "jxs3.d.ibotta.com",
+  "ka1jfp.reimbursements.jetblue.com",
+  "kafka-broker-2.test-cc.connected-services.tomtom.com",
+  "kaisei.kanagawa.jp",
+  "kaiwi1.d.ibotta.com",
+  "kameoka.kyoto.jp",
+  "katnani.d.ibotta.com",
   "kato-reminders.timer",
   "kato-server.env.example",
   "kato-tts.service",
   "kato.keystore",
-  "kedin.com",
-  "kit.fontawesome.com",
+  "kero.yachay.pe",
+  "kevinb.d.ibotta.com",
+  "kibana4.reimbursements.jetblue.com",
+  "kioskmanager.jetblue.com",
+  "kitagata.saga.jp",
+  "km.ua",
   "kohaku-2026-09-23.db",
   "kohaku.lock",
-  "l.direction",
+  "kopervik.no",
+  "kr.com",
+  "kraken.g2afse.com",
+  "ksima.reimbursements.jetblue.com",
+  "kurotaki.nara.jp",
+  "l.hostname",
   "l.next",
-  "l.variantid",
-  "lecelgroup.com",
-  "lglobal.com",
-  "lgroup.com",
-  "link.style",
-  "link.style.cursor",
-  "link.style.opacity",
-  "link.title",
+  "l.payload",
+  "lasterror.network",
+  "lasterror.station",
+  "ldapstest.d.ibotta.com",
+  "learningstrategies.reimbursements.jetblue.com",
+  "lee-132-159-133-48.api.mendix.com",
+  "lef15-1-gre.d.ibotta.com",
+  "lef18-4-gre.d.ibotta.com",
+  "lef2-2-seb.api.mendix.com",
+  "leirfjord.no",
+  "lildbi.old",
+  "limos.jetblue.com",
+  "line.empty",
+  "line.erase",
+  "line.find",
+  "linear-lu-b-eml.d.ibotta.com",
   "links.filter",
+  "links.services.disqus.com",
+  "lisbonna-cs.tomtom.com",
   "list.mbox",
-  "lobal.com",
+  "lk.communitydns.net",
+  "localstorage.setitem",
   "location.hash",
-  "location.hash.substring",
-  "m.net",
+  "log.ad.xiaomi.com",
+  "log.pinterest.com",
+  "log.voicecloud.cn",
+  "logx.optimizely.com",
+  "logyk.reimbursements.jetblue.com",
+  "lombardy.it",
+  "lon2-heroiccassandra-a4.reimbursements.jetblue.com",
+  "lon3-accesspoint-a24.api.mendix.com",
+  "lon3-bartenderservice-a10.d.ibotta.com",
+  "lon3-cscassandra-a4.d.ibotta.com",
+  "lon3-searchrealtime-a11.reimbursements.jetblue.com",
+  "lon3-userdatacassandra-a4.d.ibotta.com",
+  "lon3-userprofileview-b1.api.mendix.com",
+  "lon6accesspoint-a12.reimbursements.jetblue.com",
+  "lpratio.dev.ibotta.com",
+  "lptag.liveperson.net",
+  "lweb8.reimbursements.jetblue.com",
+  "m.adtiming.com",
   "m.nex",
   "m.next",
-  "ma.org",
-  "manager.com",
+  "mach131-87-68-84.reimbursements.jetblue.com",
+  "magsrv.com",
+  "mail.tomtom.com",
+  "mailex10-uat-vip.reimbursements.jetblue.com",
+  "mailuk-80.d.ibotta.com",
+  "maintenance.aero",
+  "maintenanceautodiscover.d.ibotta.com",
+  "malselv.no",
+  "managed-solutions.api.mendix.com",
+  "marnardal.no",
+  "match.sharethrough.com",
   "math.floor",
-  "math.imul",
-  "mql.matches",
+  "matter-ws-preview.orbis-oneways.orbis.tomtom.com",
+  "matter-ws.76162.discos.orbis.tomtom.com",
+  "matter-ws.87407.discos.orbis.tomtom.com",
+  "matter-ws.buildup-areas.orbis.tomtom.com",
+  "matter-ws.example-layer.orbis.tomtom.com",
+  "matter-ws.speed-restrictions.orbis.tomtom.com",
+  "mclaren-jimmy-7.api.mendix.com",
+  "media-ed.d.ibotta.com",
+  "mehcthlipndcbucpxaok.d.ibotta.com",
+  "mendix.com",
+  "metrics.washingtonpost.com",
+  "mft.tomtomgroup.com",
+  "mgid.com",
+  "microlight.aero",
+  "migrate.api.pay.ibops.net",
+  "mikeronn.api.mendix.com",
+  "minami-alps.yamanashi.jp",
+  "minamiechizen.fukui.jp",
+  "minerva.devices.a2z.com",
+  "miyoshi.hiroshima.jp",
+  "mizumaki.fukuoka.jp",
+  "mlog.phtml",
+  "mmezl.tomtom.com",
+  "mobads.baidu.com",
+  "mobile-e2e-testing-ee-96-2.d.ibotta.com",
+  "mobile-uat-qydc.reimbursements.jetblue.com",
+  "mobile6.jetblue.com",
+  "mobilemail2.api.mendix.com",
+  "moderation-db-service.osmnav.dev.maps-amf.tomtom.com",
+  "modum.no",
+  "molvisie.d.ibotta.com",
+  "mongo-tr-data.inc-tr-merone.dev.maps-amf.tomtom.com",
+  "mosjoen.no",
+  "mr.roger",
+  "mt.xinu",
+  "mta5.email.tomtom.com",
+  "mtn52d.reimbursements.jetblue.com",
+  "mtst15.api.mendix.com",
+  "mtupm11.d.ibotta.com",
+  "muhj.api.mendix.com",
+  "muni.il",
+  "mwp6-sy02.d.ibotta.com",
+  "my-microservice-11.reimbursements.jetblue.com",
+  "myapplication.com",
+  "mybestpro.d.ibotta.com",
+  "myinsights.api.mendix.com",
+  "mylog.phtml",
+  "mynet.stn",
+  "mysql.class",
   "n.call",
   "n.disconnect",
   "n.flags",
+  "n.g.error",
+  "n.g.full",
+  "n.g.off",
   "n.headers.get",
   "n.id",
+  "n.rxsize",
+  "n.status",
   "na.add",
-  "nationalmesonet.us",
+  "nakagyo.kyoto.jp",
+  "nakanojo.gunma.jp",
+  "name.ng",
+  "namsos.no",
   "navigator.platform",
   "navigator.useragent",
+  "nc-prom.navapp.tomtomgroup.com",
+  "nds-rally.tomtomgroup.com",
+  "ne.jp",
+  "nearby-75.dev.tti-cancun.tomtomgroup.com",
+  "ned-instant.dev.ibotta.com",
+  "net.ac",
+  "net.dz",
+  "net.ht",
+  "net.il",
+  "net.jo",
+  "netadmin.api.mendix.com",
   "netafrica.com",
-  "netone.pr",
-  "netoneis.service-now.com",
   "netshop.com",
+  "newbucketppdocs.api.mendix.com",
   "news.ycombinator.com",
-  "ntl.com",
-  "nunito-bold.ttf",
-  "nunito-regular.ttf",
+  "newvipteam-minerva-clients-stats-corp.reimbursements.jetblue.com",
+  "nexus-oracle-ocr-proxy.rnd.mendix.com",
+  "ngoma.d.ibotta.com",
+  "nh-ip-100.na.teleatlas.com",
+  "nh-ip-112.na.teleatlas.com",
+  "nic.br",
+  "nodns.ns",
+  "nonprod1.reimbursements.jetblue.com",
+  "nordre-land.no",
+  "notogawa.shiga.jp",
+  "npttech.com",
+  "ns-a1.io",
+  "ns.dns.cv",
+  "ns.jm",
+  "ns1.anteldata.com.uy",
+  "ns1.dns.nic.cbre",
+  "ns1.dns.nic.lilly",
+  "ns1.dns.nic.open",
+  "ns1.nic.amsterdam",
+  "ns1.nic.vi",
+  "ns2-cctld.vunic.vu",
+  "ns2.dns.nic.call",
+  "ns2.dns.nic.hsbc",
+  "ns2.dns.nic.kred",
+  "ns2.dns.nic.oldnavy",
+  "ns2.dns.nic.party",
+  "ns2.dns.nic.pay",
+  "ns2.offshore.ai",
+  "ns2.tiare.net.pg",
+  "ns3.dns.aw",
+  "ns3.dns.nic.accountant",
+  "ns3.dns.nic.amica",
+  "ns3.dns.nic.bible",
+  "ns3.dns.nic.coupon",
+  "ns3.dns.nic.faith",
+  "ns3.dns.nic.ftr",
+  "ns3.dns.nic.ipiranga",
+  "ns3.dns.nic.moe",
+  "ns3.dns.nic.tunes",
+  "ns3.dns.nic.tushu",
+  "ns3.dns.nic.weather",
+  "ns3.nic.amsterdam",
+  "ns4.dns.nic.able",
+  "ns4.dns.nic.booking",
+  "ns4.dns.nic.circle",
+  "ns4.dns.nic.dealer",
+  "ns4.dns.nic.dell",
+  "ns4.dns.nic.kinder",
+  "ns4.dns.nic.mlb",
+  "ns4.dns.nic.moe",
+  "ns4.dns.nic.moto",
+  "ns4.dns.nic.nfl",
+  "ns4.dns.nic.target",
+  "ns4.nic.gdn",
+  "ns4.teleinfoo.com",
+  "ns5.dns.nic.aramco",
+  "ns5.dns.nic.coupon",
+  "ns5.dns.nic.everbank",
+  "ns5.dns.nic.fire",
+  "ns5.dns.nic.hot",
+  "ns5.dns.nic.lanxess",
+  "ns5.dns.nic.prime",
+  "ns5.dns.nic.safety",
+  "ns5.dns.nic.sas",
+  "ns6.dns.nic.nyc",
+  "ns6.dns.nic.passagens",
+  "ns6.dns.nic.pay",
+  "ns6.dns.nic.wow",
+  "nsb.nic.uk",
+  "ntr.br",
+  "null.printer",
+  "nvidia.tt.omtrdc.net",
+  "nwk-origin.api.mendix.com",
+  "o.headers",
+  "o.legacy",
+  "o.legacy.subject",
+  "o.mx-ns.mx",
   "o.payload",
   "o.readystate",
-  "o.reason",
-  "o.status",
-  "obal.com",
-  "odin-rounded-regular.otf",
+  "o.subje",
+  "o.subject",
+  "oauth-login-2a5d23fbaf86e41ad2b83186aa.ado-prod.tomtomgroup.com",
+  "oauth-login-2fadfdaa15f91060358c5.orbis-binding.tomtomgroup.com",
+  "oauth-login-e5300417e74a8a8cd678a83313c.ngs-dev.tomtomgroup.com",
+  "oauth-login-int.int.orbis-binding.tomtomgroup.com",
+  "oauth2.requirements.geopol-dev.orbis.tomtom.com",
+  "object.keys",
+  "obninsk.su",
+  "oem.staging.navassist.tomtom.com",
+  "ogawa.ibaraki.jp",
+  "oguchi.aichi.jp",
+  "okawa.kochi.jp",
+  "okr.mendix.com",
   "om.br",
-  "om.net",
-  "onecom.net",
-  "oneintl.com",
   "onetshop.com",
+  "oniversity-east.reimbursements.jetblue.com",
+  "oocentral-qa.reimbursements.jetblue.com",
   "op.com",
-  "oup.com",
+  "open.woodpeckerlog.com",
+  "opengrok-dev.tomtomgroup.com",
+  "opopopshop.myshopify.com",
+  "opus-pt1.d.ibotta.com",
+  "opus-tr2-cookies.dev.ibotta.com",
+  "orbis-management-console.olc-palanok-dev.fnr.tomtom.com",
+  "org-whois.registry.net.za",
+  "org.ge",
+  "org.ir",
+  "org.st",
+  "org.sv",
+  "origin-pdydalyelwb01.reimbursements.jetblue.com",
+  "oristano.it",
+  "osiris.namex.it",
   "p.async",
-  "p.com",
+  "p.midasplayer.com",
+  "p.push",
   "p.readystate",
   "p.src",
+  "packages.not-rnd.mendix.com",
+  "parser.properties",
+  "patchstage-ssz-prd-qydc.api.mendix.com",
+  "patience.d.ibotta.com",
+  "pay.pesapal.com",
+  "payload.callid",
+  "payload.command",
   "payload.globoid",
-  "payload.hbbdevice",
-  "payload.msisdn",
-  "payload.refotp",
-  "player.vimeo.com",
-  "promise.resolve",
-  "props.length",
+  "payload.parameter",
+  "payload.version",
+  "paymentconfig.production",
+  "paymentconfig.sandbox",
+  "paymentconfig.tojson",
+  "paymentresponse.tojson",
+  "payments.chapter.vendor",
+  "payments.event",
+  "payments.refund",
+  "paymentsd4.api.mendix.com",
+  "paymentstatus.refunded",
+  "pch.nic.ki",
+  "pcln13.reimbursements.jetblue.com",
+  "pd-01-ngs.ngs-dev.tomtomgroup.com",
+  "pdv250prx1.reimbursements.jetblue.com",
+  "pemsrv.com",
+  "permutive.app",
+  "perr.lum-sdk.io",
+  "petr.pisar",
+  "pgg23c.reimbursements.jetblue.com",
+  "phillip.mills",
+  "ping.chartbeat.net",
+  "pkg.ssldocs",
+  "pmtestrun0309-978.maps-pu-poi.tomtom.com",
+  "png2-dev1-proxy02.dev.ibotta.com",
+  "pok.mintegral.net",
+  "police.uk",
+  "policy.rayjump.com",
+  "popads.net",
+  "portuguese.lproj",
+  "preferencesmachelmdpcol1.api.mendix.com",
+  "preprod-blue-vag-hcp3.acs.services.tomtom.com",
+  "primmr-ztfngdefd2vtlpuj.api.mendix.com",
+  "private.registry.mendix.com",
+  "prod-helios-db-01.reimbursements.jetblue.com",
+  "prod-v2-systemdatastatus-stagingdefaultproduction.dev.ibotta.com",
+  "prod.service.mnr.reine.move.tomtom.com",
+  "prod0falcon.dev.ibotta.com",
+  "prodv1-brazil-cdn.dev.ibotta.com",
+  "prometheus-devops.it.jetblue.com",
+  "prometheus-jeg-blue.dev.horizon.tomtom.com",
+  "prometheus-pushgateway-sk.prod.orbis-binding.tomtomgroup.com",
+  "prometheus-rom75-green.dev.horizon.tomtom.com",
+  "prometheus-ruler.dev.horizon.tomtom.com",
+  "prometheus.adr61-westeurope.routing-dev.tomtomgroup.com",
+  "prometheus.home.mendix.com",
+  "prometheus.int.orbis-binding.tomtomgroup.com",
+  "prometheus.sre-lab.tomtomgroup.com",
+  "prospect-tsq.tomtom.com",
+  "pt.eu.org",
+  "pt.ispot.tv",
+  "public.reimbursements.jetblue.com",
+  "publishers.tremorhub.com",
+  "pubmmr-za52jm62vtfdnotj.reimbursements.jetblue.com",
+  "px02.conf.tomtom.com",
   "q.onloadend",
   "q.open",
   "q.send",
+  "qa-entitlementhub.reimbursements.jetblue.com",
+  "qbdtpaymentsloging.dev.ibotta.com",
+  "qc.com",
+  "qqsh.d.ibotta.com",
+  "quantserve.com",
+  "quasar-2507.dev.tti-cancun.tomtomgroup.com",
+  "quasar-2620-new.dev.tti-cancun.tomtomgroup.com",
+  "quasar-2842.dev.tti-cancun.tomtomgroup.com",
+  "query.xsql",
   "r.accountid",
   "r.agentid",
+  "r.available",
   "r.duration",
+  "r.el",
   "r.emit",
   "r.headers",
+  "r.headers.get",
   "r.name",
   "r.on",
   "r.settimeout",
-  "r.source",
   "r.starttime",
-  "r.supports",
-  "r.supports.everything",
-  "r.supports.flag",
   "r.trustkey",
+  "r.zf",
+  "r879u.api.mendix.com",
+  "radar.cedexis.com",
+  "radio.blog",
+  "ram.com",
   "rankmath.com",
-  "res.status.tolowerc",
+  "ravenna.it",
+  "rdwf.d.ibotta.com",
+  "redha2011.des-non-prod.rnd.mendix.com",
+  "redirect-internal-site.reimbursements.jetblue.com",
+  "registrationcenter02-ecv.dev.ibotta.com",
+  "relativityone.reimbursements.jetblue.com",
+  "relay-gnt.tomtomgroup.com",
+  "reporting-dev.api.mendix.com",
+  "repositories.tomtom.com",
+  "res.cloudinary.com",
   "response.payload",
   "response.payload.emailaddresses.length",
   "response.resultcode",
+  "restriction-classification.restriction.dev.maps-amf.tomtom.com",
+  "rhcloud.com",
   "rheemlocal.com",
   "ria.combust",
   "rica.com",
+  "rizzliessuites.com",
+  "rlcdn.com",
+  "rndbd-hub.mendix.com",
   "rng.next",
   "rng.nextint",
-  "roup.com",
+  "rpmauto-qa5.reimbursements.jetblue.com",
+  "rsautodiscover.registry.mendix.com",
+  "ru.com",
+  "rubicon-wss-qydc.d.ibotta.com",
+  "runbot54.reimbursements.jetblue.com",
   "rust-toolchain.toml",
-  "s.com",
+  "ryokami.saitama.jp",
   "s.headers",
-  "s.push",
+  "s.oc",
   "s.rxsize",
   "s.targets",
-  "s.then",
-  "s.w.org",
-  "scriptresource.axd",
+  "s1-ap-sales-middleware.api.mendix.com",
+  "s1.i.maverick.tomtom.com",
+  "s10.histats.com",
+  "sa.com",
+  "safer-review-be.reimbursements.jetblue.com",
+  "sagitta-1407-workflow--switchi.dev.tti-cancun.tomtomgroup.com",
+  "sagitta-1454-add-helpe.gateway.tti-cancun.tomtomgroup.com",
+  "sagitta-1494-remove-plugin2.dev.tti-cancun.tomtomgroup.com",
+  "sandnessjoen.no",
+  "santacruz.museum",
+  "sap-srv-prd.tomtomgroup.com",
+  "saudinic.net.sa",
+  "sauron.api.mendix.com",
+  "sb.scorecardresearch.com",
+  "sbg-qbo-fp-prd.reimbursements.jetblue.com",
+  "sch.ae",
+  "sciencecenters.museum",
+  "screeningplayert.reimbursements.jetblue.com",
+  "scripts.webcontentassessor.com",
+  "sdk-01.moengage.com",
+  "sdk.fra-01.braze.eu",
+  "sdkconfig.ad.intl.xiaomi.com",
+  "sdt-lpbuild2.reimbursements.jetblue.com",
+  "sdtermbldg2media.api.mendix.com",
+  "sdtnav-build4.reimbursements.jetblue.com",
+  "se.com",
+  "search.home.mendix.com",
+  "secure-ds.serving-sys.com",
+  "seeip.org",
+  "sell.reimbursements.jetblue.com",
   "server.euka.ai",
+  "server.factory",
   "serverjsasyncloader.execute",
   "serverjsasyncloader.file",
   "serverjsasyncloader.load",
   "serverjsqueue.add",
   "serverjsqueue.run",
   "services.dart",
-  "services.netone.jp",
-  "sessionstorage.setitem",
+  "sf-api-token-service.api.mendix.com",
   "sfconservancy.org",
+  "shibuya.tokyo.jp",
+  "shimamaki.hokkaido.jp",
+  "shimane.shimane.jp",
+  "shimonita.gunma.jp",
+  "shinichi.hiroshima.jp",
+  "shinshinotsu.hokkaido.jp",
   "shop.com",
   "shopify-buyer-consent.hidden",
   "shopify-gtm-suite.getelevar.com",
@@ -369,43 +1365,118 @@
   "shopify.theme",
   "shopify.theme.handle",
   "shopify.theme.style",
+  "shoretension-rabbitmq.timeseries.nl",
   "shots.dockerfile",
+  "showregistrodominiosscreen.do",
+  "signup.mendix.com",
+  "simple.jsp",
+  "sites-ibp.jetblue.com",
+  "sjc1-enperfqueue-a1.api.mendix.com",
+  "sjc1-weblb-a5.d.ibotta.com",
+  "smetrics.cdiscount.com",
+  "smetrics.flex.amazon.co.uk",
+  "smtp02-ia2-sp1.d.ibotta.com",
+  "sndb.reimbursements.jetblue.com",
+  "soavm05.registry.mendix.com",
+  "sous-a01.reimbursements.jetblue.com",
+  "spanish.lproj",
+  "speech.tomtom.com",
+  "speedcams.tomtom.com",
+  "speeds-80.dev.tti-cancun.tomtomgroup.com",
+  "spn102-pdb.reimbursements.jetblue.com",
+  "spn71-pdb.reimbursements.jetblue.com",
+  "sprintr.home-accp.mendix.com",
+  "sr-b-1-hsrp-15.api.mendix.com",
+  "sso-accp.mendix.com",
+  "sso-bin.reimbursements.jetblue.com",
+  "sspapi-prd.samsungrs.com",
+  "staging-9-1.api.mendix.com",
+  "staging-origin.dev.ibotta.com",
+  "staging-tech-talk.reimbursements.jetblue.com",
+  "staging.home.mendix.com",
+  "stagingwithfiles-ir.stagings.openshift170220.des-non-prod.rnd.mendix.com",
+  "state-reader-62725.21499.discos.orbis.tomtom.com",
+  "state-reader-73484.53181.discos.orbis.tomtom.com",
+  "state-reader-87407.11569.discos.orbis.tomtom.com",
+  "static.addtoany.com",
+  "static.klaviyo.com",
   "static.xx.fbcdn.net",
+  "statsig.com",
+  "status-5-4.reimbursements.jetblue.com",
+  "statusredirectliveaccept-domain.reimbursements.jetblue.com",
+  "stg-pod1-smp-internal-services.d.ibotta.com",
+  "stmarkswttn.api.mendix.com",
+  "sto3-affinity2-a3.reimbursements.jetblue.com",
+  "streaming-preprod.test.navcloud.tomtom.com",
+  "studebaker-edge-7.reimbursements.jetblue.com",
+  "style-is-not-done-loading.dev.tti-cancun.tomtomgroup.com",
+  "suite.timeseries.com",
+  "sweden.museum",
+  "sykkylven.no",
   "symbol.for",
-  "symbol.iterator",
-  "sys.webforms",
+  "sync-service.dcw-22398-7.dev.maps-amf.tomtom.com",
+  "sync-tm.everesttech.net",
+  "synthetic-e2e-elbintern-sli-shv-01-sjc3.api.mendix.com",
+  "synthia-config.bdt.rnd.mendix.com",
+  "systemengineering-alpha-loginaccept-domain.api.mendix.com",
+  "systempps.openshift170220.des-non-prod.rnd.mendix.com",
   "t.accountid",
+  "t.adx.opera.com",
   "t.agentid",
   "t.called",
   "t.cbtime",
   "t.dataset",
   "t.dl",
+  "t.emit",
   "t.end",
   "t.ended",
+  "t.endswith",
   "t.k7.ajax",
   "t.lastsize",
   "t.length",
   "t.newreli",
+  "t.on",
   "t.params",
   "t.payload",
-  "t.run",
+  "t.referrer",
   "t.runtime",
+  "t.search",
   "t.src",
   "t.tag",
-  "t.text",
   "t.totalcbs",
   "t.trustkey",
-  "t.twemoji",
   "t.type",
-  "t.wpemoji",
   "t.xhrguids",
+  "tabatha.reimbursements.jetblue.com",
+  "tag.wknd.ai",
+  "tagajo.miyagi.jp",
+  "tagging.api.mendix.com",
+  "takatsuki.shiga.jp",
+  "talley.us-east-1.production.payments.pay.ibops.net",
+  "tanohata.iwate.jp",
+  "tarviewer-gamma.reimbursements.jetblue.com",
+  "tas.gov.au",
+  "tatadigital.demdex.net",
+  "tbd.accp.api.mendix.com",
   "td.label",
-  "telecelglobal.co",
-  "telecelgroup.co",
-  "telecelgroup.com",
-  "telecelplay.io",
+  "teamerror.api.mendix.com",
+  "teammain-infomediaconfig-helpdesk.d.ibotta.com",
+  "teledata.mz",
   "termux.dev",
-  "text-editor.default",
+  "test-2.us-east-1.talley.sandbox.sandbox.ibops.net",
+  "test-cert-creation.dev.tti-cancun.tomtomgroup.com",
+  "test-deleter.dev.tti-cancun.tomtomgroup.com",
+  "test-salesbetatemp-exchangedns.dev.ibotta.com",
+  "test.api.japan.trafficviewer.tomtom.com",
+  "test.aspx",
+  "test.mxassist.rnd.mendix.com",
+  "test.traffic-stats.tomtom.com",
+  "test.translator.maia.mendix.com",
+  "testakkaupdate-2082.cpp-dev-poi.tomtom.com",
+  "testcrunch-runner-js-api.api.mendix.com",
+  "testregion-vag-hcp3.acs.services.tomtom.com",
+  "thanos.tti-hist.tomtomgroup.com",
+  "the.boondock.saints",
   "this.agentref",
   "this.agentref.runtime",
   "this.dt",
@@ -424,34 +1495,221 @@
   "this.shouldgeneratetrace.bind",
   "this.src",
   "this.trackevent",
+  "timatic.jetblue.com",
+  "tls-check.api.mendix.com",
+  "tns-counter.ru",
+  "tokai.ibaraki.jp",
+  "token.empty",
   "token.split",
+  "tokens.size",
+  "tokntp-ext.api.mendix.com",
+  "tor131-grc.reimbursements.jetblue.com",
+  "tor148-173-gra.reimbursements.jetblue.com",
+  "tor287-356-pdc.dev.ibotta.com",
+  "tor346-420-grc.reimbursements.jetblue.com",
+  "tor86-117-pdb.reimbursements.jetblue.com",
+  "toyota-is.dev.ibotta.com",
+  "tr.snapchat.com",
+  "traces-viewer.maps-amf.tomtom.com",
+  "track.customer.io",
+  "tracking.bloomberg.com",
+  "tracsfacts.reimbursements.jetblue.com",
+  "traffic-centre.tomtom.com",
+  "training.mendix.com",
+  "trans-app.jetblue.com",
+  "traxmobility-stg.jetblue.com",
+  "trckswrm.com",
+  "trentino-a-adige.it",
+  "trento.it",
+  "tripkit-client-eval.jetblue.com",
+  "trueblueqa.jetblue.com",
   "tshop.com",
-  "ube.com",
+  "tsuchiura.ibaraki.jp",
+  "tsuruoka.yamagata.jp",
+  "tsyndicate.com",
+  "tti-hist.tomtomgroup.com",
+  "tuesday8-eric-nadeau.dev.ibotta.com",
+  "tv-front.reimbursements.jetblue.com",
+  "typo-in-vmm-secondary-name.dev.tti-cancun.tomtomgroup.com",
+  "tysnes.no",
+  "u.indexof",
+  "uciservice.com",
+  "udgrbq.malwarebytes.com",
+  "uji.kyoto.jp",
+  "uk.net",
   "ul.tabs",
+  "ulogs.umengcloud.com",
   "unicorn-egg.myshopify.com",
-  "unpkg.com",
-  "up.com",
+  "update.avlyun.sec.miui.com",
+  "upravel.com",
+  "ups.demdex.net",
+  "urawa.saitama.jp",
+  "ureshino.mie.jp",
   "url.searchparams.delete",
-  "use.fontawesome.com",
+  "us-ad-cluster.d.ibotta.com",
+  "us.com",
+  "us.teletubbies.com",
+  "uslivinghistory.museum",
+  "uvi.dev.ibotta.com",
+  "ux.statusbar",
+  "ux.swfupload",
   "v.register",
+  "v3web.api.mendix.com",
+  "v5k35cktwk.api.mendix.com",
+  "vanguard.demdex.net",
+  "vault.timeseries.com",
+  "vg-new-hb.rayjump.com",
   "video.pause",
   "video.paused",
   "video.play",
+  "visitorcookieobj.visitorid",
+  "vm.test-cc.connected-services.tomtom.com",
+  "vmagent.test-jk.connected-services.tomtom.com",
+  "vmalert.test-rh.connected-services.tomtom.com",
+  "vpn.ibotta.com",
+  "vtc1e1enm-proxy-nesa-bth.api.mendix.com",
+  "vtx2-dev3-app01.dev.ibotta.com",
   "w.location.search",
-  "webresource.axd",
+  "warden.mendix.com",
+  "web-ppdownload.api.mendix.com",
+  "webpack-dev-server-4-7-4.dev.tti-cancun.tomtomgroup.com",
+  "webtrafficsource.com",
+  "whatsappsupport.net",
   "whisper.cpp",
+  "who.nie.easebar.com",
+  "whoami-1.aws.gha-prod.tomtomgroup.com",
+  "whois.35.com",
+  "whois.adamsnames.tc",
+  "whois.aeda.net.ae",
+  "whois.afilias-grs.info",
+  "whois.afilias.info",
+  "whois.ai",
+  "whois.ati.tn",
+  "whois.ausregistry.net.au",
+  "whois.ax",
+  "whois.bnnic.bn",
+  "whois.cat",
+  "whois.cctld.by",
+  "whois.centralnic.com",
+  "whois.cmc.iq",
+  "whois.cnnic.biz",
+  "whois.cnnic.cn",
+  "whois.co.pl",
+  "whois.co.ug",
+  "whois.coza.net.za",
+  "whois.denic.de",
+  "whois.dmainregistry.ie",
+  "whois.dns.hr",
+  "whois.dns.lu",
+  "whois.domain.kg",
+  "whois.domainregistry.ie",
+  "whois.domainregistry.my",
+  "whois.domreg.lt",
+  "whois.donuts.co",
+  "whois.dot.tk",
+  "whois.dotmobiregistry.net",
+  "whois.dotpostregistry.net",
+  "whois.eu",
+  "whois.ficora.fi",
+  "whois.godaddy.com",
+  "whois.gov.za",
+  "whois.hkdnr.net.hk",
+  "whois.iis.se",
+  "whois.ja.net",
+  "whois.kenic.or.ke",
+  "whois.kr",
+  "whois.lookup",
+  "whois.markmonitor.com",
+  "whois.markmonitor.net",
+  "whois.meridiantld.net",
+  "whois.nc",
+  "whois.net.ua",
+  "whois.netcom.cm",
+  "whois.networksolutions.com",
+  "whois.neworksolutions.com",
+  "whois.nic.ac",
+  "whois.nic.ag",
+  "whois.nic.as",
+  "whois.nic.asia",
+  "whois.nic.cd",
+  "whois.nic.ch",
+  "whois.nic.ck",
+  "whois.nic.cl",
+  "whois.nic.co",
+  "whois.nic.college",
+  "whois.nic.cx",
+  "whois.nic.dm",
+  "whois.nic.dz",
+  "whois.nic.ec",
+  "whois.nic.es",
+  "whois.nic.gd",
+  "whois.nic.gl",
+  "whois.nic.gs",
+  "whois.nic.ht",
+  "whois.nic.hu",
+  "whois.nic.ki",
+  "whois.nic.kz",
+  "whois.nic.la",
+  "whois.nic.mu",
+  "whois.nic.mx",
+  "whois.nic.name",
+  "whois.nic.net.nt",
+  "whois.nic.net.sb",
+  "whois.nic.nu",
+  "whois.nic.or.kr",
+  "whois.nic.pw",
+  "whois.nic.sl",
+  "whois.nic.sn",
+  "whois.nic.st",
+  "whois.nic.tech",
+  "whois.nic.tel",
+  "whois.nic.tr",
+  "whois.nic.travel",
+  "whois.nic.tv",
+  "whois.nic.uk",
+  "whois.nic.ve",
+  "whois.nic.xx",
+  "whois.nic.xyz",
+  "whois.norid.no",
+  "whois.org.za",
+  "whois.pairnic.com",
+  "whois.pandi.or.id",
+  "whois.pir.org",
+  "whois.pnina.ps",
+  "whois.publicinterestregistry.com",
+  "whois.publicinternetregistry.com",
+  "whois.query",
+  "whois.register.bg",
+  "whois.registro.br",
+  "whois.registry.hm",
+  "whois.registry.net.za",
+  "whois.registry.om",
+  "whois.registrypro.pro",
+  "whois.rnids.rs",
+  "whois.schlund.info",
+  "whois.srs.net.nz",
+  "whois.tcinet.ru",
+  "whois.tld.ee",
+  "whois.tonic.to",
+  "whois.tucows.com",
+  "whois.twnic.net.tw",
+  "whois.tznic.or.tz",
+  "whois.ua",
+  "whois.udag.net",
+  "whois.usp.ac.fj",
+  "whois.whois",
+  "whois.whois.nic.asia",
+  "widget-mediator.zopim.com",
+  "win.frames",
+  "windmill.museum",
+  "window.atob",
   "window.cdaaas",
   "window.datalaye",
-  "window.datalayer",
   "window.env",
   "window.event",
   "window.getglbid",
   "window.grecaptcha",
-  "window.jsmainnav",
-  "window.localstorage.getitem",
   "window.location.href",
-  "window.lodash",
-  "window.matchmedia",
   "window.navigator.sendbeacon",
   "window.onload",
   "window.page",
@@ -459,17 +1717,26 @@
   "window.pages.settings",
   "window.performance.mark",
   "window.require",
-  "window.searchandfilterpage.body",
   "window.shopify",
   "window.shopify.analytics.publish",
   "window.shopify.paymentbutton.init",
   "window.shopify.webmcp",
   "window.shopifyanalytics.lib.page",
-  "wp-widget-recent-posts.default",
-  "wp.data",
-  "wp.data.plugins",
-  "www.boldgrid.com",
+  "window.wunderkind",
+  "window.wunderkind.sdk",
+  "window.wunderkind.sdk.events",
+  "windows-live-messenger-portable.dev.ibotta.com",
+  "witter.com",
+  "woodpeckerlog.com",
+  "work.a-poster.info",
+  "workplace-external.tomtomgroup.com",
+  "ws.sessioncam.com",
+  "www-6-9-2.api.mendix.com",
+  "www.auda.org.au",
+  "www.belizenic.bz",
+  "www.buncosmos.com",
   "www.concordvoice.com",
+  "www.deviantart.com",
   "www.ec",
   "www.eco",
   "www.econ",
@@ -483,441 +1750,270 @@
   "www.econetshop",
   "www.econetsystem.com",
   "www.econetwireless.com",
-  "www.fa",
-  "www.netonei",
+  "www.engineyard.com",
+  "www.fede",
+  "www.hkdnr.hk",
+  "www.inregistry.in",
+  "www.linuxfoundation.org",
+  "www.pir.org",
+  "www.registry.co.ug",
   "www.rheem",
+  "www.riscos.com",
   "www.ruuddealer.com",
   "www.tiktok.com",
-  "www.youtu",
-  "x.com",
+  "www.tldp.org",
+  "www28-0.dev.ibotta.com",
+  "www6-51lib.api.mendix.com",
+  "wyz1-westeurope-alert.ngs-dev.tomtomgroup.com",
+  "x.bg",
+  "x.legacy",
   "xhtml1-transitional.dtd",
+  "xianggangsaimahuimabaoguilv.api.mendix.com",
   "xuibutton.react",
   "xuidialogbutton.react",
+  "y.com",
+  "y.gm",
+  "y.gm.location.href",
+  "y.lr",
+  "y.ri",
+  "yaizu.shizuoka.jp",
+  "yamashina.kyoto.jp",
   "ye.el",
   "ye.zf",
-  "yoast.com",
-  "youtu.be"
+  "yktest31-westeurope-grafana.ngs-dev.tomtomgroup.com",
+  "yugawara.kanagawa.jp",
+  "z.hkirc.net.hk",
+  "za.com",
+  "zendesk2.mendix.com",
+  "zendesk3.ibotta.com",
+  "ziffdavis.com",
+  "zta.piwik.pro"
  ],
  "ips": [
-  "18.3.1.1",
+  "15.5.1.2",
+  "192.112.36.4",
+  "2.0.2.13",
+  "2.0.2.28",
+  "2.0.2.31",
+  "2.0.4.63",
+  "2.8.3.1",
   "31.13.73.36",
-  "4.19.0.1"
+  "6.5.12.1"
  ],
  "carriers": {
-  "ex.message": [
-   "NetOne"
+  "console.warn": [
+   "NetOne",
+   "Safaricom"
   ],
-  "webresource.axd": [
-   "NetOne"
-  ],
-  "window.jsmainnav": [
-   "NetOne"
-  ],
-  "genericajax.asmx": [
-   "NetOne"
-  ],
-  "scriptresource.axd": [
-   "NetOne"
-  ],
-  "www.netonei": [
-   "NetOne"
-  ],
-  "console.log": [
-   "NetOne"
-  ],
-  "document.write": [
-   "NetOne"
-  ],
-  "sys.webforms": [
-   "NetOne"
-  ],
-  "document.head.outerhtml": [
-   "NetOne"
-  ],
-  "img.emoji": [
+  "json.stringify": [
    "Econet",
-   "NetOne"
-  ],
-  "t.twemoji": [
-   "NetOne"
-  ],
-  "player.vimeo.com": [
-   "NetOne"
-  ],
-  "r.supports": [
-   "NetOne"
-  ],
-  "json.parse": [
    "Glo",
-   "NetOne"
-  ],
-  "api.w.org": [
-   "Econet",
    "NetOne",
+   "Safaricom",
    "Telecel"
   ],
-  "r.supports.everything": [
+  "iant.length": [
    "NetOne"
   ],
-  "yoast.com": [
-   "NetOne",
-   "Telecel"
-  ],
-  "document.body.outerhtml": [
+  "i.test": [
    "NetOne"
   ],
-  "oneintl.com": [
-   "NetOne"
-  ],
-  "s.w.org": [
-   "NetOne",
-   "Telecel"
-  ],
-  "t.wpemoji": [
-   "NetOne"
-  ],
-  "r.supports.flag": [
-   "NetOne"
-  ],
-  "r.source": [
-   "NetOne"
-  ],
-  "t.text": [
-   "NetOne"
-  ],
-  "window.searchandfilterpage.body": [
-   "NetOne"
-  ],
-  "fonts.go": [
-   "NetOne"
-  ],
-  "kit.fontawesome.com": [
-   "NetOne"
-  ],
-  "www.boldgrid.com": [
-   "NetOne"
-  ],
-  "ntl.com": [
-   "NetOne"
-  ],
-  "etoneintl.com": [
+  "cleaned.split": [
    "NetOne"
   ],
   "navigator.platform": [
-   "Econet"
-  ],
-  "shopify.routes": [
-   "Econet"
-  ],
-  "window.shopify.paymentbutton.init": [
-   "Econet"
-  ],
-  "window.navigator.sendbeacon": [
    "Econet",
-   "Glo"
-  ],
-  "document.prototype": [
-   "Econet"
-  ],
-  "hop.com": [
-   "Econet"
-  ],
-  "eventslistenerscript.src": [
-   "Econet"
-  ],
-  "autosizesscript.src": [
-   "Econet"
-  ],
-  "t.src": [
-   "Econet"
-  ],
-  "onetshop.com": [
-   "Econet"
-  ],
-  "shopify.shop": [
-   "Econet"
+   "NetOne"
   ],
   "navigator.useragent": [
    "Econet",
    "NetOne"
   ],
-  "shopify-buyer-consent.hidden": [
+  "existingorfallbackfromcode.slice": [
+   "NetOne"
+  ],
+  "window.shopify": [
    "Econet"
   ],
-  "cdn.shopify.com": [
+  "e.message": [
    "Econet"
   ],
-  "shopify.locale": [
-   "Econet"
-  ],
-  "e.requestid": [
-   "Econet",
-   "Glo"
-  ],
-  "shopify.theme.handle": [
-   "Econet"
-  ],
-  "op.com": [
-   "Econet"
-  ],
-  "www.econet": [
-   "Econet"
-  ],
-  "url.searchparams.delete": [
-   "Econet"
-  ],
-  "econetcontrols.myshopify.com": [
-   "Econet"
-  ],
-  "shopify.country": [
-   "Econet"
-  ],
-  "www.econetshop": [
-   "Econet"
-  ],
-  "shopify.cdnhost": [
-   "Econet"
-  ],
-  "autosizesscript.async": [
-   "Econet"
-  ],
-  "tshop.com": [
-   "Econet"
-  ],
-  "eventslistenerscript.async": [
-   "Econet"
-  ],
-  "document.head": [
-   "Econet"
-  ],
-  "w.location.search": [
+  "shopify.routes": [
    "Econet"
   ],
   "symbol.for": [
    "Econet"
   ],
-  "t.type": [
+  "shopify.paymentbutton.init": [
+   "Econet"
+  ],
+  "shopify-buyer-consent.hidden": [
+   "Econet"
+  ],
+  "n.disconnect": [
+   "Econet"
+  ],
+  "eventslistenerscript.async": [
+   "Econet"
+  ],
+  "window.location.href": [
+   "Econet"
+  ],
+  "t.dataset": [
+   "Econet"
+  ],
+  "shopify.signinwithshop.user": [
+   "Econet"
+  ],
+  "window.shopify.webmcp": [
+   "Econet"
+  ],
+  "url.searchparams.delete": [
+   "Econet"
+  ],
+  "hop.com": [
+   "Econet"
+  ],
+  "window.shopify.paymentbutton.init": [
+   "Econet"
+  ],
+  "w.location.search": [
+   "Econet"
+  ],
+  "document.head": [
+   "Econet"
+  ],
+  "eventslistenerscript.src": [
+   "Econet"
+  ],
+  "tshop.com": [
+   "Econet"
+  ],
+  "shop.com": [
+   "Econet"
+  ],
+  "egl200-1200x3.web": [
+   "Econet"
+  ],
+  "shopify.cdnhost": [
+   "Econet"
+  ],
+  "cdn.shopify.com": [
+   "Econet"
+  ],
+  "e.status": [
+   "Econet",
+   "Glo",
+   "Telecel"
+  ],
+  "www.eco": [
+   "Econet"
+  ],
+  "t.src": [
+   "Econet"
+  ],
+  "r.settimeout": [
+   "Econet"
+  ],
+  "netshop.com": [
+   "Econet"
+  ],
+  "window.navigator.sendbeacon": [
+   "Econet",
+   "Glo",
+   "Safaricom",
+   "Telecel"
+  ],
+  "shopify.theme.handle": [
+   "Econet"
+  ],
+  "autosizesscript.async": [
+   "Econet"
+  ],
+  "www.econetsh": [
+   "Econet"
+  ],
+  "www.econ": [
+   "Econet"
+  ],
+  "shopify.theme.style": [
+   "Econet"
+  ],
+  "shopify.country": [
+   "Econet"
+  ],
+  "op.com": [
+   "Econet"
+  ],
+  "e.requestid": [
+   "Econet",
+   "Glo",
+   "Telecel"
+  ],
+  "window.shopifyanalytics.lib.page": [
+   "Econet"
+  ],
+  "shopify.currency": [
+   "Econet"
+  ],
+  "shopify.shop": [
+   "Econet"
+  ],
+  "document.body": [
+   "Econet"
+  ],
+  "econetcontrols.myshopify.com": [
+   "Econet"
+  ],
+  "autosizesscript.src": [
+   "Econet"
+  ],
+  "econetcontrols.mysh": [
+   "Econet"
+  ],
+  "document.prototype": [
    "Econet"
   ],
   "window.performance.mark": [
    "Econet",
    "Glo"
   ],
-  "json.stringify": [
-   "Airtel",
-   "Econet",
-   "Glo",
-   "Telecel"
-  ],
-  "www.econ": [
-   "Econet"
-  ],
-  "shopify.paymentbutton.init": [
-   "Econet"
-  ],
-  "window.shopify": [
-   "Econet"
-  ],
-  "r.settimeout": [
-   "Econet"
-  ],
-  "e.status": [
-   "Econet",
-   "Glo"
-  ],
   "shopify.routes.root": [
    "Econet"
   ],
-  "window.shopifyanalytics.lib.page": [
+  "www.econetshop": [
    "Econet"
   ],
-  "egl200-1200x3.web": [
-   "Econet"
-  ],
-  "shopify.currency": [
-   "Econet"
-  ],
-  "extensions.shopifycdn.com": [
-   "Econet"
-  ],
-  "window.location.href": [
+  "onetshop.com": [
    "Econet"
   ],
   "shopify.theme": [
    "Econet"
   ],
-  "netshop.com": [
+  "www.econet": [
+   "Econet"
+  ],
+  "shopify.locale": [
+   "Econet"
+  ],
+  "t.type": [
    "Econet"
   ],
   "e.errormsg": [
    "Econet",
-   "Glo"
-  ],
-  "econetcontrols.mysh": [
-   "Econet"
-  ],
-  "shop.com": [
-   "Econet"
-  ],
-  "t.dataset": [
-   "Econet"
-  ],
-  "window.shopify.webmcp": [
-   "Econet"
-  ],
-  "www.econetsh": [
-   "Econet"
-  ],
-  "document.body": [
-   "Econet"
-  ],
-  "n.disconnect": [
-   "Econet"
-  ],
-  "shopify.signinwithshop.user": [
-   "Econet"
-  ],
-  "shopify.theme.style": [
-   "Econet"
-  ],
-  "e.message": [
-   "Econet"
-  ],
-  "www.eco": [
-   "Econet"
-  ],
-  "datalayer.push": [
-   "Econet",
-   "NetOne",
+   "Glo",
    "Telecel"
   ],
-  "services.netone.jp": [
-   "NetOne"
-  ],
-  "j.src": [
-   "NetOne"
-  ],
-  "j.async": [
-   "NetOne"
-  ],
-  "f.parentnode": [
-   "NetOne"
-  ],
-  "hrmos.co": [
-   "NetOne"
-  ],
-  "netoneis.service-now.com": [
-   "NetOne"
-  ],
-  "x.com": [
-   "NetOne",
-   "Telecel"
-  ],
-  "cx-portal-libra.netone.jp": [
-   "NetOne"
-  ],
-  "window.datalayer": [
-   "Econet",
-   "NetOne",
-   "Telecel"
-  ],
-  "netone.pr": [
-   "NetOne"
-  ],
-  "com.plumspzoo": [
-   "Econet"
-  ],
-  "group.com": [
-   "Telecel"
-  ],
-  "unpkg.com": [
-   "Telecel"
-  ],
-  "oup.com": [
-   "Telecel"
-  ],
-  "roup.com": [
-   "Telecel"
-  ],
-  "elgroup.com": [
-   "Telecel"
-  ],
-  "www.youtu": [
-   "Telecel"
-  ],
-  "link.style.cursor": [
-   "Telecel"
-  ],
-  "s.com": [
-   "Telecel"
-  ],
-  "ube.com": [
-   "Telecel"
-  ],
-  "up.com": [
-   "Telecel"
-  ],
-  "link.style": [
-   "Telecel"
-  ],
-  "e.clearrect": [
-   "Telecel"
-  ],
-  "lecelgroup.com": [
-   "Telecel"
-  ],
-  "link.title": [
-   "Telecel"
-  ],
-  "celgroup.com": [
-   "Telecel"
-  ],
-  "ecelgroup.com": [
-   "Telecel"
-  ],
-  "1000202014-768x512.web": [
-   "Telecel"
-  ],
-  "telecelgroup.co": [
-   "Telecel"
-  ],
-  "elecelgroup.com": [
-   "Telecel"
-  ],
-  "e.canvas.wid": [
-   "Telecel"
-  ],
-  "1x-1.jpg-1536x1024.we": [
-   "Telecel"
-  ],
-  "p.com": [
-   "Telecel"
-  ],
-  "lgroup.com": [
-   "Telecel"
-  ],
-  "breadcrumbs.yoast": [
-   "Telecel"
-  ],
-  "link.style.opacity": [
-   "Telecel"
-  ],
-  "sessionstorage.setitem": [
-   "Telecel"
-  ],
-  "dsc07434-2048x1535.jp": [
-   "Telecel"
-  ],
-  "www.rheem": [
-   "Econet"
-  ],
-  "www.econetsystem.com": [
+  "extensions.shopifycdn.com": [
    "Econet"
   ],
   "em.com": [
    "Econet"
   ],
-  "cdn.jsdelivr.net": [
+  "com.rheem": [
+   "Econet"
+  ],
+  "rankmath.com": [
    "Econet"
   ],
   "files.rh": [
@@ -926,10 +2022,16 @@
   "gtm.start": [
    "Econet"
   ],
-  "rankmath.com": [
+  "cdn.jsdelivr.net": [
    "Econet"
   ],
-  "com.rheem": [
+  "www.econetsystem.com": [
+   "Econet"
+  ],
+  "www.rheem": [
+   "Econet"
+  ],
+  "img.emoji": [
    "Econet"
   ],
   "files.rheem": [
@@ -938,360 +2040,37 @@
   "rheemlocal.com": [
    "Econet"
   ],
-  "image.default": [
-   "NetOne",
-   "Telecel"
+  "his.src": [
+   "Econet"
   ],
-  "text-editor.default": [
-   "NetOne",
-   "Telecel"
-  ],
-  "obal.com": [
-   "Telecel"
-  ],
-  "www.fa": [
-   "Telecel"
-  ],
-  "bal.com": [
-   "Telecel"
-  ],
-  "events.foreach": [
-   "Telecel"
-  ],
-  "g93.9fd.myftpupload.com": [
-   "Telecel"
-  ],
-  "odin-rounded-regular.otf": [
-   "Telecel"
-  ],
-  "elementskit-social-media.default": [
-   "Telecel"
-  ],
-  "ecelglobal.com": [
-   "Telecel"
-  ],
-  "lobal.com": [
-   "Telecel"
-  ],
-  "heading.default": [
-   "NetOne",
-   "Telecel"
-  ],
-  "kedin.com": [
-   "Telecel"
-  ],
-  "button.default": [
-   "Telecel"
-  ],
-  "asiprogram.com": [
-   "Telecel"
-  ],
-  "lglobal.com": [
-   "Telecel"
-  ],
-  "elementskit-heading.default": [
-   "Telecel"
-  ],
-  "nunito-regular.ttf": [
-   "Telecel"
-  ],
-  "ckgroundobserver.observe": [
-   "Telecel"
-  ],
-  "telecelgroup.com": [
-   "Telecel"
-  ],
-  "elglobal.com": [
-   "Telecel"
-  ],
-  "elecelglobal.com": [
-   "Telecel"
-  ],
-  "telecelplay.io": [
-   "Telecel"
-  ],
-  "global.com": [
-   "Telecel"
-  ],
-  "cme-logo-with-20yrs-for-website.png-1536x394.we": [
-   "Telecel"
-  ],
-  "nunito-bold.ttf": [
-   "Telecel"
-  ],
-  "telecelglobal.co": [
-   "Telecel"
-  ],
-  "g.gm": [
-   "Glo",
-   "Vodacom"
-  ],
-  "s.rxsize": [
-   "Glo",
-   "Vodacom"
-  ],
-  "this.dt": [
-   "Econet",
-   "Glo",
-   "NetOne",
-   "Vodacom"
-  ],
-  "t.accountid": [
-   "Glo",
-   "Vodacom"
-  ],
-  "math.floor": [
-   "Glo",
-   "Vodacom"
-  ],
-  "t.lastsize": [
-   "Econet",
-   "Glo",
-   "NetOne",
-   "Vodacom"
-  ],
-  "this.handler": [
-   "Glo",
-   "Vodacom"
-  ],
-  "this.parsedorigin.sameorigin": [
-   "Econet",
-   "Glo",
-   "NetOne",
-   "Vodacom"
-  ],
-  "c.mo.none": [
-   "Glo",
-   "Vodacom"
-  ],
-  "r.duration": [
-   "Glo",
-   "Vodacom"
-  ],
-  "r.name": [
-   "Glo",
-   "Vodacom"
-  ],
-  "e.push": [
-   "Econet",
-   "Glo",
-   "NetOne",
-   "Vodacom"
-  ],
-  "ye.el": [
-   "Glo",
-   "Vodacom"
-  ],
-  "this.sameorigin": [
-   "Econet",
-   "Glo",
-   "NetOne",
-   "Vodacom"
-  ],
-  "t.agentid": [
-   "Glo",
-   "Vodacom"
-  ],
-  "ye.zf": [
-   "Glo",
-   "Vodacom"
-  ],
-  "r.emit": [
-   "Glo",
-   "Vodacom"
-  ],
-  "this.agentref.runtime": [
-   "Glo",
-   "Vodacom"
-  ],
-  "t.ended": [
-   "Glo",
-   "Vodacom"
-  ],
-  "this.params": [
-   "Econet",
-   "Glo",
-   "NetOne",
-   "Vodacom"
-  ],
-  "this.agentref": [
-   "Glo",
-   "Vodacom"
-  ],
-  "t.trustkey": [
-   "Glo",
-   "Vodacom"
-  ],
-  "e.loaded": [
-   "Econet",
-   "Glo",
-   "NetOne",
-   "Vodacom"
-  ],
-  "t.end": [
-   "Glo",
-   "Vodacom"
-  ],
-  "t.newreli": [
-   "Glo",
-   "Vodacom"
-  ],
-  "g.ri": [
-   "Glo",
-   "Vodacom"
-  ],
-  "date.now": [
-   "Econet",
-   "Glo",
-   "NetOne",
-   "Vodacom"
-  ],
-  "t.k7.ajax": [
-   "Glo",
-   "Vodacom"
-  ],
-  "t.totalcbs": [
-   "Glo",
-   "Vodacom"
-  ],
-  "g.lr": [
-   "Glo",
-   "Vodacom"
-  ],
-  "s.headers": [
-   "Glo",
-   "Vodacom"
-  ],
-  "n.headers.get": [
-   "Glo",
-   "Vodacom"
-  ],
-  "t.params": [
-   "Glo",
-   "Vodacom"
-  ],
-  "t.called": [
-   "Glo",
-   "Vodacom"
-  ],
-  "this.ee": [
-   "Glo",
-   "Vodacom"
-  ],
-  "e.experimental.register": [
-   "Glo",
-   "Vodacom"
-  ],
-  "t.runtime": [
-   "Glo",
-   "Vodacom"
-  ],
-  "e.init.ajax": [
-   "Glo",
-   "Vodacom"
-  ],
-  "this.metrics": [
-   "Econet",
-   "Glo",
-   "NetOne",
-   "Vodacom"
-  ],
-  "g.gm.location.href": [
-   "Glo",
-   "Vodacom"
-  ],
-  "r.headers": [
-   "Econet",
-   "Glo",
-   "NetOne",
-   "Vodacom"
-  ],
-  "c.mo.failures": [
-   "Glo",
-   "Vodacom"
-  ],
-  "e.length": [
-   "Econet",
-   "Glo",
-   "NetOne",
-   "Vodacom"
-  ],
-  "r.starttime": [
-   "Glo",
-   "Vodacom"
-  ],
-  "c.mo.all": [
-   "Glo",
-   "Vodacom"
-  ],
-  "v.register": [
-   "Glo",
-   "Vodacom"
-  ],
-  "t.cbtime": [
-   "Glo",
-   "Vodacom"
-  ],
-  "s.targets": [
-   "Glo",
-   "Vodacom"
-  ],
-  "t.length": [
-   "Glo",
-   "Vodacom"
-  ],
-  "r.on": [
-   "Glo",
-   "Vodacom"
-  ],
-  "t.xhrguids": [
-   "Glo",
-   "Vodacom"
-  ],
-  "j.jt": [
-   "Glo",
-   "Vodacom"
-  ],
-  "xhtml1-transitional.dtd": [
+  "ul.tabs": [
    "Econet"
   ],
   "netafrica.com": [
    "Econet"
   ],
-  "element.classlist.add": [
+  "element.classlist.remove": [
    "Econet"
   ],
   "video.pause": [
    "Econet"
   ],
-  "rica.com": [
+  "this.src": [
    "Econet"
   ],
-  "www.econetwireless.com": [
-   "Econet"
-  ],
-  "btn.innerhtml": [
-   "Econet"
-  ],
-  "element.classlist.remove": [
-   "Econet"
-  ],
-  "video.paused": [
-   "Econet"
-  ],
-  "active.addclass": [
+  "element.classlist.add": [
    "Econet"
   ],
   "ca.com": [
    "Econet"
   ],
-  "font-awesome.mi": [
+  "xhtml1-transitional.dtd": [
    "Econet"
   ],
-  "this.src": [
+  "rica.com": [
    "Econet"
   ],
-  "his.src": [
+  "btn.innerhtml": [
    "Econet"
   ],
   "video.play": [
@@ -1300,88 +2079,92 @@
   "location.hash": [
    "Econet"
   ],
+  "font-awesome.mi": [
+   "Econet"
+  ],
   "links.filter": [
    "Econet"
   ],
-  "ul.tabs": [
+  "www.econetwireless.com": [
    "Econet"
   ],
-  "econet.climate": [
+  "video.paused": [
    "Econet"
   ],
-  "econet.cli": [
+  "active.addclass": [
    "Econet"
   ],
-  "manager.com": [
+  "document.location": [
+   "NetOne"
+  ],
+  "visitorcookieobj.visitorid": [
+   "NetOne"
+  ],
+  "json.parse": [
+   "Glo",
+   "NetOne",
+   "Telecel"
+  ],
+  "document.referrer": [
+   "NetOne"
+  ],
+  "token.split": [
+   "Glo",
+   "NetOne"
+  ],
+  "window.atob": [
+   "NetOne"
+  ],
+  "c.charcodeat": [
+   "Glo",
+   "NetOne"
+  ],
+  "com.plumspzoo": [
    "Econet"
   ],
-  "descriptor.enumerable": [
+  "www.econeted": [
    "Econet"
   ],
-  "use.fontawesome.com": [
-   "Econet"
-  ],
-  "a.contentwindow.document": [
-   "Econet"
-  ],
-  "window.lodash": [
-   "Econet"
-  ],
-  "symbol.iterator": [
-   "Econet"
-  ],
-  "document.cookie.split": [
-   "Econet"
-  ],
-  "econet.climate.nc": [
-   "Econet"
-  ],
-  "t.run": [
-   "Econet"
-  ],
-  "econet.clima": [
-   "Econet"
-  ],
-  "wp.data": [
-   "Econet"
-  ],
-  "d.innerhtml": [
-   "Econet"
-  ],
-  "nationalmesonet.us": [
-   "Econet"
-  ],
-  "wp.data.plugins": [
-   "Econet"
-  ],
-  "econet.climate.ncsu": [
-   "Econet"
-  ],
-  "props.length": [
-   "Econet"
-  ],
-  "www.econe": [
-   "Econet"
-  ],
-  "www.econeteditora.com": [
+  "h.hj": [
    "Econet"
   ],
   "www.econeteditora.co": [
    "Econet"
   ],
-  "ria.combust": [
+  "www.econeteditora.com": [
    "Econet"
   ],
-  "input.type": [
+  "app.econet": [
    "Econet"
   ],
   "form.action": [
    "Econet"
   ],
+  "www.econe": [
+   "Econet"
+  ],
   "grupo.econete": [
    "Econet"
   ],
+  "www.econetedit": [
+   "Econet"
+  ],
+  "input.type": [
+   "Econet"
+  ],
+  "app.econete": [
+   "Econet"
+  ],
   "window.datalaye": [
+   "Econet"
+  ],
+  "form.method": [
+   "Econet"
+  ],
+  "app.econe": [
+   "Econet"
+  ],
+  "ria.combust": [
    "Econet"
   ],
   "default.asp": [
@@ -1393,80 +2176,260 @@
   "www.ec": [
    "Econet"
   ],
-  "app.econe": [
-   "Econet"
-  ],
-  "www.econeted": [
-   "Econet"
-  ],
-  "www.econetedit": [
-   "Econet"
-  ],
-  "app.econet": [
-   "Econet"
-  ],
-  "form.method": [
-   "Econet"
-  ],
   "om.br": [
    "Econet"
   ],
-  "app.econete": [
+  "com.ruud": [
    "Econet"
   ],
-  "h.hj": [
-   "Econet"
+  "payload.parameter": [
+   "NetOne"
+  ],
+  "event.source.postmessa": [
+   "NetOne"
+  ],
+  "payload.version": [
+   "NetOne"
+  ],
+  "payload.callid": [
+   "NetOne"
+  ],
+  "event.data": [
+   "NetOne",
+   "Telecel"
+  ],
+  "event.source": [
+   "NetOne"
+  ],
+  "win.frames": [
+   "NetOne"
+  ],
+  "payload.command": [
+   "NetOne"
+  ],
+  "en.wi": [
+   "NetOne"
+  ],
+  "date.now": [
+   "Econet",
+   "Glo",
+   "NetOne",
+   "Safaricom",
+   "Telecel",
+   "Vodacom"
+  ],
+  "r.headers": [
+   "Econet",
+   "Glo",
+   "NetOne",
+   "Safaricom",
+   "Telecel",
+   "Vodacom"
+  ],
+  "g.lr": [
+   "Glo",
+   "Safaricom",
+   "Telecel",
+   "Vodacom"
+  ],
+  "t.agentid": [
+   "Glo",
+   "Safaricom",
+   "Telecel",
+   "Vodacom"
+  ],
+  "e.length": [
+   "Econet",
+   "Glo",
+   "NetOne",
+   "Safaricom",
+   "Telecel",
+   "Vodacom"
+  ],
+  "this.dt": [
+   "Econet",
+   "Glo",
+   "NetOne",
+   "Safaricom",
+   "Telecel",
+   "Vodacom"
+  ],
+  "t.accountid": [
+   "Glo",
+   "Safaricom",
+   "Telecel",
+   "Vodacom"
+  ],
+  "t.trustkey": [
+   "Glo",
+   "Safaricom",
+   "Telecel",
+   "Vodacom"
+  ],
+  "t.newreli": [
+   "Glo",
+   "Safaricom",
+   "Telecel",
+   "Vodacom"
+  ],
+  "e.push": [
+   "Econet",
+   "Glo",
+   "NetOne",
+   "Safaricom",
+   "Telecel",
+   "Vodacom"
+  ],
+  "g.gm": [
+   "Glo",
+   "Safaricom",
+   "Telecel",
+   "Vodacom"
+  ],
+  "e.size": [
+   "Econet",
+   "NetOne",
+   "Telecel"
+  ],
+  "this.parsedorigin.sameorigin": [
+   "Econet",
+   "Glo",
+   "NetOne",
+   "Safaricom",
+   "Telecel",
+   "Vodacom"
+  ],
+  "n.g.full": [
+   "Safaricom",
+   "Telecel"
+  ],
+  "o.headers": [
+   "Safaricom",
+   "Telecel"
+  ],
+  "g.ri": [
+   "Glo",
+   "Safaricom",
+   "Telecel",
+   "Vodacom"
+  ],
+  "this.params": [
+   "Econet",
+   "Glo",
+   "NetOne",
+   "Safaricom",
+   "Telecel",
+   "Vodacom"
+  ],
+  "this.metrics": [
+   "Econet",
+   "Glo",
+   "NetOne",
+   "Safaricom",
+   "Telecel",
+   "Vodacom"
+  ],
+  "i.xpid": [
+   "Econet",
+   "NetOne",
+   "Telecel"
+  ],
+  "e.bytelength": [
+   "Econet",
+   "NetOne",
+   "Telecel"
+  ],
+  "r.zf": [
+   "Telecel"
+  ],
+  "n.g.error": [
+   "Safaricom",
+   "Telecel"
+  ],
+  "s.oc": [
+   "Telecel"
+  ],
+  "n.g.off": [
+   "Safaricom",
+   "Telecel"
+  ],
+  "e.loaded": [
+   "Econet",
+   "Glo",
+   "NetOne",
+   "Safaricom",
+   "Telecel",
+   "Vodacom"
+  ],
+  "this.sameorigin": [
+   "Econet",
+   "Glo",
+   "NetOne",
+   "Safaricom",
+   "Telecel",
+   "Vodacom"
+  ],
+  "t.length": [
+   "Glo",
+   "Safaricom",
+   "Telecel",
+   "Vodacom"
+  ],
+  "i.jt": [
+   "Telecel"
+  ],
+  "t.lastsize": [
+   "Econet",
+   "Glo",
+   "NetOne",
+   "Safaricom",
+   "Telecel",
+   "Vodacom"
+  ],
+  "r.el": [
+   "Telecel"
+  ],
+  "g.gm.location.href": [
+   "Glo",
+   "Safaricom",
+   "Telecel",
+   "Vodacom"
+  ],
+  "freestar.config": [
+   "Telecel"
+  ],
+  "us.teletubbies.com": [
+   "Telecel"
+  ],
+  "call.command": [
+   "Telecel"
+  ],
+  "call.version": [
+   "Telecel"
   ],
   "www.tiktok.com": [
-   "NetOne"
+   "Telecel"
   ],
-  "window.localstorage.getitem": [
-   "NetOne"
+  "www.buncosmos.com": [
+   "Telecel"
   ],
-  "window.matchmedia": [
-   "NetOne"
+  "1kk.jesus": [
+   "Telecel"
   ],
-  "mql.matches": [
-   "NetOne"
+  "ram.com": [
+   "Telecel"
   ],
-  "om.net": [
-   "NetOne"
+  "www.deviantart.com": [
+   "Telecel"
   ],
-  "wp-widget-recent-posts.default": [
-   "NetOne"
+  "witter.com": [
+   "Telecel"
   ],
-  "location.hash.substring": [
-   "NetOne"
+  "engine.saasler.com": [
+   "Telecel"
   ],
-  "i.test": [
-   "NetOne"
-  ],
-  "internet-60mo-228x300.pn": [
-   "NetOne"
-  ],
-  "onecom.net": [
-   "NetOne"
-  ],
-  "gmpg.org": [
-   "NetOne"
-  ],
-  "ma.org": [
-   "NetOne"
-  ],
-  "com.net": [
-   "NetOne"
-  ],
-  "m.net": [
-   "NetOne"
-  ],
-  "youtu.be": [
-   "NetOne"
-  ],
-  "img.you": [
-   "NetOne"
-  ],
-  "www.ruuddealer.com": [
-   "Econet"
+  "opopopshop.myshopify.com": [
+   "Telecel"
   ],
   "fetchdocument.aspx": [
    "Econet"
@@ -1474,70 +2437,427 @@
   "globalimageserver.com": [
    "Econet"
   ],
-  "com.ruud": [
+  "www.ruuddealer.com": [
    "Econet"
   ],
-  "payload.refotp": [
-   "Airtel"
+  "rizzliessuites.com": [
+   "Telecel"
   ],
-  "payload.msisdn": [
-   "Airtel"
+  "gotigersgo.evenue.net": [
+   "Telecel"
   ],
-  "res.status.tolowerc": [
-   "Airtel"
+  "www.fede": [
+   "Telecel"
   ],
-  "payload.hbbdevice": [
-   "Airtel"
+  "r.duration": [
+   "Glo",
+   "Safaricom",
+   "Vodacom"
   ],
-  "math.imul": [
-   "Glo"
+  "t.xhrguids": [
+   "Glo",
+   "Safaricom",
+   "Vodacom"
   ],
-  "a.plans.filter": [
-   "Glo"
+  "s.headers": [
+   "Glo",
+   "Safaricom",
+   "Vodacom"
+  ],
+  "c.mo.none": [
+   "Glo",
+   "Safaricom",
+   "Vodacom"
+  ],
+  "t.runtime": [
+   "Glo",
+   "Safaricom",
+   "Vodacom"
+  ],
+  "s.targets": [
+   "Glo",
+   "Safaricom",
+   "Vodacom"
+  ],
+  "ye.el": [
+   "Glo",
+   "Safaricom",
+   "Vodacom"
+  ],
+  "t.called": [
+   "Glo",
+   "Safaricom",
+   "Vodacom"
+  ],
+  "t.totalcbs": [
+   "Glo",
+   "Safaricom",
+   "Vodacom"
+  ],
+  "t.cbtime": [
+   "Glo",
+   "Safaricom",
+   "Vodacom"
+  ],
+  "this.agentref.runtime": [
+   "Glo",
+   "Safaricom",
+   "Vodacom"
+  ],
+  "t.ended": [
+   "Glo",
+   "Safaricom",
+   "Vodacom"
+  ],
+  "v.register": [
+   "Glo",
+   "Safaricom",
+   "Vodacom"
+  ],
+  "this.handler": [
+   "Glo",
+   "Safaricom",
+   "Vodacom"
+  ],
+  "r.name": [
+   "Glo",
+   "Safaricom",
+   "Vodacom"
+  ],
+  "t.params": [
+   "Glo",
+   "Safaricom",
+   "Vodacom"
+  ],
+  "c.mo.all": [
+   "Glo",
+   "Safaricom",
+   "Vodacom"
+  ],
+  "t.end": [
+   "Glo",
+   "Safaricom",
+   "Vodacom"
+  ],
+  "this.agentref": [
+   "Glo",
+   "Safaricom",
+   "Vodacom"
+  ],
+  "s.rxsize": [
+   "Glo",
+   "Safaricom",
+   "Vodacom"
+  ],
+  "e.experimental.register": [
+   "Glo",
+   "Safaricom",
+   "Vodacom"
+  ],
+  "e.init.ajax": [
+   "Glo",
+   "Safaricom",
+   "Vodacom"
+  ],
+  "ye.zf": [
+   "Glo",
+   "Safaricom",
+   "Vodacom"
+  ],
+  "math.floor": [
+   "Glo",
+   "Safaricom",
+   "Vodacom"
+  ],
+  "t.k7.ajax": [
+   "Glo",
+   "Safaricom",
+   "Vodacom"
+  ],
+  "j.jt": [
+   "Glo",
+   "Safaricom",
+   "Vodacom"
+  ],
+  "n.headers.get": [
+   "Glo",
+   "Safaricom",
+   "Vodacom"
+  ],
+  "this.ee": [
+   "Glo",
+   "Safaricom",
+   "Vodacom"
+  ],
+  "r.on": [
+   "Glo",
+   "Safaricom",
+   "Vodacom"
+  ],
+  "c.mo.failures": [
+   "Glo",
+   "Safaricom",
+   "Vodacom"
+  ],
+  "r.emit": [
+   "Glo",
+   "Safaricom",
+   "Vodacom"
+  ],
+  "r.starttime": [
+   "Glo",
+   "Safaricom",
+   "Vodacom"
+  ],
+  "payments.refund": [
+   "Telecel"
+  ],
+  "payments.event": [
+   "Telecel"
+  ],
+  "payments.chapter.vendor": [
+   "Telecel"
+  ],
+  "cta-service-cms2.hubspot.com": [
+   "Safaricom"
+  ],
+  "r.accountid": [
+   "Econet",
+   "NetOne",
+   "Safaricom"
+  ],
+  "n.rxsize": [
+   "Safaricom"
+  ],
+  "r.agentid": [
+   "Econet",
+   "NetOne",
+   "Safaricom"
+  ],
+  "e.el": [
+   "Safaricom"
+  ],
+  "c.jt": [
+   "Safaricom"
+  ],
+  "r.headers.get": [
+   "Safaricom"
+  ],
+  "t.on": [
+   "Safaricom"
+  ],
+  "r.trustkey": [
+   "Econet",
+   "NetOne",
+   "Safaricom"
+  ],
+  "y.gm": [
+   "Safaricom"
+  ],
+  "y.lr": [
+   "Safaricom"
+  ],
+  "y.ri": [
+   "Safaricom"
+  ],
+  "t.emit": [
+   "Safaricom"
+  ],
+  "e.zf": [
+   "Safaricom"
+  ],
+  "y.gm.location.href": [
+   "Safaricom"
+  ],
+  "o.legacy": [
+   "Safaricom"
+  ],
+  "array.isarray": [
+   "Glo",
+   "Safaricom"
+  ],
+  "o.subject": [
+   "Safaricom"
+  ],
+  "x.legacy": [
+   "Safaricom"
+  ],
+  "d.legacy": [
+   "Safaricom"
+  ],
+  "a.subject": [
+   "Safaricom"
+  ],
+  "d.tid": [
+   "Safaricom"
+  ],
+  "g.hostname": [
+   "Safaricom"
+  ],
+  "e.hostname": [
+   "Safaricom"
+  ],
+  "n.status": [
+   "Safaricom"
+  ],
+  "g.overrides": [
+   "Safaricom"
+  ],
+  "a.data.payload": [
+   "Safaricom"
+  ],
+  "f.data": [
+   "Safaricom"
+  ],
+  "l.hostname": [
+   "Safaricom"
   ],
   "o.payload": [
-   "Glo"
+   "Safaricom"
   ],
-  "promise.resolve": [
-   "Glo"
+  "a.data": [
+   "Safaricom"
   ],
-  "l.variantid": [
-   "Glo"
+  "t.endswith": [
+   "Safaricom"
   ],
-  "a.plans": [
-   "Glo"
+  "l.payload": [
+   "Safaricom"
   ],
-  "s.then": [
-   "Glo"
+  "o.legacy.subject": [
+   "Safaricom"
   ],
-  "o.status": [
-   "Glo"
+  "a.filter": [
+   "Safaricom"
   ],
-  "l.direction": [
-   "Glo"
+  "e.payload": [
+   "Safaricom"
   ],
-  "o.reason": [
-   "Glo"
+  "array.isar": [
+   "Safaricom"
   ],
-  "s.push": [
-   "Glo"
+  "p.push": [
+   "Safaricom"
   ],
-  "api.kimonix.com": [
-   "Glo"
+  "g.errors": [
+   "Safaricom"
   ],
-  "unicorn-egg.myshopify.com": [
+  "g.errors.foreach": [
+   "Safaricom"
+  ],
+  "e.how": [
+   "Safaricom"
+  ],
+  "g.action": [
+   "Safaricom"
+  ],
+  "b.legacy": [
+   "Safaricom"
+  ],
+  "event.detail": [
+   "Safaricom"
+  ],
+  "o.subje": [
+   "Safaricom"
+  ],
+  "a.push": [
+   "Safaricom"
+  ],
+  "object.keys": [
+   "Safaricom"
+  ],
+  "c.push": [
+   "Safaricom"
+  ],
+  "i.how": [
+   "Safaricom"
+  ],
+  "u.indexof": [
+   "Safaricom"
+  ],
+  "i.ho": [
+   "Safaricom"
+  ],
+  "e.url": [
+   "Safaricom"
+  ],
+  "g.overrides.intranet": [
+   "Safaricom"
+  ],
+  "e.referrer": [
+   "Safaricom"
+  ],
+  "g.data": [
+   "Safaricom"
+  ],
+  "e.legacy": [
+   "Safaricom"
+  ],
+  "i.subject": [
+   "Safaricom"
+  ],
+  "f.filter": [
+   "Safaricom"
+  ],
+  "json.str": [
+   "Safaricom"
+  ],
+  "b.payload": [
+   "Glo",
+   "Safaricom"
+  ],
+  "e.subject": [
+   "Safaricom"
+  ],
+  "tag.wknd.ai": [
+   "Safaricom"
+  ],
+  "d.location.protocol": [
+   "Safaricom"
+  ],
+  "e.src": [
+   "Safaricom"
+  ],
+  "localstorage.setitem": [
+   "Safaricom"
+  ],
+  "window.wunderkind": [
+   "Safaricom"
+  ],
+  "item.payload": [
+   "Safaricom"
+  ],
+  "window.wunderkind.sdk": [
+   "Safaricom"
+  ],
+  "d.va": [
+   "Safaricom"
+  ],
+  "items.length": [
+   "Safaricom"
+  ],
+  "items.slice": [
+   "Safaricom"
+  ],
+  "items.push": [
+   "Safaricom"
+  ],
+  "window.wunderkind.sdk.events": [
+   "Safaricom"
+  ],
+  "item.eventname": [
+   "Safaricom"
+  ],
+  "clientplatform.platform": [
    "Glo"
   ],
   "window.shopify.analytics.publish": [
    "Glo"
   ],
-  "e.block.id": [
+  "this.trackevent": [
    "Glo"
   ],
-  "clientplatform.platform": [
-   "Glo"
-  ],
-  "this.sectiontracker.addsection": [
+  "api.kimonix.com": [
    "Glo"
   ],
   "server.euka.ai": [
@@ -1546,329 +2866,19 @@
   "shopify-gtm-suite.getelevar.com": [
    "Glo"
   ],
-  "this.trackevent": [
+  "unicorn-egg.myshopify.com": [
+   "Glo"
+  ],
+  "e.block.id": [
    "Glo"
   ],
   "n.id": [
    "Glo"
   ],
-  "b.next": [
-   "Glo"
-  ],
-  "h.next": [
-   "Glo"
-  ],
-  "a.pending": [
-   "Glo"
-  ],
-  "e.shared.pending": [
-   "Glo"
-  ],
-  "a.current": [
-   "Glo"
-  ],
-  "c.usecontext": [
-   "Glo"
-  ],
-  "e.type": [
-   "Glo"
-  ],
-  "c.payload": [
-   "Glo"
-  ],
-  "m.nex": [
-   "Glo"
-  ],
-  "f.tag": [
-   "Glo"
-  ],
-  "a.alternate": [
-   "Glo"
-  ],
-  "c.useeffect": [
-   "Glo"
-  ],
-  "e.tag": [
-   "Glo"
-  ],
-  "a.child.tag": [
-   "Glo"
-  ],
-  "window.pages": [
-   "Glo"
-  ],
-  "c.eventtime": [
-   "Glo"
-  ],
-  "t.payload": [
-   "Glo"
-  ],
-  "c.lane": [
-   "Glo"
-  ],
-  "c.lazy": [
-   "Glo"
-  ],
-  "f.callback": [
-   "Glo"
-  ],
-  "b.flags": [
-   "Glo"
-  ],
-  "f.message": [
-   "Glo"
-  ],
-  "f.comp": [
-   "Glo"
-  ],
-  "a.next": [
-   "Glo"
-  ],
-  "d.shared": [
-   "Glo"
-  ],
-  "f.stack": [
-   "Glo"
-  ],
-  "na.add": [
-   "Glo"
-  ],
-  "token.split": [
-   "Glo"
-  ],
-  "c.type": [
-   "Glo"
-  ],
-  "a.basestate": [
-   "Glo"
-  ],
-  "c.tag": [
-   "Glo"
-  ],
-  "f.payload": [
-   "Glo"
-  ],
-  "c.createref": [
-   "Glo"
-  ],
-  "g.next": [
-   "Glo"
-  ],
-  "getglbid.getcookie": [
-   "Glo"
-  ],
-  "a.child": [
-   "Glo"
-  ],
-  "e.updater": [
-   "Glo"
-  ],
-  "document.cookie.match": [
-   "Glo"
-  ],
-  "window.getglbid": [
-   "Glo"
-  ],
-  "e.effects": [
-   "Glo"
-  ],
-  "h.statenode.context": [
-   "Glo"
-  ],
-  "console.error": [
-   "Glo"
-  ],
-  "window.cdaaas": [
-   "Glo"
-  ],
-  "t.tag": [
-   "Glo"
-  ],
-  "a.memoizedst": [
-   "Glo"
-  ],
-  "m.next": [
-   "Glo"
-  ],
-  "e.basestate": [
-   "Glo"
-  ],
-  "window.pages.settings": [
-   "Glo"
-  ],
-  "b.name": [
-   "Glo"
-  ],
-  "f.lane": [
-   "Glo"
-  ],
-  "ent.cookie.match": [
-   "Glo"
-  ],
-  "b.type": [
-   "Glo"
-  ],
-  "array.isarray": [
-   "Glo"
-  ],
-  "h.statenode": [
-   "Glo"
-  ],
-  "l.next": [
-   "Glo"
-  ],
-  "a.lanes": [
-   "Glo"
-  ],
-  "d.return": [
-   "Glo"
-  ],
-  "b.value": [
-   "Glo"
-  ],
-  "f.eventtime": [
-   "Glo"
-  ],
-  "b.tag": [
-   "Glo"
-  ],
-  "a.flags": [
-   "Glo"
-  ],
-  "c.next": [
-   "Glo"
-  ],
-  "ca.bind": [
-   "Glo"
-  ],
-  "getglbid.parsejwt": [
-   "Glo"
-  ],
-  "a.nodename": [
-   "Glo"
-  ],
-  "b.payload": [
-   "Glo"
-  ],
-  "c.la": [
-   "Glo"
-  ],
-  "a.dehydrated": [
-   "Glo"
-  ],
-  "b.child": [
-   "Glo"
-  ],
-  "window.grecaptcha": [
-   "Glo"
-  ],
-  "b.statenode": [
-   "Glo"
-  ],
-  "b.alternate": [
-   "Glo"
-  ],
-  "a.effects": [
-   "Glo"
-  ],
-  "n.flags": [
-   "Glo"
-  ],
-  "h.push": [
-   "Glo"
-  ],
-  "f.next": [
-   "Glo"
-  ],
-  "n.call": [
-   "Glo"
-  ],
-  "base64url.replace": [
-   "Glo"
-  ],
-  "e.callback": [
-   "Glo"
-  ],
-  "c.callback": [
-   "Glo"
-  ],
-  "h.type": [
-   "Glo"
-  ],
-  "getglbid.handle": [
-   "Glo"
-  ],
-  "b.callback": [
-   "Glo"
-  ],
-  "ha.component": [
-   "Glo"
-  ],
-  "window.page": [
-   "Glo"
-  ],
-  "d.basestate": [
-   "Glo"
-  ],
-  "b.context": [
-   "Glo"
-  ],
-  "a.consumer": [
-   "Glo"
-  ],
-  "c.charcodeat": [
-   "Glo"
-  ],
-  "a.render": [
-   "Glo"
-  ],
-  "a.shared": [
-   "Glo"
-  ],
-  "a.type": [
-   "Glo"
-  ],
-  "c.forwardref": [
-   "Glo"
-  ],
-  "c.memo": [
-   "Glo"
-  ],
-  "d.effects": [
-   "Glo"
-  ],
-  "a.statenode": [
-   "Glo"
-  ],
-  "b.stack": [
-   "Glo"
-  ],
-  "payload.globoid": [
-   "Glo"
-  ],
-  "a.child.statenode": [
-   "Glo"
-  ],
-  "h.return": [
+  "this.sectiontracker.addsection": [
    "Glo"
   ],
   "i.headers": [
-   "Econet",
-   "NetOne"
-  ],
-  "r.trustkey": [
-   "Econet",
-   "NetOne"
-  ],
-  "this.onload": [
-   "Econet",
-   "NetOne"
-  ],
-  "r.agentid": [
-   "Econet",
-   "NetOne"
-  ],
-  "c.if": [
    "Econet",
    "NetOne"
   ],
@@ -1876,23 +2886,15 @@
    "Econet",
    "NetOne"
   ],
-  "i.xpid": [
-   "Econet",
-   "NetOne"
-  ],
   "this.generatetracepayload.bind": [
    "Econet",
    "NetOne"
   ],
-  "e.bytelength": [
+  "this.onload": [
    "Econet",
    "NetOne"
   ],
-  "this.shouldgeneratetrace.bind": [
-   "Econet",
-   "NetOne"
-  ],
-  "r.accountid": [
+  "c.if": [
    "Econet",
    "NetOne"
   ],
@@ -1900,65 +2902,4307 @@
    "Econet",
    "NetOne"
   ],
-  "e.size": [
+  "this.shouldgeneratetrace.bind": [
    "Econet",
    "NetOne"
   ],
-  "response.payload.emailaddresses.length": [
-   "Telkom"
+  "t.search": [
+   "Econet",
+   "NetOne"
   ],
-  "response.resultcode": [
+  "arguments.length": [
+   "Econet",
+   "NetOne"
+  ],
+  "t.referrer": [
+   "Econet",
+   "NetOne"
+  ],
+  "a.effects": [
+   "Glo"
+  ],
+  "ha.component": [
+   "Glo"
+  ],
+  "d.effects": [
+   "Glo"
+  ],
+  "a.flags": [
+   "Glo"
+  ],
+  "b.type": [
+   "Glo"
+  ],
+  "f.comp": [
+   "Glo"
+  ],
+  "c.usecontext": [
+   "Glo"
+  ],
+  "c.type": [
+   "Glo"
+  ],
+  "window.cdaaas": [
+   "Glo"
+  ],
+  "a.type": [
+   "Glo"
+  ],
+  "c.payload": [
+   "Glo"
+  ],
+  "document.cookie.match": [
+   "Glo"
+  ],
+  "f.next": [
+   "Glo"
+  ],
+  "h.statenode.context": [
+   "Glo"
+  ],
+  "ent.cookie.match": [
+   "Glo"
+  ],
+  "payload.globoid": [
+   "Glo"
+  ],
+  "h.next": [
+   "Glo"
+  ],
+  "console.error": [
+   "Glo"
+  ],
+  "f.lane": [
+   "Glo"
+  ],
+  "c.next": [
+   "Glo"
+  ],
+  "e.tag": [
+   "Glo"
+  ],
+  "f.message": [
+   "Glo"
+  ],
+  "b.stack": [
+   "Glo"
+  ],
+  "a.pending": [
+   "Glo"
+  ],
+  "c.lazy": [
+   "Glo"
+  ],
+  "e.updater": [
+   "Glo"
+  ],
+  "a.child.tag": [
+   "Glo"
+  ],
+  "base64url.replace": [
+   "Glo"
+  ],
+  "a.nodename": [
+   "Glo"
+  ],
+  "n.call": [
+   "Glo"
+  ],
+  "na.add": [
+   "Glo"
+  ],
+  "f.stack": [
+   "Glo"
+  ],
+  "getglbid.handle": [
+   "Glo"
+  ],
+  "a.lanes": [
+   "Glo"
+  ],
+  "f.eventtime": [
+   "Glo"
+  ],
+  "f.payload": [
+   "Glo"
+  ],
+  "b.flags": [
+   "Glo"
+  ],
+  "window.pages": [
+   "Glo"
+  ],
+  "h.push": [
+   "Glo"
+  ],
+  "d.return": [
+   "Glo"
+  ],
+  "a.dehydrated": [
+   "Glo"
+  ],
+  "a.basestate": [
+   "Glo"
+  ],
+  "b.name": [
+   "Glo"
+  ],
+  "b.value": [
+   "Glo"
+  ],
+  "c.la": [
+   "Glo"
+  ],
+  "c.forwardref": [
+   "Glo"
+  ],
+  "a.child": [
+   "Glo"
+  ],
+  "a.shared": [
+   "Glo"
+  ],
+  "d.basestate": [
+   "Glo"
+  ],
+  "e.callback": [
+   "Glo"
+  ],
+  "getglbid.parsejwt": [
+   "Glo"
+  ],
+  "c.lane": [
+   "Glo"
+  ],
+  "a.child.statenode": [
+   "Glo"
+  ],
+  "g.next": [
+   "Glo"
+  ],
+  "a.next": [
+   "Glo"
+  ],
+  "h.statenode": [
+   "Glo"
+  ],
+  "h.type": [
+   "Glo"
+  ],
+  "getglbid.getcookie": [
+   "Glo"
+  ],
+  "window.pages.settings": [
+   "Glo"
+  ],
+  "c.createref": [
+   "Glo"
+  ],
+  "e.basestate": [
+   "Glo"
+  ],
+  "a.render": [
+   "Glo"
+  ],
+  "a.memoizedst": [
+   "Glo"
+  ],
+  "b.context": [
+   "Glo"
+  ],
+  "window.grecaptcha": [
+   "Glo"
+  ],
+  "e.effects": [
+   "Glo"
+  ],
+  "window.page": [
+   "Glo"
+  ],
+  "a.statenode": [
+   "Glo"
+  ],
+  "b.child": [
+   "Glo"
+  ],
+  "h.return": [
+   "Glo"
+  ],
+  "b.callback": [
+   "Glo"
+  ],
+  "ca.bind": [
+   "Glo"
+  ],
+  "window.getglbid": [
+   "Glo"
+  ],
+  "a.current": [
+   "Glo"
+  ],
+  "a.consumer": [
+   "Glo"
+  ],
+  "t.payload": [
+   "Glo"
+  ],
+  "c.eventtime": [
+   "Glo"
+  ],
+  "c.memo": [
+   "Glo"
+  ],
+  "c.callback": [
+   "Glo"
+  ],
+  "m.next": [
+   "Glo"
+  ],
+  "d.shared": [
+   "Glo"
+  ],
+  "a.alternate": [
+   "Glo"
+  ],
+  "b.statenode": [
+   "Glo"
+  ],
+  "f.tag": [
+   "Glo"
+  ],
+  "l.next": [
+   "Glo"
+  ],
+  "f.callback": [
+   "Glo"
+  ],
+  "b.tag": [
+   "Glo"
+  ],
+  "b.alternate": [
+   "Glo"
+  ],
+  "c.useeffect": [
+   "Glo"
+  ],
+  "t.tag": [
+   "Glo"
+  ],
+  "c.tag": [
+   "Glo"
+  ],
+  "e.shared.pending": [
+   "Glo"
+  ],
+  "e.type": [
+   "Glo"
+  ],
+  "b.next": [
+   "Glo"
+  ],
+  "m.nex": [
+   "Glo"
+  ],
+  "n.flags": [
+   "Glo"
+  ],
+  "econet.cfg": [
+   "Econet"
+  ],
+  "tokens.size": [
+   "Econet"
+  ],
+  "econettx.destnet": [
+   "Econet"
+  ],
+  "econettx.pointer": [
+   "Econet"
+  ],
+  "beebmem.cpp": [
+   "Econet"
+  ],
+  "www.riscos.com": [
+   "Econet"
+  ],
+  "beebtx.pointer": [
+   "Econet"
+  ],
+  "adlc.rxfptr": [
+   "Econet"
+  ],
+  "mynet.stn": [
+   "Econet"
+  ],
+  "beebrx.eh.port": [
+   "Econet"
+  ],
+  "econettx.ah.port": [
+   "Econet"
+  ],
+  "beebtx.buff": [
+   "Econet"
+  ],
+  "econetrx.raw": [
+   "Econet"
+  ],
+  "adlc.rxfifo": [
+   "Econet"
+  ],
+  "1.0.net.stn": [
+   "Econet"
+  ],
+  "beebtx.eh": [
+   "Econet"
+  ],
+  "econettx.ah.type": [
+   "Econet"
+  ],
+  "adlc.idle": [
+   "Econet"
+  ],
+  "line.find": [
+   "Econet"
+  ],
+  "lasterror.network": [
+   "Econet"
+  ],
+  "econetrx.ah.port": [
+   "Econet"
+  ],
+  "it.todo": [
+   "Econet"
+  ],
+  "adlc.rxap": [
+   "Econet"
+  ],
+  "econetrx.ah": [
+   "Econet"
+  ],
+  "beebtx.eh.cb": [
+   "Econet"
+  ],
+  "adlc.txftl": [
+   "Econet"
+  ],
+  "beebrx.eh.cb": [
+   "Econet"
+  ],
+  "token.empty": [
+   "Econet"
+  ],
+  "bit.so": [
+   "Econet"
+  ],
+  "econettx.deststn": [
+   "Econet"
+  ],
+  "beebrx.pointer": [
+   "Econet"
+  ],
+  "econettx.port": [
+   "Econet"
+  ],
+  "econetrx.buff": [
+   "Econet"
+  ],
+  "beebtx.eh.port": [
+   "Econet"
+  ],
+  "adlc.txfptr": [
+   "Econet"
+  ],
+  "--adlc.txfptr": [
+   "Econet"
+  ],
+  "beebtx.eh.deststn": [
+   "Econet"
+  ],
+  "econettx.ah.pad": [
+   "Econet"
+  ],
+  "line.erase": [
+   "Econet"
+  ],
+  "beebtx.eh.destnet": [
+   "Econet"
+  ],
+  "econettx.ah": [
+   "Econet"
+  ],
+  "econetrx.eh.destnet": [
+   "Econet"
+  ],
+  "econetrx.pointer": [
+   "Econet"
+  ],
+  "beebrx.eh": [
+   "Econet"
+  ],
+  "--adlc.rxfptr": [
+   "Econet"
+  ],
+  "beebrx.buff": [
+   "Econet"
+  ],
+  "beebrx.eh.destnet": [
+   "Econet"
+  ],
+  "econettx.ah.handle": [
+   "Econet"
+  ],
+  "beebrx.eh.srcstn": [
+   "Econet"
+  ],
+  "econettx.ah.cb": [
+   "Econet"
+  ],
+  "lasterror.station": [
+   "Econet"
+  ],
+  "econetrx.eh.deststn": [
+   "Econet"
+  ],
+  "econetrx.ah.cb": [
+   "Econet"
+  ],
+  "adlc.txfifo": [
+   "Econet"
+  ],
+  "0.stn": [
+   "Econet"
+  ],
+  "beebrx.eh.srcnet": [
+   "Econet"
+  ],
+  "econetrx.ah.type": [
+   "Econet"
+  ],
+  "line.empty": [
+   "Econet"
+  ],
+  "adlc.cts": [
+   "Econet"
+  ],
+  "beebrx.eh.deststn": [
+   "Econet"
+  ],
+  "econettx.buff": [
+   "Econet"
+  ],
+  "adlc.rxffc": [
+   "Econet"
+  ],
+  "header.images": [
+   "Econet"
+  ],
+  "airport.xsql": [
+   "Econet"
+  ],
+  "daffa.info": [
+   "Econet"
+  ],
+  "english.lproj": [
+   "Econet"
+  ],
+  "mr.roger": [
+   "Econet"
+  ],
+  "ux.swfupload": [
+   "Econet"
+  ],
+  "dr.demento": [
+   "Econet"
+  ],
+  "mlog.phtml": [
+   "Econet"
+  ],
+  "home.cfml": [
+   "Econet"
+  ],
+  "dlink530tx.oldest": [
+   "Econet"
+  ],
+  "mylog.phtml": [
+   "Econet"
+  ],
+  "ext.spirt": [
+   "Econet"
+  ],
+  "iirturnh.htwa": [
+   "Econet"
+  ],
+  "the.boondock.saints": [
+   "Econet"
+  ],
+  "german.lproj": [
+   "Econet"
+  ],
+  "portuguese.lproj": [
+   "Econet"
+  ],
+  "pkg.ssldocs": [
+   "Econet"
+  ],
+  "in.rileys.panties": [
+   "Econet"
+  ],
+  "italian.lproj": [
+   "Econet"
+  ],
+  "int.spirit": [
+   "Econet"
+  ],
+  "french.lproj": [
+   "Econet"
+  ],
+  "dk.anima": [
+   "Econet"
+  ],
+  "spanish.lproj": [
+   "Econet"
+  ],
+  "query.xsql": [
+   "Econet"
+  ],
+  "phillip.mills": [
+   "Econet"
+  ],
+  "test.aspx": [
+   "Econet"
+  ],
+  "mysql.class": [
+   "Econet"
+  ],
+  "null.printer": [
+   "Econet"
+  ],
+  "env.java": [
+   "Econet"
+  ],
+  "ux.statusbar": [
+   "Econet"
+  ],
+  "lildbi.old": [
+   "Econet"
+  ],
+  "admin.back": [
+   "Econet"
+  ],
+  "radio.blog": [
+   "Econet"
+  ],
+  "index.cfml": [
+   "Econet"
+  ],
+  "simple.jsp": [
+   "Econet"
+  ],
+  "mt.xinu": [
+   "Econet"
+  ],
+  "fd.io": [
+   "Econet"
+  ],
+  "www.tldp.org": [
+   "Econet"
+  ],
+  "www.linuxfoundation.org": [
+   "Econet"
+  ],
+  "work.a-poster.info": [
+   "Airtel"
+  ],
+  "log.voicecloud.cn": [
+   "Airtel"
+  ],
+  "uciservice.com": [
+   "Airtel"
+  ],
+  "publishers.tremorhub.com": [
+   "Airtel"
+  ],
+  "radar.cedexis.com": [
+   "Airtel"
+  ],
+  "addresseepaper.com": [
+   "Airtel"
+  ],
+  "npttech.com": [
+   "Airtel"
+  ],
+  "sync-tm.everesttech.net": [
+   "Airtel"
+  ],
+  "images.viglink.com": [
+   "Airtel"
+  ],
+  "api2.branch.io": [
+   "Airtel"
+  ],
+  "go.thehub-amazon.com": [
+   "Airtel"
+  ],
+  "static.klaviyo.com": [
+   "Airtel"
+  ],
+  "match.sharethrough.com": [
+   "Airtel"
+  ],
+  "t.adx.opera.com": [
+   "Airtel"
+  ],
+  "pemsrv.com": [
+   "Airtel"
+  ],
+  "tatadigital.demdex.net": [
+   "Airtel"
+  ],
+  "webtrafficsource.com": [
+   "Airtel"
+  ],
+  "awsync.yandex.ru": [
+   "Airtel"
+  ],
+  "secure-ds.serving-sys.com": [
+   "Airtel"
+  ],
+  "0523da02.api.splkmobile.com": [
+   "Airtel"
+  ],
+  "app.adjust.world": [
+   "Airtel"
+  ],
+  "sdkconfig.ad.intl.xiaomi.com": [
+   "Airtel"
+  ],
+  "metrics.washingtonpost.com": [
+   "Airtel"
+  ],
+  "tracking.bloomberg.com": [
+   "Airtel"
+  ],
+  "trckswrm.com": [
+   "Airtel"
+  ],
+  "adsessionserv.com": [
+   "Airtel"
+  ],
+  "iad.appboy.com": [
+   "Airtel"
+  ],
+  "beacons4.gvt2.com": [
+   "Airtel"
+  ],
+  "ziffdavis.com": [
+   "Airtel"
+  ],
+  "fedex.demdex.net": [
+   "Airtel"
+  ],
+  "appnext.com": [
+   "Airtel"
+  ],
+  "indigoaviation.sc.omtrdc.net": [
+   "Airtel"
+  ],
+  "childlikeform.com": [
+   "Airtel"
+  ],
+  "m.adtiming.com": [
+   "Airtel"
+  ],
+  "tsyndicate.com": [
+   "Airtel"
+  ],
+  "apps.admob.com": [
+   "Airtel"
+  ],
+  "track.customer.io": [
+   "Airtel"
+  ],
+  "magsrv.com": [
+   "Airtel"
+  ],
+  "audienceplay.com": [
+   "Airtel"
+  ],
+  "e2c40.gcp.gvt2.com": [
+   "Airtel"
+  ],
+  "extreme-ip-lookup.com": [
+   "Airtel"
+  ],
+  "log.pinterest.com": [
+   "Airtel"
+  ],
+  "izooto.com": [
+   "Airtel"
+  ],
+  "in1.clevertap-prod.com": [
+   "Airtel"
+  ],
+  "smetrics.flex.amazon.co.uk": [
+   "Airtel"
+  ],
+  "cdn.automatad.com": [
+   "Airtel"
+  ],
+  "collector.xhamster.com": [
+   "Airtel"
+  ],
+  "hueadsxml.com": [
+   "Airtel"
+  ],
+  "update.avlyun.sec.miui.com": [
+   "Airtel"
+  ],
+  "sdk.fra-01.braze.eu": [
+   "Airtel"
+  ],
+  "i.faphouse.com": [
+   "Airtel"
+  ],
+  "ads.stickyadstv.com": [
+   "Airtel"
+  ],
+  "caps-server.anzu.io": [
+   "Airtel"
+  ],
+  "ping.chartbeat.net": [
+   "Airtel"
+  ],
+  "f.monetate.net": [
+   "Airtel"
+  ],
+  "sdk-01.moengage.com": [
+   "Airtel"
+  ],
+  "ibeat.indiatimes.com": [
+   "Airtel"
+  ],
+  "branch.io": [
+   "Airtel"
+  ],
+  "links.services.disqus.com": [
+   "Airtel"
+  ],
+  "mobads.baidu.com": [
+   "Airtel"
+  ],
+  "api.statsig.com": [
+   "Airtel"
+  ],
+  "ebxcdn.com": [
+   "Airtel"
+  ],
+  "igknights.o18.click": [
+   "Airtel"
+  ],
+  "jsc.mgid.com": [
+   "Airtel"
+  ],
+  "ulogs.umengcloud.com": [
+   "Airtel"
+  ],
+  "permutive.app": [
+   "Airtel"
+  ],
+  "sspapi-prd.samsungrs.com": [
+   "Airtel"
+  ],
+  "api.eu-west-1.aiv-delivery.net": [
+   "Airtel"
+  ],
+  "sb.scorecardresearch.com": [
+   "Airtel"
+  ],
+  "jioads.akamaized.net": [
+   "Airtel"
+  ],
+  "minerva.devices.a2z.com": [
+   "Airtel"
+  ],
+  "cdn.simpli.fi": [
+   "Airtel"
+  ],
+  "cdn.appdynamics.com": [
+   "Airtel"
+  ],
+  "analytics.live.com": [
+   "Airtel"
+  ],
+  "popads.net": [
+   "Airtel"
+  ],
+  "forms-na1.hsforms.com": [
+   "Airtel"
+  ],
+  "diagnosis.ad.intl.xiaomi.com": [
+   "Airtel"
+  ],
+  "seeip.org": [
+   "Airtel"
+  ],
+  "ad.monetate.net": [
+   "Airtel"
+  ],
+  "c.msn.com": [
+   "Airtel"
+  ],
+  "pok.mintegral.net": [
+   "Airtel"
+  ],
+  "ups.demdex.net": [
+   "Airtel"
+  ],
+  "collection.decibelinsight.net": [
+   "Airtel"
+  ],
+  "s10.histats.com": [
+   "Airtel"
+  ],
+  "udgrbq.malwarebytes.com": [
+   "Airtel"
+  ],
+  "bidbroid.g2afse.com": [
+   "Airtel"
+  ],
+  "ds-aksb-a.akamaihd.net": [
+   "Airtel"
+  ],
+  "artfut.com": [
+   "Airtel"
+  ],
+  "api.iterable.com": [
+   "Airtel"
+  ],
+  "bugfender.com": [
+   "Airtel"
+  ],
+  "honeywellinternationalinc.demdex.net": [
+   "Airtel"
+  ],
+  "a.realsrv.com": [
+   "Airtel"
+  ],
+  "adservetx.media.net": [
+   "Airtel"
+  ],
+  "config.parsely.com": [
+   "Airtel"
+  ],
+  "vg-new-hb.rayjump.com": [
+   "Airtel"
+  ],
+  "log.ad.xiaomi.com": [
+   "Airtel"
+  ],
+  "static.addtoany.com": [
+   "Airtel"
+  ],
+  "ws.sessioncam.com": [
+   "Airtel"
+  ],
+  "lptag.liveperson.net": [
+   "Airtel"
+  ],
+  "logx.optimizely.com": [
+   "Airtel"
+  ],
+  "tns-counter.ru": [
+   "Airtel"
+  ],
+  "b1t-eudc1.zemanta.com": [
+   "Airtel"
+  ],
+  "dis.criteo.com": [
+   "Airtel"
+  ],
+  "hs-scripts.com": [
+   "Airtel"
+  ],
+  "woodpeckerlog.com": [
+   "Airtel"
+  ],
+  "who.nie.easebar.com": [
+   "Airtel"
+  ],
+  "zta.piwik.pro": [
+   "Airtel"
+  ],
+  "citi.demdex.net": [
+   "Airtel"
+  ],
+  "scripts.webcontentassessor.com": [
+   "Airtel"
+  ],
+  "d.monetate.net": [
+   "Airtel"
+  ],
+  "mgid.com": [
+   "Airtel"
+  ],
+  "upravel.com": [
+   "Airtel"
+  ],
+  "analytics.gokwik.co": [
+   "Airtel"
+  ],
+  "analytics.nike.com": [
+   "Airtel"
+  ],
+  "clients.fitanalytics.com": [
+   "Airtel"
+  ],
+  "aws.demdex.net": [
+   "Airtel"
+  ],
+  "kraken.g2afse.com": [
+   "Airtel"
+  ],
+  "clk.omgt1.com": [
+   "Airtel"
+  ],
+  "dealshare.sng.link": [
+   "Airtel"
+  ],
+  "pt.ispot.tv": [
+   "Airtel"
+  ],
+  "choices.trustarc.com": [
+   "Airtel"
+  ],
+  "in1-spiky.wzrkt.com": [
+   "Airtel"
+  ],
+  "cdn.gbqofs.com": [
+   "Airtel"
+  ],
+  "perr.lum-sdk.io": [
+   "Airtel"
+  ],
+  "ads.bullionyield.com": [
+   "Airtel"
+  ],
+  "app.posthog.com": [
+   "Airtel"
+  ],
+  "img.en25.com": [
+   "Airtel"
+  ],
+  "nvidia.tt.omtrdc.net": [
+   "Airtel"
+  ],
+  "ipredictive.com": [
+   "Airtel"
+  ],
+  "rlcdn.com": [
+   "Airtel"
+  ],
+  "js.hsleadflows.net": [
+   "Airtel"
+  ],
+  "intg.snapchat.com": [
+   "Airtel"
+  ],
+  "widget-mediator.zopim.com": [
+   "Airtel"
+  ],
+  "cdn-settings.segment.com": [
+   "Airtel"
+  ],
+  "b-aws.aol.com": [
+   "Airtel"
+  ],
+  "whatsappsupport.net": [
+   "Airtel"
+  ],
+  "decibelinsight.net": [
+   "Airtel"
+  ],
+  "p.midasplayer.com": [
+   "Airtel"
+  ],
+  "certify-js.alexametrics.com": [
+   "Airtel"
+  ],
+  "c.bing.com": [
+   "Airtel"
+  ],
+  "statsig.com": [
+   "Airtel"
+  ],
+  "analytics.tiktok.com": [
+   "Airtel"
+  ],
+  "discovermore.g2afse.com": [
+   "Airtel"
+  ],
+  "ibis.fitanalytics.com": [
+   "Airtel"
+  ],
+  "open.woodpeckerlog.com": [
+   "Airtel"
+  ],
+  "tr.snapchat.com": [
+   "Airtel"
+  ],
+  "vanguard.demdex.net": [
+   "Airtel"
+  ],
+  "quantserve.com": [
+   "Airtel"
+  ],
+  "policy.rayjump.com": [
+   "Airtel"
+  ],
+  "smetrics.cdiscount.com": [
+   "Airtel"
+  ],
+  "whois.nic.ht": [
+   "Airtel"
+  ],
+  "whois.dns.hr": [
+   "Airtel"
+  ],
+  "jobswhois.verisign-grs.com": [
+   "Airtel"
+  ],
+  "org-whois.registry.net.za": [
+   "Airtel"
+  ],
+  "whois.ausregistry.net.au": [
+   "Airtel"
+  ],
+  "whois.adamsnames.tc": [
+   "Airtel"
+  ],
+  "whois.publicinternetregistry.com": [
+   "Airtel"
+  ],
+  "whois.nic.ec": [
+   "Airtel"
+  ],
+  "nodns.ns": [
+   "Airtel"
+  ],
+  "whois.donuts.co": [
+   "Airtel"
+  ],
+  "whois.tznic.or.tz": [
+   "Airtel"
+  ],
+  "whois.kenic.or.ke": [
+   "Airtel"
+  ],
+  "whois.centralnic.com": [
+   "Airtel"
+  ],
+  "whois.query": [
+   "Airtel"
+  ],
+  "whois.udag.net": [
+   "Airtel"
+  ],
+  "whois.domainregistry.ie": [
+   "Airtel"
+  ],
+  "whois.gov.za": [
+   "Airtel"
+  ],
+  "r.available": [
+   "Airtel"
+  ],
+  "saudinic.net.sa": [
+   "Airtel"
+  ],
+  "whois.markmonitor.net": [
+   "Airtel"
+  ],
+  "whois.net.ua": [
+   "Airtel"
+  ],
+  "whois.nic.hu": [
+   "Airtel"
+  ],
+  "whois.nic.cl": [
+   "Airtel"
+  ],
+  "whois.nic.es": [
+   "Airtel"
+  ],
+  "whois.neworksolutions.com": [
+   "Airtel"
+  ],
+  "whois.nic.co": [
+   "Airtel"
+  ],
+  "whois.tld.ee": [
+   "Airtel"
+  ],
+  "whois.ati.tn": [
+   "Airtel"
+  ],
+  "whois.domreg.lt": [
+   "Airtel"
+  ],
+  "whois.denic.de": [
+   "Airtel"
+  ],
+  "whois.netcom.cm": [
+   "Airtel"
+  ],
+  "whois.rnids.rs": [
+   "Airtel"
+  ],
+  "whois.co.ug": [
+   "Airtel"
+  ],
+  "whois.dotmobiregistry.net": [
+   "Airtel"
+  ],
+  "whois.usp.ac.fj": [
+   "Airtel"
+  ],
+  "whois.markmonitor.com": [
+   "Airtel"
+  ],
+  "whois.cmc.iq": [
+   "Airtel"
+  ],
+  "whois.nic.as": [
+   "Airtel"
+  ],
+  "whois.whois.nic.asia": [
+   "Airtel"
+  ],
+  "whois.tucows.com": [
+   "Airtel"
+  ],
+  "whois.srs.net.nz": [
+   "Airtel"
+  ],
+  "whois.nic.uk": [
+   "Airtel"
+  ],
+  "whois.nic.tech": [
+   "Airtel"
+  ],
+  "whois.meridiantld.net": [
+   "Airtel"
+  ],
+  "whois.norid.no": [
+   "Airtel"
+  ],
+  "whois.dotpostregistry.net": [
+   "Airtel"
+  ],
+  "hu.com": [
+   "Airtel"
+  ],
+  "whois.nic.gd": [
+   "Airtel"
+  ],
+  "us.com": [
+   "Airtel"
+  ],
+  "whois.ua": [
+   "Airtel"
+  ],
+  "whois.godaddy.com": [
+   "Airtel"
+  ],
+  "whois.nic.nu": [
+   "Airtel"
+  ],
+  "whois.registrypro.pro": [
+   "Airtel"
+  ],
+  "whois.nic.xx": [
+   "Airtel"
+  ],
+  "ru.com": [
+   "Airtel"
+  ],
+  "server.factory": [
+   "Airtel"
+  ],
+  "www.pir.org": [
+   "Airtel"
+  ],
+  "whois.nic.cx": [
+   "Airtel"
+  ],
+  "whois.nic.ck": [
+   "Airtel"
+  ],
+  "whois.nic.kz": [
+   "Airtel"
+  ],
+  "whois.nic.gs": [
+   "Airtel"
+  ],
+  "y.com": [
+   "Airtel"
+  ],
+  "whois.afilias-grs.info": [
+   "Airtel"
+  ],
+  "whois.twnic.net.tw": [
+   "Airtel"
+  ],
+  "whois.pir.org": [
+   "Airtel"
+  ],
+  "whois.nic.dm": [
+   "Airtel"
+  ],
+  "whois.registro.br": [
+   "Airtel"
+  ],
+  "whois.cnnic.cn": [
+   "Airtel"
+  ],
+  "whois.pandi.or.id": [
+   "Airtel"
+  ],
+  "whois.nic.sn": [
+   "Airtel"
+  ],
+  "whois.kr": [
+   "Airtel"
+  ],
+  "whois.nic.tr": [
+   "Airtel"
+  ],
+  "whois.ax": [
+   "Airtel"
+  ],
+  "whois.tcinet.ru": [
+   "Airtel"
+  ],
+  "whois.ficora.fi": [
+   "Airtel"
+  ],
+  "c.timeout": [
+   "Airtel"
+  ],
+  "uk.net": [
+   "Airtel"
+  ],
+  "whois.nic.st": [
+   "Airtel"
+  ],
+  "whois.35.com": [
+   "Airtel"
+  ],
+  "whois.nic.ac": [
+   "Airtel"
+  ],
+  "whois.registry.hm": [
+   "Airtel"
+  ],
+  "whois.aeda.net.ae": [
+   "Airtel"
+  ],
+  "whois.hkdnr.net.hk": [
+   "Airtel"
+  ],
+  "whois.registry.om": [
+   "Airtel"
+  ],
+  "whois.nic.asia": [
+   "Airtel"
+  ],
+  "whois.nic.ch": [
+   "Airtel"
+  ],
+  "whois.co.pl": [
+   "Airtel"
+  ],
+  "whois.afilias.info": [
+   "Airtel"
+  ],
+  "parser.properties": [
+   "Airtel"
+  ],
+  "whois.nic.gl": [
+   "Airtel"
+  ],
+  "whois.nic.pw": [
+   "Airtel"
+  ],
+  "whois.iis.se": [
+   "Airtel"
+  ],
+  "whois.lookup": [
+   "Airtel"
+  ],
+  "client.query": [
+   "Airtel"
+  ],
+  "whois.nic.college": [
+   "Airtel"
+  ],
+  "whois.tonic.to": [
+   "Airtel"
+  ],
+  "whois.nic.ag": [
+   "Airtel"
+  ],
+  "whois.domainregistry.my": [
+   "Airtel"
+  ],
+  "whois.nic.net.sb": [
+   "Airtel"
+  ],
+  "whois.nc": [
+   "Airtel"
+  ],
+  "za.com": [
+   "Airtel"
+  ],
+  "whois.nic.net.nt": [
+   "Airtel"
+  ],
+  "whois.nic.sl": [
+   "Airtel"
+  ],
+  "whois.dns.lu": [
+   "Airtel"
+  ],
+  "whois.nic.cd": [
+   "Airtel"
+  ],
+  "qc.com": [
+   "Airtel"
+  ],
+  "whois.publicinterestregistry.com": [
+   "Airtel"
+  ],
+  "whois.cat": [
+   "Airtel"
+  ],
+  "whois.ai": [
+   "Airtel"
+  ],
+  "kero.yachay.pe": [
+   "Airtel"
+  ],
+  "whois.pnina.ps": [
+   "Airtel"
+  ],
+  "whois.nic.name": [
+   "Airtel"
+  ],
+  "whois.nic.xyz": [
+   "Airtel"
+  ],
+  "whois.schlund.info": [
+   "Airtel"
+  ],
+  "de.com": [
+   "Airtel"
+  ],
+  "whois.nic.la": [
+   "Airtel"
+  ],
+  "whois.pairnic.com": [
+   "Airtel"
+  ],
+  "whois.nic.or.kr": [
+   "Airtel"
+  ],
+  "domain.com": [
+   "Airtel"
+  ],
+  "whois.eu": [
+   "Airtel"
+  ],
+  "answer.supported": [
+   "Airtel"
+  ],
+  "whois.nic.ki": [
+   "Airtel"
+  ],
+  "whois.whois": [
+   "Airtel"
+  ],
+  "whois.coza.net.za": [
+   "Airtel"
+  ],
+  "eu.com": [
+   "Airtel"
+  ],
+  "whois.nic.tv": [
+   "Airtel"
+  ],
+  "whois.nic.travel": [
+   "Airtel"
+  ],
+  "whois.dmainregistry.ie": [
+   "Airtel"
+  ],
+  "whois.bnnic.bn": [
+   "Airtel"
+  ],
+  "whois.nic.tel": [
+   "Airtel"
+  ],
+  "sa.com": [
+   "Airtel"
+  ],
+  "whois.org.za": [
+   "Airtel"
+  ],
+  "whois.register.bg": [
+   "Airtel"
+  ],
+  "whois.nic.ve": [
+   "Airtel"
+  ],
+  "whois.domain.kg": [
+   "Airtel"
+  ],
+  "jprs.jp": [
+   "Airtel"
+  ],
+  "whois.cnnic.biz": [
+   "Airtel"
+  ],
+  "whois.nic.mx": [
+   "Airtel"
+  ],
+  "ne.jp": [
+   "Airtel"
+  ],
+  "whois.registry.net.za": [
+   "Airtel"
+  ],
+  "www.engineyard.com": [
+   "Airtel"
+  ],
+  "se.com": [
+   "Airtel"
+  ],
+  "kr.com": [
+   "Airtel"
+  ],
+  "hosteurope.de": [
+   "Airtel"
+  ],
+  "whois.dot.tk": [
+   "Airtel"
+  ],
+  "whois.nic.dz": [
+   "Airtel"
+  ],
+  "whois.cctld.by": [
+   "Airtel"
+  ],
+  "whois.nic.mu": [
+   "Airtel"
+  ],
+  "whois.networksolutions.com": [
+   "Airtel"
+  ],
+  "whois.ja.net": [
+   "Airtel"
+  ],
+  "nh-ip-112.na.teleatlas.com": [
+   "Airtel"
+  ],
+  "breakfree.tomtom.com": [
+   "Airtel"
+  ],
+  "hub.discussions.tomtom.com": [
+   "Airtel"
+  ],
+  "traffic-centre.tomtom.com": [
+   "Airtel"
+  ],
+  "state-reader-73484.53181.discos.orbis.tomtom.com": [
+   "Airtel"
+  ],
+  "test-deleter.dev.tti-cancun.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "prometheus.adr61-westeurope.routing-dev.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "speech.tomtom.com": [
+   "Airtel"
+  ],
+  "prometheus-rom75-green.dev.horizon.tomtom.com": [
+   "Airtel"
+  ],
+  "dep312.ngs-dev.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "dgcache.public.eu-west-1.maps-imagery.tomtom.com": [
+   "Airtel"
+  ],
+  "dsdsrvd.na.teleatlas.com": [
+   "Airtel"
+  ],
+  "quasar-2842.dev.tti-cancun.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "grafana.pbitem-2253.bifrost-dev.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "tti-hist.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "gh-event-dev.dx-rc.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "vmalert.test-rh.connected-services.tomtom.com": [
+   "Airtel"
+  ],
+  "whoami-1.aws.gha-prod.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "traces-viewer.maps-amf.tomtom.com": [
+   "Airtel"
+  ],
+  "atom-ws.orbis-demo-layer.orbis.tomtom.com": [
+   "Airtel"
+  ],
+  "connet-au.tomtom.com": [
+   "Airtel"
+  ],
+  "clone.plan.tomtom.com": [
+   "Airtel"
+  ],
+  "cancun-3837-settings-affect-ev.dev.tti-cancun.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "test-cert-creation.dev.tti-cancun.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "matter-ws.speed-restrictions.orbis.tomtom.com": [
+   "Airtel"
+  ],
+  "cancun-4092-caap-bridge-proxy.dev.tti-cancun.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "dirk.dev.tti-cancun.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "nds-rally.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "feature-client.restriction.prod.maps-amf.tomtom.com": [
+   "Airtel"
+  ],
+  "api.prod.autostream-az.tomtom.com": [
+   "Airtel"
+  ],
+  "cancun-3825-shape-viewer-bug-f.dev.tti-cancun.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "oauth-login-e5300417e74a8a8cd678a83313c.ngs-dev.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "prospect-tsq.tomtom.com": [
+   "Airtel"
+  ],
+  "cancun-3763-ui-tags-input.dev.tti-cancun.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "dev-mapshare.tomtom.com": [
+   "Airtel"
+  ],
+  "alert-t2-blue.dev.horizon.tomtom.com": [
+   "Airtel"
+  ],
+  "oauth-login-2fadfdaa15f91060358c5.orbis-binding.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "px02.conf.tomtom.com": [
+   "Airtel"
+  ],
+  "matter-ws-preview.orbis-oneways.orbis.tomtom.com": [
+   "Airtel"
+  ],
+  "mta5.email.tomtom.com": [
+   "Airtel"
+  ],
+  "cancun-4678-add-sd-map-major-r.dev.tti-cancun.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "prod.service.mnr.reine.move.tomtom.com": [
+   "Airtel"
+  ],
+  "opengrok-dev.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "grafana.adr-1949.bifrost-dev.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "lisbonna-cs.tomtom.com": [
+   "Airtel"
+  ],
+  "state-reader-62725.21499.discos.orbis.tomtom.com": [
+   "Airtel"
+  ],
+  "fallback-to-genesis-geocoder.dev.tti-cancun.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "typo-in-vmm-secondary-name.dev.tti-cancun.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "cancun-4014-fcd-test-gps-trace.dev.tti-cancun.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "frontstage-pr865.idp.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "oauth2.requirements.geopol-dev.orbis.tomtom.com": [
+   "Airtel"
+  ],
+  "sagitta-1454-add-helpe.gateway.tti-cancun.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "jctv37-alert.ts-dev.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "airflow-1337.dev.orbis-binding.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "relay-gnt.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "oauth-login-2a5d23fbaf86e41ad2b83186aa.ado-prod.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "dts-prometheus-reac.sre-dev.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "orbis-management-console.olc-palanok-dev.fnr.tomtom.com": [
+   "Airtel"
+  ],
+  "matter-ws.example-layer.orbis.tomtom.com": [
+   "Airtel"
+  ],
+  "mongo-tr-data.inc-tr-merone.dev.maps-amf.tomtom.com": [
+   "Airtel"
+  ],
+  "matter-ws.76162.discos.orbis.tomtom.com": [
+   "Airtel"
+  ],
+  "dt-hello-k8-example-prometheus.sre-dev.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "fr.support.telematics.tomtom.com": [
+   "Airtel"
+  ],
+  "adr4-westeurope-prom.routing-dev.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "streaming-preprod.test.navcloud.tomtom.com": [
+   "Airtel"
+  ],
+  "bounder-24917.orbis-binding.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "dih.tomtom.com": [
+   "Airtel"
+  ],
+  "prometheus-jeg-blue.dev.horizon.tomtom.com": [
+   "Airtel"
+  ],
+  "ema.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "easier-tests.dev.tti-cancun.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "cit-audit-service.dev.hosteddelivery.tomtom.com": [
+   "Airtel"
+  ],
+  "testregion-vag-hcp3.acs.services.tomtom.com": [
+   "Airtel"
+  ],
+  "sap-srv-prd.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "cancun-4562-switch-account.dev.tti-cancun.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "bounder-16668.orbis-binding.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "kafka-broker-2.test-cc.connected-services.tomtom.com": [
+   "Airtel"
+  ],
+  "czb-50-westeurope-prom.ngs-dev.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "bump-cancun-helm-version.dev.tti-cancun.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "nc-prom.navapp.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "api-test-blue.dev.horizon.tomtom.com": [
+   "Airtel"
+  ],
+  "preprod-blue-vag-hcp3.acs.services.tomtom.com": [
+   "Airtel"
+  ],
+  "thanos.tti-hist.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "frontstage-pr828.idp.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "events.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "testakkaupdate-2082.cpp-dev-poi.tomtom.com": [
+   "Airtel"
+  ],
+  "style-is-not-done-loading.dev.tti-cancun.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "s1.i.maverick.tomtom.com": [
+   "Airtel"
+  ],
+  "dnsrequest.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "mail.tomtom.com": [
+   "Airtel"
+  ],
+  "inftp.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "argocd.pbitem-2189.bifrost-dev.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "oauth-login-int.int.orbis-binding.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "atom-ws.speed-restrictions.orbis.tomtom.com": [
+   "Airtel"
+  ],
+  "nh-ip-100.na.teleatlas.com": [
+   "Airtel"
+  ],
+  "fcd-external-policy.gateway.tti-cancun.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "czb-91-westeurope-alert.ngs-dev.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "quasar-2620-new.dev.tti-cancun.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "cancun-4564-open-sourc.gateway.tti-cancun.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "pd-01-ngs.ngs-dev.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "sagitta-1407-workflow--switchi.dev.tti-cancun.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "cancun-3022-ui-theme-elevation.dev.tti-cancun.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "oem.staging.navassist.tomtom.com": [
+   "Airtel"
+  ],
+  "prometheus-ruler.dev.horizon.tomtom.com": [
+   "Airtel"
+  ],
+  "enroll.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "dep357.ngs-dev.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "cancun-4483-add-icons-with-lin.dev.tti-cancun.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "ak-test.olc-palanok-dev.fnr.tomtom.com": [
+   "Airtel"
+  ],
+  "airflow-1327.dev.orbis-binding.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "test.traffic-stats.tomtom.com": [
+   "Airtel"
+  ],
+  "prometheus-pushgateway-sk.prod.orbis-binding.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "jenkins-preprod.nds.tomtom.com": [
+   "Airtel"
+  ],
+  "yktest31-westeurope-grafana.ngs-dev.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "repositories.tomtom.com": [
+   "Airtel"
+  ],
+  "adr1-westeurope-alert.routing-dev.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "wyz1-westeurope-alert.ngs-dev.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "restriction-classification.restriction.dev.maps-amf.tomtom.com": [
+   "Airtel"
+  ],
+  "europe.preprod.azure.reine.move.tomtom.com": [
+   "Airtel"
+  ],
+  "fusion-persister.fdp.oneway.21591.prod.maps-amf.tomtom.com": [
+   "Airtel"
+  ],
+  "connect-nl.tomtom.com": [
+   "Airtel"
+  ],
+  "test.api.japan.trafficviewer.tomtom.com": [
+   "Airtel"
+  ],
+  "prometheus.int.orbis-binding.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "vm.test-cc.connected-services.tomtom.com": [
+   "Airtel"
+  ],
+  "f5-sha2.tomtom.com": [
+   "Airtel"
+  ],
+  "alertmanager.dev.orbis-binding.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "vmagent.test-jk.connected-services.tomtom.com": [
+   "Airtel"
+  ],
+  "matter-ws.buildup-areas.orbis.tomtom.com": [
+   "Airtel"
+  ],
+  "webpack-dev-server-4-7-4.dev.tti-cancun.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "sagitta-1494-remove-plugin2.dev.tti-cancun.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "prometheus.sre-lab.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "czb-46-westeurope.ngs-dev.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "state-reader-87407.11569.discos.orbis.tomtom.com": [
+   "Airtel"
+  ],
+  "workplace-external.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "alertmanager.koziorow1-westeurope.routing-dev.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "iftttplatform.services.solaris.test.tomtom.com": [
+   "Airtel"
+  ],
+  "hedwig.mep.tomtom.com": [
+   "Airtel"
+  ],
+  "speeds-80.dev.tti-cancun.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "nearby-75.dev.tti-cancun.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "sync-service.dcw-22398-7.dev.maps-amf.tomtom.com": [
+   "Airtel"
+  ],
+  "couchdb.dev.tti-cancun.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "moderation-db-service.osmnav.dev.maps-amf.tomtom.com": [
+   "Airtel"
+  ],
+  "quasar-2507.dev.tti-cancun.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "matter-ws.87407.discos.orbis.tomtom.com": [
+   "Airtel"
+  ],
+  "pmtestrun0309-978.maps-pu-poi.tomtom.com": [
+   "Airtel"
+  ],
+  "mft.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "api.traffic-centre.tomtom.com": [
+   "Airtel"
+  ],
+  "beftp.tomtomgroup.com": [
+   "Airtel"
+  ],
+  "groups.tomtom.com": [
+   "Airtel"
+  ],
+  "mmezl.tomtom.com": [
+   "Airtel"
+  ],
+  "alert-fed-blue.dev.horizon.tomtom.com": [
+   "Airtel"
+  ],
+  "speedcams.tomtom.com": [
+   "Airtel"
+  ],
+  "petr.pisar": [
+   "Econet"
+  ],
+  "timatic.jetblue.com": [
+   "Airtel"
+  ],
+  "async.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "alpha-weblab.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "redirect-internal-site.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "bitbucket-webhook-proxy.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "deploylogsauth-mirror-my-oceania.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "public.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "alemadi.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "accesssystemcache-s3-euwmediaconfig-helpdesk.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "lon2-heroiccassandra-a4.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "relativityone.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "ipv4-c121-cdg001-ix.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "gpas.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "h-135-197-231-89.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "cos14.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "ext2.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "lon3-searchrealtime-a11.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "crystalblue.jetblue.com": [
+   "Airtel"
+  ],
+  "drpt.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "intfeb6prdeng.it.jetblue.com": [
+   "Airtel"
+  ],
+  "tor131-grc.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "fsjk4-1.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "account-nodetemp-storage.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "trans-app.jetblue.com": [
+   "Airtel"
+  ],
+  "accounts-api-dev1.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "auth-betatracking-external-domain.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "culwc.jetblue.com": [
+   "Airtel"
+  ],
+  "chakri.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "pcln13.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "origin-pdydalyelwb01.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "kioskmanager.jetblue.com": [
+   "Airtel"
+  ],
+  "ipv4-c053-tpa001-ix.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "tabatha.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "studebaker-edge-7.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "https-m-olx-ph02.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "limos.jetblue.com": [
+   "Airtel"
+  ],
+  "tarviewer-gamma.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "fbcn5-1.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "traxmobility-stg.jetblue.com": [
+   "Airtel"
+  ],
+  "greta.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "kibana4.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "sndb.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "id-ask-com.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "statusredirectliveaccept-domain.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "trueblueqa.jetblue.com": [
+   "Airtel"
+  ],
+  "prometheus-devops.it.jetblue.com": [
+   "Airtel"
+  ],
+  "http-m--internet--org-tokopedia-com30.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "lweb8.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "runbot54.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "cmsdam-dev.travelproducts.jetblue.com": [
+   "Airtel"
+  ],
+  "pdv250prx1.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "jrss-215-70-198-45.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "tor148-173-gra.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "tor86-117-pdb.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "fk.jetblue.com": [
+   "Airtel"
+  ],
+  "lon6accesspoint-a12.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "aqd.jetblue.com": [
+   "Airtel"
+  ],
+  "engineering-dataaccess-customers-backupconfig.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "bizoffice.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "camo-ret-test2.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "nonprod1.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "customers-systemprivate-awspaymentsstorage.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "impc07.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "beta4-a.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "tracsfacts.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "ap-project-team-hm.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "ec2-us-west-2.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "tripkit-client-eval.jetblue.com": [
+   "Airtel"
+  ],
+  "hxe-0-1-8.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "ekurs.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "ftpq1-1.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "tor346-420-grc.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "pgg23c.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "bcbwitest.jetblue.com": [
+   "Airtel"
+  ],
+  "sites-ibp.jetblue.com": [
+   "Airtel"
+  ],
+  "https-www-buzzfeed-com33.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "accessmanagerdev.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "aquaparc.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "https-abs-twimg-com-54.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "ipc-vendorrestrictions-portal.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "gnc.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "h-135-207-14-32.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "aosastgsvcs-primary.jetblue.com": [
+   "Airtel"
+  ],
+  "sto3-affinity2-a3.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "config-extranet-database-officebackups-domain.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "sdtnav-build4.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "beta-archive-salesbetatemp-exchangedns.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "mailex10-uat-vip.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "sell.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "ipv6-c049-bru001-ix.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "ipv4-c005-bue001-nflxoc-isp.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "goldmine44.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "jw02k02.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "id-ds-a03.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "mach131-87-68-84.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "staging-tech-talk.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "inttest-f7ccf81.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "ka1jfp.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "ipv4-c001-xfw001-vodafonede-isp.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "ipv4-c003-tpe001-ix.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "h-135-207-6-51.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "ci-m.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "ead.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "fremont-6-0.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "dbsm.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "learningstrategies.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "avm1.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "fmsssoza11.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "my-microservice-11.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "newvipteam-minerva-clients-stats-corp.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "h135-207-231-80.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "agentdesktop-stg.jetblue.com": [
+   "Airtel"
+  ],
+  "admincorporateclients-backupconfig.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "ec2-lux-api-cpt61.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "csi-systest.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "prod-helios-db-01.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "mobile-uat-qydc.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "fatf1-1.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "oniversity-east.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "hapley.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "dcam.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "status-5-4.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "dxctrunners48aa0.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "oocentral-qa.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "jabbo00.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "bbc8.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "rpmauto-qa5.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "mtn52d.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "sous-a01.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "spn102-pdb.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "changehistory-dev-fd2.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "sso-bin.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "bigdata.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "spn71-pdb.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "cnawslogindev.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "dbsservice.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "jenkins-private.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "screeningplayert.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "mobile6.jetblue.com": [
+   "Airtel"
+  ],
+  "tv-front.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "data-service.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "ksima.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "hssfs-m19.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "safer-review-be.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "pubmmr-za52jm62vtfdnotj.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "sdt-lpbuild2.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "qa-entitlementhub.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "grubhub3jaguar-mobil.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "sbg-qbo-fp-prd.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "logyk.reimbursements.jetblue.com": [
+   "Airtel"
+  ],
+  "ravenna.it": [
+   "Airtel"
+  ],
+  "ntr.br": [
+   "Airtel"
+  ],
+  "blogspot.no": [
+   "Airtel"
+  ],
+  "tsuruoka.yamagata.jp": [
+   "Airtel"
+  ],
+  "kitagata.saga.jp": [
+   "Airtel"
+  ],
+  "rhcloud.com": [
+   "Airtel"
+  ],
+  "gov.ba": [
+   "Airtel"
+  ],
+  "gov.lk": [
+   "Airtel"
+  ],
+  "shinshinotsu.hokkaido.jp": [
+   "Airtel"
+  ],
+  "blogspot.com.ar": [
+   "Airtel"
+  ],
+  "x.bg": [
+   "Airtel"
+  ],
+  "www.registry.co.ug": [
+   "Airtel"
+  ],
+  "edu.ps": [
+   "Airtel"
+  ],
+  "uslivinghistory.museum": [
+   "Airtel"
+  ],
+  "gov.ua": [
+   "Airtel"
+  ],
+  "ando.nara.jp": [
+   "Airtel"
+  ],
+  "edu.sc": [
+   "Airtel"
+  ],
+  "com.ci": [
+   "Airtel"
+  ],
+  "urawa.saitama.jp": [
+   "Airtel"
+  ],
+  "ureshino.mie.jp": [
+   "Airtel"
+  ],
+  "historisch.museum": [
+   "Airtel"
+  ],
+  "org.ge": [
+   "Airtel"
+  ],
+  "detroit.museum": [
+   "Airtel"
+  ],
+  "forsand.no": [
+   "Airtel"
+  ],
+  "com.co": [
+   "Airtel"
+  ],
+  "avocat.fr": [
+   "Airtel"
+  ],
+  "shimamaki.hokkaido.jp": [
+   "Airtel"
+  ],
+  "sweden.museum": [
+   "Airtel"
+  ],
+  "nic.br": [
+   "Airtel"
+  ],
+  "modum.no": [
+   "Airtel"
+  ],
+  "edu.cw": [
+   "Airtel"
+  ],
+  "yamashina.kyoto.jp": [
+   "Airtel"
+  ],
+  "tas.gov.au": [
+   "Airtel"
+  ],
+  "minamiechizen.fukui.jp": [
+   "Airtel"
+  ],
+  "cc.hi.us": [
+   "Airtel"
+  ],
+  "edu.st": [
+   "Airtel"
+  ],
+  "mizumaki.fukuoka.jp": [
+   "Airtel"
+  ],
+  "ikata.ehime.jp": [
+   "Airtel"
+  ],
+  "is-an-anarchist.com": [
+   "Airtel"
+  ],
+  "nakagyo.kyoto.jp": [
+   "Airtel"
+  ],
+  "sciencecenters.museum": [
+   "Airtel"
+  ],
+  "hitachinaka.ibaraki.jp": [
+   "Airtel"
+  ],
+  "leirfjord.no": [
+   "Airtel"
+  ],
+  "is-very-evil.org": [
+   "Airtel"
+  ],
+  "hembygdsforbund.museum": [
+   "Airtel"
+  ],
+  "www.hkdnr.hk": [
+   "Airtel"
+  ],
+  "tokai.ibaraki.jp": [
+   "Airtel"
+  ],
+  "ascoli-piceno.it": [
+   "Airtel"
+  ],
+  "hikari.yamaguchi.jp": [
+   "Airtel"
+  ],
+  "police.uk": [
+   "Airtel"
+  ],
+  "izumiotsu.osaka.jp": [
+   "Airtel"
+  ],
+  "minami-alps.yamanashi.jp": [
+   "Airtel"
+  ],
+  "forde.no": [
+   "Airtel"
+  ],
+  "shimonita.gunma.jp": [
+   "Airtel"
+  ],
+  "net.dz": [
+   "Airtel"
+  ],
+  "org.st": [
+   "Airtel"
+  ],
+  "hanyu.saitama.jp": [
+   "Airtel"
+  ],
+  "chino.nagano.jp": [
+   "Airtel"
+  ],
+  "info.at": [
+   "Airtel"
+  ],
+  "kaisei.kanagawa.jp": [
+   "Airtel"
+  ],
+  "shimane.shimane.jp": [
+   "Airtel"
+  ],
+  "trentino-a-adige.it": [
+   "Airtel"
+  ],
+  "avoues.fr": [
+   "Airtel"
+  ],
+  "gov.pk": [
+   "Airtel"
+  ],
+  "com.vn": [
+   "Airtel"
+  ],
+  "inagi.tokyo.jp": [
+   "Airtel"
+  ],
+  "tsuchiura.ibaraki.jp": [
+   "Airtel"
+  ],
+  "net.ac": [
+   "Airtel"
+  ],
+  "com.mt": [
+   "Airtel"
+  ],
+  "is-a-geek.org": [
+   "Airtel"
+  ],
+  "showregistrodominiosscreen.do": [
+   "Airtel"
+  ],
+  "sch.ae": [
+   "Airtel"
+  ],
+  "biz.at": [
+   "Airtel"
+  ],
+  "notogawa.shiga.jp": [
+   "Airtel"
+  ],
+  "tagajo.miyagi.jp": [
+   "Airtel"
+  ],
+  "gs.tm.no": [
+   "Airtel"
+  ],
+  "fin.ec": [
+   "Airtel"
+  ],
+  "nakanojo.gunma.jp": [
+   "Airtel"
+  ],
+  "santacruz.museum": [
+   "Airtel"
+  ],
+  "uji.kyoto.jp": [
+   "Airtel"
+  ],
+  "blogdns.com": [
+   "Airtel"
+  ],
+  "conf.au": [
+   "Airtel"
+  ],
+  "cc.mi.us": [
+   "Airtel"
+  ],
+  "marnardal.no": [
+   "Airtel"
+  ],
+  "malselv.no": [
+   "Airtel"
+  ],
+  "hawaii.museum": [
+   "Airtel"
+  ],
+  "gov.bo": [
+   "Airtel"
+  ],
+  "oguchi.aichi.jp": [
+   "Airtel"
+  ],
+  "ryokami.saitama.jp": [
+   "Airtel"
+  ],
+  "civilwar.museum": [
+   "Airtel"
+  ],
+  "nordre-land.no": [
+   "Airtel"
+  ],
+  "al.no": [
+   "Airtel"
+  ],
+  "chelyabinsk.ru": [
+   "Airtel"
+  ],
+  "ak.us": [
+   "Airtel"
+  ],
+  "namsos.no": [
+   "Airtel"
+  ],
+  "okawa.kochi.jp": [
+   "Airtel"
+  ],
+  "www.auda.org.au": [
+   "Airtel"
+  ],
+  "kopervik.no": [
+   "Airtel"
+  ],
+  "hattfjelldal.no": [
+   "Airtel"
+  ],
+  "sandnessjoen.no": [
+   "Airtel"
+  ],
+  "shibuya.tokyo.jp": [
+   "Airtel"
+  ],
+  "oristano.it": [
+   "Airtel"
+  ],
+  "tysnes.no": [
+   "Airtel"
+  ],
+  "firenze.it": [
+   "Airtel"
+  ],
+  "www.belizenic.bz": [
+   "Airtel"
+  ],
+  "km.ua": [
+   "Airtel"
+  ],
+  "chesapeakebay.museum": [
+   "Airtel"
+  ],
+  "arai.shizuoka.jp": [
+   "Airtel"
+  ],
+  "city.hu": [
+   "Airtel"
+  ],
+  "lombardy.it": [
+   "Airtel"
+  ],
+  "trento.it": [
+   "Airtel"
+  ],
+  "kurotaki.nara.jp": [
+   "Airtel"
+  ],
+  "inashiki.ibaraki.jp": [
+   "Airtel"
+  ],
+  "yaizu.shizuoka.jp": [
+   "Airtel"
+  ],
+  "floro.no": [
+   "Airtel"
+  ],
+  "edu.bi": [
+   "Airtel"
+  ],
+  "tanohata.iwate.jp": [
+   "Airtel"
+  ],
+  "info.ht": [
+   "Airtel"
+  ],
+  "miyoshi.hiroshima.jp": [
+   "Airtel"
+  ],
+  "shinichi.hiroshima.jp": [
+   "Airtel"
+  ],
+  "mosjoen.no": [
+   "Airtel"
+  ],
+  "name.ng": [
+   "Airtel"
+  ],
+  "net.ht": [
+   "Airtel"
+  ],
+  "buzen.fukuoka.jp": [
+   "Airtel"
+  ],
+  "com.eg": [
+   "Airtel"
+  ],
+  "microlight.aero": [
+   "Airtel"
+  ],
+  "net.jo": [
+   "Airtel"
+  ],
+  "sykkylven.no": [
+   "Airtel"
+  ],
+  "asso.gp": [
+   "Airtel"
+  ],
+  "com.uz": [
+   "Airtel"
+  ],
+  "org.ir": [
+   "Airtel"
+  ],
+  "ogawa.ibaraki.jp": [
+   "Airtel"
+  ],
+  "iveland.no": [
+   "Airtel"
+  ],
+  "is-a-hard-worker.com": [
+   "Airtel"
+  ],
+  "bc.ca": [
+   "Airtel"
+  ],
+  "maintenance.aero": [
+   "Airtel"
+  ],
+  "blogspot.cf": [
+   "Airtel"
+  ],
+  "drammen.no": [
+   "Airtel"
+  ],
+  "iwatsuki.saitama.jp": [
+   "Airtel"
+  ],
+  "evenes.no": [
+   "Airtel"
+  ],
+  "yugawara.kanagawa.jp": [
+   "Airtel"
+  ],
+  "teledata.mz": [
+   "Airtel"
+  ],
+  "org.sv": [
+   "Airtel"
+  ],
+  "hyogo.jp": [
+   "Airtel"
+  ],
+  "windmill.museum": [
+   "Airtel"
+  ],
+  "com.by": [
+   "Airtel"
+  ],
+  "www.inregistry.in": [
+   "Airtel"
+  ],
+  "kameoka.kyoto.jp": [
+   "Airtel"
+  ],
+  "com.pa": [
+   "Airtel"
+  ],
+  "takatsuki.shiga.jp": [
+   "Airtel"
+  ],
+  "http-dictionary-reference-com9-1.d.ibotta.com": [
+   "Airtel"
+  ],
+  "chef-vpn-monitoring-configstorebackups-www-test.d.ibotta.com": [
+   "Airtel"
+  ],
+  "mailuk-80.d.ibotta.com": [
+   "Airtel"
+  ],
+  "media-ed.d.ibotta.com": [
+   "Airtel"
+  ],
+  "katnani.d.ibotta.com": [
+   "Airtel"
+  ],
+  "itms11-contentdelivery.dev.ibotta.com": [
+   "Airtel"
+  ],
+  "johncovered.dev.ibotta.com": [
+   "Airtel"
+  ],
+  "db-infomediaconfig-helpdesk.dev.ibotta.com": [
+   "Airtel"
+  ],
+  "ad-service-gateway.ibops.net": [
+   "Airtel"
+  ],
+  "conway.dev.ibotta.com": [
+   "Airtel"
+  ],
+  "config-gateway-11-72.dev.ibotta.com": [
+   "Airtel"
+  ],
+  "toyota-is.dev.ibotta.com": [
+   "Airtel"
+  ],
+  "mtupm11.d.ibotta.com": [
+   "Airtel"
+  ],
+  "dca1.dev.ibotta.com": [
+   "Airtel"
+  ],
+  "teammain-infomediaconfig-helpdesk.d.ibotta.com": [
+   "Airtel"
+  ],
+  "qbdtpaymentsloging.dev.ibotta.com": [
+   "Airtel"
+  ],
+  "prod0falcon.dev.ibotta.com": [
+   "Airtel"
+  ],
+  "dbt.d.ibotta.com": [
+   "Airtel"
+  ],
+  "eagle1.dev.ibotta.com": [
+   "Airtel"
+  ],
+  "appear-in44.d.ibotta.com": [
+   "Airtel"
+  ],
+  "ngoma.d.ibotta.com": [
+   "Airtel"
+  ],
+  "png2-dev1-proxy02.dev.ibotta.com": [
+   "Airtel"
+  ],
+  "cs-k8sweb-r52.dev.ibotta.com": [
+   "Airtel"
+  ],
+  "http-www-rappler-com2-3.d.ibotta.com": [
+   "Airtel"
+  ],
+  "ipv4-c002-lhr004-talktalk-isp.dev.ibotta.com": [
+   "Airtel"
+  ],
+  "dwrider.d.ibotta.com": [
+   "Airtel"
+  ],
+  "gsp30-st14-pod09-r01.d.ibotta.com": [
+   "Airtel"
+  ],
+  "linear-lu-b-eml.d.ibotta.com": [
+   "Airtel"
+  ],
+  "april21.dev.ibotta.com": [
+   "Airtel"
+  ],
+  "demo-dbmsstaticb2bsystem.d.ibotta.com": [
+   "Airtel"
+  ],
+  "apc0bmdm03.d.ibotta.com": [
+   "Airtel"
+  ],
+  "hxpl.dev.ibotta.com": [
+   "Airtel"
+  ],
+  "ctr2.dev.ibotta.com": [
+   "Airtel"
+  ],
+  "fndn-new.d.ibotta.com": [
+   "Airtel"
+  ],
+  "ipv6-c125-fra002-ix.d.ibotta.com": [
+   "Airtel"
+  ],
+  "lpratio.dev.ibotta.com": [
+   "Airtel"
+  ],
+  "awsconfig.d.ibotta.com": [
+   "Airtel"
+  ],
+  "cmrj.d.ibotta.com": [
+   "Airtel"
+  ],
+  "ldapstest.d.ibotta.com": [
+   "Airtel"
+  ],
+  "mehcthlipndcbucpxaok.d.ibotta.com": [
+   "Airtel"
+  ],
+  "mwp6-sy02.d.ibotta.com": [
+   "Airtel"
+  ],
+  "fthe5-1.d.ibotta.com": [
+   "Airtel"
+  ],
+  "ipv4-c001-pbc001-telmex-isp.d.ibotta.com": [
+   "Airtel"
+  ],
+  "h-135-207-54-65.d.ibotta.com": [
+   "Airtel"
+  ],
+  "lon3-bartenderservice-a10.d.ibotta.com": [
+   "Airtel"
+  ],
+  "lef15-1-gre.d.ibotta.com": [
+   "Airtel"
+  ],
+  "baiduspider-116-179-37-86.d.ibotta.com": [
+   "Airtel"
+  ],
+  "cahsieh.d.ibotta.com": [
+   "Airtel"
+  ],
+  "stg-pod1-smp-internal-services.d.ibotta.com": [
+   "Airtel"
+  ],
+  "contract-desktop1.d.ibotta.com": [
+   "Airtel"
+  ],
+  "egis.d.ibotta.com": [
+   "Airtel"
+  ],
+  "lef18-4-gre.d.ibotta.com": [
+   "Airtel"
+  ],
+  "api.barrel.int.ibops.net": [
+   "Airtel"
+  ],
+  "h-135-207-176-9.d.ibotta.com": [
+   "Airtel"
+  ],
+  "debugstagingen-users.d.ibotta.com": [
+   "Airtel"
+  ],
+  "http-dictionary-reference-com5.dev.ibotta.com": [
+   "Airtel"
+  ],
+  "test-salesbetatemp-exchangedns.dev.ibotta.com": [
+   "Airtel"
+  ],
+  "windows-live-messenger-portable.dev.ibotta.com": [
+   "Airtel"
+  ],
+  "lon3-userdatacassandra-a4.d.ibotta.com": [
+   "Airtel"
+  ],
+  "h135-207-220-40.d.ibotta.com": [
+   "Airtel"
+  ],
+  "ipv4-c001-man003-sky-isp.d.ibotta.com": [
+   "Airtel"
+  ],
+  "opus-pt1.d.ibotta.com": [
+   "Airtel"
+  ],
+  "5q9c.dev.ibotta.com": [
+   "Airtel"
+  ],
+  "cig1w342-apply.d.ibotta.com": [
+   "Airtel"
+  ],
+  "43c6.dev.ibotta.com": [
+   "Airtel"
+  ],
+  "staging-origin.dev.ibotta.com": [
+   "Airtel"
+  ],
+  "atsquad.d.ibotta.com": [
+   "Airtel"
+  ],
+  "gs-loc-ms12a06.dev.ibotta.com": [
+   "Airtel"
+  ],
+  "registrationcenter02-ecv.dev.ibotta.com": [
+   "Airtel"
+  ],
+  "cloudfront-sync-beta.d.ibotta.com": [
+   "Airtel"
+  ],
+  "hibabes.d.ibotta.com": [
+   "Airtel"
+  ],
+  "163-0-3-6.dev.ibotta.com": [
+   "Airtel"
+  ],
+  "prod-v2-systemdatastatus-stagingdefaultproduction.dev.ibotta.com": [
+   "Airtel"
+  ],
+  "www28-0.dev.ibotta.com": [
+   "Airtel"
+  ],
+  "ned-instant.dev.ibotta.com": [
+   "Airtel"
+  ],
+  "api-canary.int.staging.ibops.net": [
+   "Airtel"
+  ],
+  "eastlink.d.ibotta.com": [
+   "Airtel"
+  ],
+  "zendesk3.ibotta.com": [
+   "Airtel"
+  ],
+  "durpsm01.dev.ibotta.com": [
+   "Airtel"
+  ],
+  "kaiwi1.d.ibotta.com": [
+   "Airtel"
+  ],
+  "http-telenornews-pk-1-2.d.ibotta.com": [
+   "Airtel"
+  ],
+  "cf24.d.ibotta.com": [
+   "Airtel"
+  ],
+  "test-2.us-east-1.talley.sandbox.sandbox.ibops.net": [
+   "Airtel"
+  ],
+  "vpn.ibotta.com": [
+   "Airtel"
+  ],
+  "vtx2-dev3-app01.dev.ibotta.com": [
+   "Airtel"
+  ],
+  "prodv1-brazil-cdn.dev.ibotta.com": [
+   "Airtel"
+  ],
+  "h-135-207-48-17.d.ibotta.com": [
+   "Airtel"
+  ],
+  "albuquerque.dev.ibotta.com": [
+   "Airtel"
+  ],
+  "eurwbn.d.ibotta.com": [
+   "Airtel"
+  ],
+  "cluster-68e473de-46d0-4.dev.ibotta.com": [
+   "Airtel"
+  ],
+  "jeep-mx-5-5.d.ibotta.com": [
+   "Airtel"
+  ],
+  "smtp02-ia2-sp1.d.ibotta.com": [
+   "Airtel"
+  ],
+  "botprod1-ivrcs.d.ibotta.com": [
+   "Airtel"
+  ],
+  "custportal.dev.ibotta.com": [
+   "Airtel"
+  ],
+  "confluence-customers-production.d.ibotta.com": [
+   "Airtel"
+  ],
+  "ifsbenwebaz02.d.ibotta.com": [
+   "Airtel"
+  ],
+  "migrate.api.pay.ibops.net": [
+   "Airtel"
+  ],
+  "rubicon-wss-qydc.d.ibotta.com": [
+   "Airtel"
+  ],
+  "h135-207-57-21.dev.ibotta.com": [
+   "Airtel"
+  ],
+  "bid47q6.d.ibotta.com": [
+   "Airtel"
+  ],
+  "baiduspider-116-179-32-50.d.ibotta.com": [
+   "Airtel"
+  ],
+  "accessstorelink-tunnel-mx.d.ibotta.com": [
+   "Airtel"
+  ],
+  "enterprisinnovation.d.ibotta.com": [
+   "Airtel"
+  ],
+  "mybestpro.d.ibotta.com": [
+   "Airtel"
+  ],
+  "fexwkfk4.d.ibotta.com": [
+   "Airtel"
+  ],
+  "sjc1-weblb-a5.d.ibotta.com": [
+   "Airtel"
+  ],
+  "us-ad-cluster.d.ibotta.com": [
+   "Airtel"
+  ],
+  "kevinb.d.ibotta.com": [
+   "Airtel"
+  ],
+  "uvi.dev.ibotta.com": [
+   "Airtel"
+  ],
+  "curatedcrowdsourcing.dev.ibotta.com": [
+   "Airtel"
+  ],
+  "c6.us-east-1.staging.monolith-staging.int.staging.ibops.net": [
+   "Airtel"
+  ],
+  "lon3-cscassandra-a4.d.ibotta.com": [
+   "Airtel"
+  ],
+  "aotstcj.d.ibotta.com": [
+   "Airtel"
+  ],
+  "maintenanceautodiscover.d.ibotta.com": [
+   "Airtel"
+  ],
+  "internalnew-europe-us.d.ibotta.com": [
+   "Airtel"
+  ],
+  "api.cats.pay.staging.ibops.net": [
+   "Airtel"
+  ],
+  "tor287-356-pdc.dev.ibotta.com": [
+   "Airtel"
+  ],
+  "configvipstatus.dev.ibotta.com": [
+   "Airtel"
+  ],
+  "f1yv.d.ibotta.com": [
+   "Airtel"
+  ],
+  "daggerhastimoto.d.ibotta.com": [
+   "Airtel"
+  ],
+  "iam-user-authn-bug-tenantuuidcre.d.ibotta.com": [
+   "Airtel"
+  ],
+  "fbgw18-1.dev.ibotta.com": [
+   "Airtel"
+  ],
+  "jxs3.d.ibotta.com": [
+   "Airtel"
+  ],
+  "configwikiuser-v4-englishmediaconfig-helpdesk.dev.ibotta.com": [
+   "Airtel"
+  ],
+  "bpg-auth-tst.d.ibotta.com": [
+   "Airtel"
+  ],
+  "rdwf.d.ibotta.com": [
+   "Airtel"
+  ],
+  "chat-gateway196-prod-gws-rds-external-readonly-uat.d.ibotta.com": [
+   "Airtel"
+  ],
+  "talley.us-east-1.production.payments.pay.ibops.net": [
+   "Airtel"
+  ],
+  "atlassoa.d.ibotta.com": [
+   "Airtel"
+  ],
+  "age.dev.ibotta.com": [
+   "Airtel"
+  ],
+  "tuesday8-eric-nadeau.dev.ibotta.com": [
+   "Airtel"
+  ],
+  "goals01e.d.ibotta.com": [
+   "Airtel"
+  ],
+  "a987-2ww1.d.ibotta.com": [
+   "Airtel"
+  ],
+  "262-75.dev.ibotta.com": [
+   "Airtel"
+  ],
+  "com-smart-0-account-digital-system-host-applications-retail.d.ibotta.com": [
+   "Airtel"
+  ],
+  "mobile-e2e-testing-ee-96-2.d.ibotta.com": [
+   "Airtel"
+  ],
+  "account-v2csmiembrostunnel-mx.d.ibotta.com": [
+   "Airtel"
+  ],
+  "qqsh.d.ibotta.com": [
+   "Airtel"
+  ],
+  "jrss-215-73-172-80.d.ibotta.com": [
+   "Airtel"
+  ],
+  "molvisie.d.ibotta.com": [
+   "Airtel"
+  ],
+  "de-archive-cm.d.ibotta.com": [
+   "Airtel"
+  ],
+  "finance-app.d.ibotta.com": [
+   "Airtel"
+  ],
+  "https-informagenie-com.d.ibotta.com": [
+   "Airtel"
+  ],
+  "commencement.d.ibotta.com": [
+   "Airtel"
+  ],
+  "opus-tr2-cookies.dev.ibotta.com": [
+   "Airtel"
+  ],
+  "patience.d.ibotta.com": [
+   "Airtel"
+  ],
+  "groupe37deux.d.ibotta.com": [
+   "Airtel"
+  ],
+  "ibscocom.dev.ibotta.com": [
+   "Airtel"
+  ],
+  "hssloadfs-m06.d.ibotta.com": [
+   "Airtel"
+  ],
+  "dt-cmaatest-grafana.d.ibotta.com": [
+   "Airtel"
+  ],
+  "414-3.api.mendix.com": [
+   "Airtel"
+  ],
+  "accesscorporate-apps.api.mendix.com": [
+   "Airtel"
+  ],
+  "systemengineering-alpha-loginaccept-domain.api.mendix.com": [
+   "Airtel"
+  ],
+  "redha2011.des-non-prod.rnd.mendix.com": [
+   "Airtel"
+  ],
+  "suite.timeseries.com": [
+   "Airtel"
+  ],
+  "reporting-dev.api.mendix.com": [
+   "Airtel"
+  ],
+  "mtst15.api.mendix.com": [
+   "Airtel"
+  ],
+  "zendesk2.mendix.com": [
+   "Airtel"
+  ],
+  "c6addc66.api.mendix.com": [
+   "Airtel"
+  ],
+  "developer.registry.mendix.com": [
+   "Airtel"
+  ],
+  "http-uk-ask-com-76.api.mendix.com": [
+   "Airtel"
+  ],
+  "training.mendix.com": [
+   "Airtel"
+  ],
+  "h-135-207-61-30.api.mendix.com": [
+   "Airtel"
+  ],
+  "ipv4-c031-was001-ix.api.mendix.com": [
+   "Airtel"
+  ],
+  "paymentsd4.api.mendix.com": [
+   "Airtel"
+  ],
+  "coldstore-scary-gerry.api.mendix.com": [
+   "Airtel"
+  ],
+  "cf-guid-resolver-prod-3-us-east-1.mendix.com": [
+   "Airtel"
+  ],
+  "appstore.mendix.com": [
+   "Airtel"
+  ],
+  "ashok.api.mendix.com": [
+   "Airtel"
+  ],
+  "ipv4-c001-bhx003-talktalk-isp.api.mendix.com": [
+   "Airtel"
+  ],
+  "debug-txej7o.api.mendix.com": [
+   "Airtel"
+  ],
+  "tagging.api.mendix.com": [
+   "Airtel"
+  ],
+  "357-72.api.mendix.com": [
+   "Airtel"
+  ],
+  "cig1w350-deposits.api.mendix.com": [
+   "Airtel"
+  ],
+  "private.registry.mendix.com": [
+   "Airtel"
+  ],
+  "sf-api-token-service.api.mendix.com": [
+   "Airtel"
+  ],
+  "chefusermaster-backups-www-test.api.mendix.com": [
+   "Airtel"
+  ],
+  "synthia-config.bdt.rnd.mendix.com": [
+   "Airtel"
+  ],
+  "testcrunch-runner-js-api.api.mendix.com": [
+   "Airtel"
+  ],
+  "nexus-oracle-ocr-proxy.rnd.mendix.com": [
+   "Airtel"
+  ],
+  "crazykitchen.api.mendix.com": [
+   "Airtel"
+  ],
+  "jan23b.api.mendix.com": [
+   "Airtel"
+  ],
+  "res.cloudinary.com": [
+   "Airtel"
+  ],
+  "btomatest4.api.mendix.com": [
+   "Airtel"
+  ],
+  "warden.mendix.com": [
+   "Airtel"
+  ],
+  "v5k35cktwk.api.mendix.com": [
+   "Airtel"
+  ],
+  "gwhqstoap22.api.mendix.com": [
+   "Airtel"
+  ],
+  "lee-132-159-133-48.api.mendix.com": [
+   "Airtel"
+  ],
+  "itc3.api.mendix.com": [
+   "Airtel"
+  ],
+  "ipv4-c001-cia002-wind-isp.api.mendix.com": [
+   "Airtel"
+  ],
+  "systempps.openshift170220.des-non-prod.rnd.mendix.com": [
+   "Airtel"
+  ],
+  "preferencesmachelmdpcol1.api.mendix.com": [
+   "Airtel"
+  ],
+  "890-8.api.mendix.com": [
+   "Airtel"
+  ],
+  "edeneva.api.mendix.com": [
+   "Airtel"
+  ],
+  "tbd.accp.api.mendix.com": [
+   "Airtel"
+  ],
+  "ews-next02.api.mendix.com": [
+   "Airtel"
+  ],
+  "sdtermbldg2media.api.mendix.com": [
+   "Airtel"
+  ],
+  "confluencemybackups.api.mendix.com": [
+   "Airtel"
+  ],
+  "alseta.api.mendix.com": [
+   "Airtel"
+  ],
+  "search.home.mendix.com": [
+   "Airtel"
+  ],
+  "gdpr-test.datalake.mendix.com": [
+   "Airtel"
+  ],
+  "devicenotices.api.mendix.com": [
+   "Airtel"
+  ],
+  "muhj.api.mendix.com": [
+   "Airtel"
+  ],
+  "abwe.api.mendix.com": [
+   "Airtel"
+  ],
+  "lon3-userprofileview-b1.api.mendix.com": [
+   "Airtel"
+  ],
+  "prometheus.home.mendix.com": [
+   "Airtel"
+  ],
+  "10-dev-v18-mastercoinbase4py.api.mendix.com": [
+   "Airtel"
+  ],
+  "atllyncfe02.api.mendix.com": [
+   "Airtel"
+  ],
+  "stagingwithfiles-ir.stagings.openshift170220.des-non-prod.rnd.mendix.com": [
+   "Airtel"
+  ],
+  "sjc1-enperfqueue-a1.api.mendix.com": [
+   "Airtel"
+  ],
+  "ivpn-uklon5.api.mendix.com": [
+   "Airtel"
+  ],
+  "staging-9-1.api.mendix.com": [
+   "Airtel"
+  ],
+  "v3web.api.mendix.com": [
+   "Airtel"
+  ],
+  "internalpreferenceserp.api.mendix.com": [
+   "Airtel"
+  ],
+  "rndbd-hub.mendix.com": [
+   "Airtel"
+  ],
+  "cdkzc2eqwg.api.mendix.com": [
+   "Airtel"
+  ],
+  "elm-200-33.api.mendix.com": [
+   "Airtel"
+  ],
+  "s1-ap-sales-middleware.api.mendix.com": [
+   "Airtel"
+  ],
+  "signup.mendix.com": [
+   "Airtel"
+  ],
+  "ipv4-c001-hkg002-hgc-isp.api.mendix.com": [
+   "Airtel"
+  ],
+  "web-ppdownload.api.mendix.com": [
+   "Airtel"
+  ],
+  "5-774-6.api.mendix.com": [
+   "Airtel"
+  ],
+  "aexp-dev.api.mendix.com": [
+   "Airtel"
+  ],
+  "teamerror.api.mendix.com": [
+   "Airtel"
+  ],
+  "www-6-9-2.api.mendix.com": [
+   "Airtel"
+  ],
+  "synthetic-e2e-elbintern-sli-shv-01-sjc3.api.mendix.com": [
+   "Airtel"
+  ],
+  "mendix.com": [
+   "Airtel"
+  ],
+  "r879u.api.mendix.com": [
+   "Airtel"
+  ],
+  "appdev-ci.rnd.mendix.com": [
+   "Airtel"
+  ],
+  "in-5.api.mendix.com": [
+   "Airtel"
+  ],
+  "ipv4-c004-mia005-dev-ix.api.mendix.com": [
+   "Airtel"
+  ],
+  "eimdev.api.mendix.com": [
+   "Airtel"
+  ],
+  "domda.api.mendix.com": [
+   "Airtel"
+  ],
+  "a6vdsd1e.api.mendix.com": [
+   "Airtel"
+  ],
+  "tokntp-ext.api.mendix.com": [
+   "Airtel"
+  ],
+  "approvals.mendix.com": [
+   "Airtel"
+  ],
+  "lon3-accesspoint-a24.api.mendix.com": [
+   "Airtel"
+  ],
+  "authwebdemo.api.mendix.com": [
+   "Airtel"
+  ],
+  "test.mxassist.rnd.mendix.com": [
+   "Airtel"
+  ],
+  "cloud.mendix.com": [
+   "Airtel"
+  ],
+  "17-121-116-86.api.mendix.com": [
+   "Airtel"
+  ],
+  "api.appcues.net": [
+   "Airtel"
+  ],
+  "primmr-ztfngdefd2vtlpuj.api.mendix.com": [
+   "Airtel"
+  ],
+  "newbucketppdocs.api.mendix.com": [
+   "Airtel"
+  ],
+  "dctrack-stage.api.mendix.com": [
+   "Airtel"
+  ],
+  "sr-b-1-hsrp-15.api.mendix.com": [
+   "Airtel"
+  ],
+  "sprintr.home-accp.mendix.com": [
+   "Airtel"
+  ],
+  "individual-ntsa.api.mendix.com": [
+   "Airtel"
+  ],
+  "azbil-ba.api.mendix.com": [
+   "Airtel"
+  ],
+  "staging.home.mendix.com": [
+   "Airtel"
+  ],
+  "mikeronn.api.mendix.com": [
+   "Airtel"
+  ],
+  "elasticbeanstalk-34a6.api.mendix.com": [
+   "Airtel"
+  ],
+  "vtc1e1enm-proxy-nesa-bth.api.mendix.com": [
+   "Airtel"
+  ],
+  "gcrproxy.api.mendix.com": [
+   "Airtel"
+  ],
+  "fnql1-1.api.mendix.com": [
+   "Airtel"
+  ],
+  "fxprostatus.api.mendix.com": [
+   "Airtel"
+  ],
+  "shoretension-rabbitmq.timeseries.nl": [
+   "Airtel"
+  ],
+  "dal04.api.mendix.com": [
+   "Airtel"
+  ],
+  "patchstage-ssz-prd-qydc.api.mendix.com": [
+   "Airtel"
+  ],
+  "stmarkswttn.api.mendix.com": [
+   "Airtel"
+  ],
+  "managed-solutions.api.mendix.com": [
+   "Airtel"
+  ],
+  "mobilemail2.api.mendix.com": [
+   "Airtel"
+  ],
+  "mclaren-jimmy-7.api.mendix.com": [
+   "Airtel"
+  ],
+  "packages.not-rnd.mendix.com": [
+   "Airtel"
+  ],
+  "test.translator.maia.mendix.com": [
+   "Airtel"
+  ],
+  "financeonestatus.api.mendix.com": [
+   "Airtel"
+  ],
+  "h-135-207-246-70.apps.mendix.com": [
+   "Airtel"
+  ],
+  "tls-check.api.mendix.com": [
+   "Airtel"
+  ],
+  "host-141-116-188-55.api.mendix.com": [
+   "Airtel"
+  ],
+  "hssloadfs-m11.api.mendix.com": [
+   "Airtel"
+  ],
+  "joneshoward.api.mendix.com": [
+   "Airtel"
+  ],
+  "sso-accp.mendix.com": [
+   "Airtel"
+  ],
+  "apold.opensholdft.redhat.des-non-prod.rnd.mendix.com": [
+   "Airtel"
+  ],
+  "nwk-origin.api.mendix.com": [
+   "Airtel"
+  ],
+  "www6-51lib.api.mendix.com": [
+   "Airtel"
+  ],
+  "sauron.api.mendix.com": [
+   "Airtel"
+  ],
+  "docusign.mendix.com": [
+   "Airtel"
+  ],
+  "vault.timeseries.com": [
+   "Airtel"
+  ],
+  "netadmin.api.mendix.com": [
+   "Airtel"
+  ],
+  "db1auth-antiviruspre.api.mendix.com": [
+   "Airtel"
+  ],
+  "ipv4-c082-mad001-ix.api.mendix.com": [
+   "Airtel"
+  ],
+  "internalapps-perf.api.mendix.com": [
+   "Airtel"
+  ],
+  "xianggangsaimahuimabaoguilv.api.mendix.com": [
+   "Airtel"
+  ],
+  "rsautodiscover.registry.mendix.com": [
+   "Airtel"
+  ],
+  "guidance.mendix.com": [
+   "Airtel"
+  ],
+  "soavm05.registry.mendix.com": [
+   "Airtel"
+  ],
+  "atlas.mendix.com": [
+   "Airtel"
+  ],
+  "auth.rnd.mendix.com": [
+   "Airtel"
+  ],
+  "fgnm1-1.api.mendix.com": [
+   "Airtel"
+  ],
+  "ipv4-c001-sjc003-dev-ix.api.mendix.com": [
+   "Airtel"
+  ],
+  "acanit.api.mendix.com": [
+   "Airtel"
+  ],
+  "chefinternalcms.api.mendix.com": [
+   "Airtel"
+  ],
+  "lef2-2-seb.api.mendix.com": [
+   "Airtel"
+  ],
+  "bluespider.api.mendix.com": [
+   "Airtel"
+  ],
+  "cloudsites.api.mendix.com": [
+   "Airtel"
+  ],
+  "eurwbn-134-232-58-48.api.mendix.com": [
+   "Airtel"
+  ],
+  "fykz1-2.api.mendix.com": [
+   "Airtel"
+  ],
+  "okr.mendix.com": [
+   "Airtel"
+  ],
+  "myinsights.api.mendix.com": [
+   "Airtel"
+  ],
+  "aptgateway.api.mendix.com": [
+   "Airtel"
+  ],
+  "b.nic.space": [
+   "Airtel"
+  ],
+  "c0.nic.cbs": [
+   "Airtel"
+  ],
+  "grdns.ics.forth.gr": [
+   "Airtel"
+  ],
+  "d.nic.wiki": [
+   "Airtel"
+  ],
+  "ns5.dns.nic.everbank": [
+   "Airtel"
+  ],
+  "ns-a1.io": [
+   "Airtel"
+  ],
+  "dns3.nic.fashion": [
+   "Airtel"
+  ],
+  "b.gd.dyntld.net": [
+   "Airtel"
+  ],
+  "ns1.nic.vi": [
+   "Airtel"
+  ],
+  "b0.nic.iveco": [
+   "Airtel"
+  ],
+  "b2.in.afilias-nst.in": [
+   "Airtel"
+  ],
+  "ns4.dns.nic.moe": [
+   "Airtel"
+  ],
+  "a0.nic.rich": [
+   "Airtel"
+  ],
+  "d.monic.mo": [
+   "Airtel"
+  ],
+  "a2.nic.nra": [
+   "Airtel"
+  ],
+  "ns4.dns.nic.dealer": [
+   "Airtel"
+  ],
+  "ns5.dns.nic.prime": [
+   "Airtel"
+  ],
+  "osiris.namex.it": [
+   "Airtel"
+  ],
+  "b.dns-servers.vn": [
+   "Airtel"
+  ],
+  "b0.nic.showtime": [
+   "Airtel"
+  ],
+  "g.dns.jp": [
+   "Airtel"
+  ],
+  "dns3.nic.bradesco": [
+   "Airtel"
+  ],
+  "a.vg.dyntld.net": [
+   "Airtel"
+  ],
+  "a2.nic.green": [
+   "Airtel"
+  ],
+  "d.nic.latrobe": [
+   "Airtel"
+  ],
+  "ns3.dns.nic.ftr": [
+   "Airtel"
+  ],
+  "ns5.dns.nic.lanxess": [
+   "Airtel"
+  ],
+  "c.nic.fo": [
+   "Airtel"
+  ],
+  "c0.nic.weibo": [
+   "Airtel"
+  ],
+  "ns1.anteldata.com.uy": [
+   "Airtel"
+  ],
+  "ns3.dns.nic.tushu": [
+   "Airtel"
+  ],
+  "nsb.nic.uk": [
+   "Airtel"
+  ],
+  "a.nic.ibm": [
+   "Airtel"
+  ],
+  "ns4.dns.nic.mlb": [
+   "Airtel"
+  ],
+  "ns4.dns.nic.dell": [
+   "Airtel"
+  ],
+  "i.dns.cn": [
+   "Airtel"
+  ],
+  "ns4.nic.gdn": [
+   "Airtel"
+  ],
+  "a0.nic.homes": [
+   "Airtel"
+  ],
+  "b0.nic.me": [
+   "Airtel"
+  ],
+  "ns4.dns.nic.target": [
+   "Airtel"
+  ],
+  "ns3.dns.nic.faith": [
+   "Airtel"
+  ],
+  "a0.nic.pet": [
+   "Airtel"
+  ],
+  "d.nic.compare": [
+   "Airtel"
+  ],
+  "dnsc.nic.comcast": [
+   "Airtel"
+  ],
+  "ns4.dns.nic.moto": [
+   "Airtel"
+  ],
+  "a2.nic.alibaba": [
+   "Airtel"
+  ],
+  "b.nic.frl": [
+   "Airtel"
+  ],
+  "c0.nic.archi": [
+   "Airtel"
+  ],
+  "lk.communitydns.net": [
+   "Airtel"
+  ],
+  "ns2.dns.nic.pay": [
+   "Airtel"
+  ],
+  "pch.nic.ki": [
+   "Airtel"
+  ],
+  "a0.nic.uconnect": [
+   "Airtel"
+  ],
+  "ns5.dns.nic.safety": [
+   "Airtel"
+  ],
+  "ns4.dns.nic.circle": [
+   "Airtel"
+  ],
+  "c.hu": [
+   "Airtel"
+  ],
+  "a0.nic.emerck": [
+   "Airtel"
+  ],
+  "b0.nic.apple": [
+   "Airtel"
+  ],
+  "ns.dns.cv": [
+   "Airtel"
+  ],
+  "ns3.dns.nic.bible": [
+   "Airtel"
+  ],
+  "d.nic.courses": [
+   "Airtel"
+  ],
+  "ns1.nic.amsterdam": [
+   "Airtel"
+  ],
+  "ns4.dns.nic.nfl": [
+   "Airtel"
+  ],
+  "c0.nic.dunlop": [
+   "Airtel"
+  ],
+  "o.mx-ns.mx": [
+   "Airtel"
+  ],
+  "a0.nic.ollo": [
+   "Airtel"
+  ],
+  "ns4.teleinfoo.com": [
+   "Airtel"
+  ],
+  "ns3.dns.nic.accountant": [
+   "Airtel"
+  ],
+  "ns2.dns.nic.party": [
+   "Airtel"
+  ],
+  "c.nic.olayan": [
+   "Airtel"
+  ],
+  "b.nic.stc": [
+   "Airtel"
+  ],
+  "ns3.dns.nic.ipiranga": [
+   "Airtel"
+  ],
+  "ns5.dns.nic.sas": [
+   "Airtel"
+  ],
+  "ns6.dns.nic.passagens": [
+   "Airtel"
+  ],
+  "b.nic.nu": [
+   "Airtel"
+  ],
+  "ns2.dns.nic.call": [
+   "Airtel"
+  ],
+  "ns6.dns.nic.pay": [
+   "Airtel"
+  ],
+  "ns2.dns.nic.hsbc": [
+   "Airtel"
+  ],
+  "ns5.dns.nic.coupon": [
+   "Airtel"
+  ],
+  "ns2.dns.nic.oldnavy": [
+   "Airtel"
+  ],
+  "auth02.ns.uu.net": [
+   "Airtel"
+  ],
+  "ns.jm": [
+   "Airtel"
+  ],
+  "c0.nic.vegas": [
+   "Airtel"
+  ],
+  "h.nic.rs": [
+   "Airtel"
+  ],
+  "b.nic.walter": [
+   "Airtel"
+  ],
+  "dns2.nic.net.bw": [
+   "Airtel"
+  ],
+  "a.nic.li": [
+   "Airtel"
+  ],
+  "ns3.nic.amsterdam": [
+   "Airtel"
+  ],
+  "d.nic.gent": [
+   "Airtel"
+  ],
+  "a.nic.feedback": [
+   "Airtel"
+  ],
+  "dns4.nic.bentley": [
+   "Airtel"
+  ],
+  "ns5.dns.nic.aramco": [
+   "Airtel"
+  ],
+  "gu.cctld.authdns.ripe.net": [
+   "Airtel"
+  ],
+  "a0.nic.hkt": [
+   "Airtel"
+  ],
+  "ns4.dns.nic.kinder": [
+   "Airtel"
+  ],
+  "dnsd.nic.london": [
+   "Airtel"
+  ],
+  "he1.ns.ua": [
+   "Airtel"
+  ],
+  "demand.alpha.aridns.net.au": [
+   "Airtel"
+  ],
+  "c.nic.sapo": [
+   "Airtel"
+  ],
+  "ns3.dns.nic.amica": [
+   "Airtel"
+  ],
+  "ns3.dns.nic.weather": [
+   "Airtel"
+  ],
+  "ns4.dns.nic.booking": [
+   "Airtel"
+  ],
+  "d.nic.sucks": [
+   "Airtel"
+  ],
+  "d.ngtld.cn": [
+   "Airtel"
+  ],
+  "d.nic.tickets": [
+   "Airtel"
+  ],
+  "b0.nic.bnl": [
+   "Airtel"
+  ],
+  "a2.nic.vote": [
+   "Airtel"
+  ],
+  "b.nic.site": [
+   "Airtel"
+  ],
+  "d.nic.seek": [
+   "Airtel"
+  ],
+  "dns3.nic.fishing": [
+   "Airtel"
+  ],
+  "b2.aero.afilias-nst.org": [
+   "Airtel"
+  ],
+  "ns1.dns.nic.lilly": [
+   "Airtel"
+  ],
+  "ns6.dns.nic.wow": [
+   "Airtel"
+  ],
+  "c.nic.stc": [
+   "Airtel"
+  ],
+  "ns1.dns.nic.open": [
+   "Airtel"
+  ],
+  "ns6.dns.nic.nyc": [
+   "Airtel"
+  ],
+  "a.nic.coop": [
+   "Airtel"
+  ],
+  "b0.nic.poker": [
+   "Airtel"
+  ],
+  "b0.nic.cipriani": [
+   "Airtel"
+  ],
+  "ns2-cctld.vunic.vu": [
+   "Airtel"
+  ],
+  "dns4.nic.uk": [
+   "Airtel"
+  ],
+  "apdns3.nic.smart": [
+   "Airtel"
+  ],
+  "ns5.dns.nic.fire": [
+   "Airtel"
+  ],
+  "c.nic.boots": [
+   "Airtel"
+  ],
+  "dns3.nic.wedding": [
+   "Airtel"
+  ],
+  "ns5.dns.nic.hot": [
+   "Airtel"
+  ],
+  "a2.nic.jio": [
+   "Airtel"
+  ],
+  "a2.nic.locker": [
+   "Airtel"
+  ],
+  "ns1.dns.nic.cbre": [
+   "Airtel"
+  ],
+  "e.dns.id": [
+   "Airtel"
+  ],
+  "b0.nic.boats": [
+   "Airtel"
+  ],
+  "b0.nic.fiat": [
+   "Airtel"
+  ],
+  "gr-d.ics.forth.gr": [
+   "Airtel"
+  ],
+  "c.thains.co.th": [
+   "Airtel"
+  ],
+  "ns2.dns.nic.kred": [
+   "Airtel"
+  ],
+  "ns3.dns.nic.tunes": [
+   "Airtel"
+  ],
+  "z.hkirc.net.hk": [
+   "Airtel"
+  ],
+  "dns3.nic.bentley": [
+   "Airtel"
+  ],
+  "dnsa.nic.fit": [
+   "Airtel"
+  ],
+  "a2.nic.apple": [
+   "Airtel"
+  ],
+  "c0.nic.pet": [
+   "Airtel"
+  ],
+  "b.dns.tw": [
+   "Airtel"
+  ],
+  "ns2.offshore.ai": [
+   "Airtel"
+  ],
+  "a0.nic.bet": [
+   "Airtel"
+  ],
+  "c.nic.ch": [
+   "Airtel"
+  ],
+  "ns3.dns.nic.coupon": [
+   "Airtel"
+  ],
+  "ns3.dns.nic.moe": [
+   "Airtel"
+  ],
+  "ns4.dns.nic.able": [
+   "Airtel"
+  ],
+  "ns3.dns.aw": [
+   "Airtel"
+  ],
+  "a.nic.lv": [
+   "Airtel"
+  ],
+  "ns2.tiare.net.pg": [
+   "Airtel"
+  ],
+  "net.il": [
+   "Airtel"
+  ],
+  "obninsk.su": [
+   "Airtel"
+  ],
+  "int.eu.org": [
+   "Airtel"
+  ],
+  "pt.eu.org": [
+   "Airtel"
+  ],
+  "hk.org": [
+   "Airtel"
+  ],
+  "dscloud.mobi": [
+   "Airtel"
+  ],
+  "in.eu.org": [
+   "Airtel"
+  ],
+  "muni.il": [
+   "Airtel"
+  ],
+  "pay.pesapal.com": [
+   "Airtel"
+  ],
+  "myapplication.com": [
+   "Airtel"
+  ],
+  "cybqa.pesapal.com": [
+   "Airtel"
+  ],
+  "paymentconfig.production": [
+   "Airtel"
+  ],
+  "paymentresponse.tojson": [
+   "Airtel"
+  ],
+  "paymentconfig.tojson": [
+   "Airtel"
+  ],
+  "paymentstatus.refunded": [
+   "Airtel"
+  ],
+  "paymentconfig.sandbox": [
+   "Airtel"
+  ],
+  "response.payload.emailaddresses.length": [
    "Telkom"
   ],
   "response.payload": [
    "Telkom"
   ],
-  "4.19.0.1": [
+  "response.resultcode": [
+   "Telkom"
+  ],
+  "2.0.2.28": [
    "Econet"
   ],
-  "18.3.1.1": [
+  "2.0.4.63": [
    "Econet"
+  ],
+  "15.5.1.2": [
+   "Econet"
+  ],
+  "2.0.2.13": [
+   "Econet"
+  ],
+  "6.5.12.1": [
+   "Econet"
+  ],
+  "2.8.3.1": [
+   "Econet"
+  ],
+  "2.0.2.31": [
+   "Econet"
+  ],
+  "192.112.36.4": [
+   "Airtel"
   ]
  },
  "sources": [
   {
-   "url": "https://my.netoneintl.com/",
-   "domains": 9,
-   "ips": 0
-  },
-  {
-   "url": "https://netoneintl.com/",
-   "domains": 22,
-   "ips": 0
-  },
-  {
-   "url": "https://my.netoneintl.com/SSO",
+   "url": "https://m365.cloud.microsoft/",
    "domains": 8,
    "ips": 0
   },
   {
    "url": "https://www.econetshop.com/",
    "domains": 58,
-   "ips": 0
-  },
-  {
-   "url": "https://www.netone.co.jp/",
-   "domains": 11,
-   "ips": 0
-  },
-  {
-   "url": "https://www.econet24.com/",
-   "domains": 1,
-   "ips": 0
-  },
-  {
-   "url": "https://www.netone.co.jp/english/",
-   "domains": 7,
-   "ips": 0
-  },
-  {
-   "url": "https://telecelgroup.com/",
-   "domains": 32,
    "ips": 0
   },
   {
@@ -1972,29 +7216,19 @@
    "ips": 0
   },
   {
-   "url": "https://telecelglobal.com/",
-   "domains": 32,
-   "ips": 0
-  },
-  {
-   "url": "https://www.vodacom.co.za/",
-   "domains": 52,
-   "ips": 0
-  },
-  {
    "url": "https://www.econetafrica.com/",
    "domains": 19,
    "ips": 0
   },
   {
-   "url": "https://telecelgroup.com/about-us/",
-   "domains": 26,
+   "url": "https://www.carmax.com/cars?location=seattle+wa&msockid=3cb7a67d74e06e9c33c3be4f759a6f21",
+   "domains": 7,
    "ips": 0
   },
   {
-   "url": "https://econet.climate.ncsu.edu/",
-   "domains": 22,
-   "ips": 2
+   "url": "https://www.econet24.com/",
+   "domains": 1,
+   "ips": 0
   },
   {
    "url": "https://www.econeteditora.com.br/",
@@ -2002,22 +7236,37 @@
    "ips": 0
   },
   {
-   "url": "https://www.netone.co.zw/about",
-   "domains": 4,
+   "url": "https://www.ruud.com/econet/",
+   "domains": 1,
    "ips": 0
   },
   {
-   "url": "https://netoneintl.com/about/",
-   "domains": 20,
+   "url": "https://www.dictionary.com/browse/vindicate",
+   "domains": 10,
    "ips": 0
   },
   {
-   "url": "https://netonecom.net/",
-   "domains": 15,
+   "url": "https://en.wikipedia.org/wiki/Utah_Utes_football",
+   "domains": 1,
    "ips": 0
   },
   {
-   "url": "https://www.netone.co.zw/",
+   "url": "https://www.office.fedex.com/default/track/",
+   "domains": 31,
+   "ips": 0
+  },
+  {
+   "url": "https://www.worldometers.info/time/seattle-wa-usa/",
+   "domains": 1,
+   "ips": 0
+  },
+  {
+   "url": "https://giphy.com/explore/po-po-po-po",
+   "domains": 11,
+   "ips": 0
+  },
+  {
+   "url": "https://opopop.com/",
    "domains": 7,
    "ips": 0
   },
@@ -2027,8 +7276,58 @@
    "ips": 0
   },
   {
-   "url": "https://www.airtel.com.ng/nin/index.html",
-   "domains": 5,
+   "url": "https://www.fedexforum.com/events",
+   "domains": 3,
+   "ips": 0
+  },
+  {
+   "url": "https://www.vodacom.co.za/",
+   "domains": 52,
+   "ips": 0
+  },
+  {
+   "url": "https://community.ebay.com/forum/shipping-57923/topic/fedex-ground-economy-claim-form-130824/",
+   "domains": 3,
+   "ips": 0
+  },
+  {
+   "url": "https://blog.prepscholar.com/greater-than-sign-less-than-sign",
+   "domains": 1,
+   "ips": 0
+  },
+  {
+   "url": "https://careers.homedepot.com/profile/login/",
+   "domains": 52,
+   "ips": 0
+  },
+  {
+   "url": "https://tax-exempt.homedepot.com/login",
+   "domains": 32,
+   "ips": 0
+  },
+  {
+   "url": "https://www.nytimes.com/games/wordle/index.html",
+   "domains": 49,
+   "ips": 0
+  },
+  {
+   "url": "https://careers.homedepot.com/student-internships/",
+   "domains": 52,
+   "ips": 0
+  },
+  {
+   "url": "https://jobs.homedepot.com/",
+   "domains": 52,
+   "ips": 0
+  },
+  {
+   "url": "https://www.icy-veins.com/heroes/uther-build-guide",
+   "domains": 14,
+   "ips": 0
+  },
+  {
+   "url": "https://www.icy-veins.com/",
+   "domains": 13,
    "ips": 0
   },
   {
@@ -2037,18 +7336,18 @@
    "ips": 0
   },
   {
-   "url": "https://www.gloskinbeauty.com/",
-   "domains": 16,
-   "ips": 0
-  },
-  {
    "url": "https://www.godsloveovercomes.com/",
    "domains": 16,
    "ips": 0
   },
   {
-   "url": "https://www.godsloveovercomes.com/collections/glo-kingdom-essential",
-   "domains": 16,
+   "url": "https://www.xero.com/?msockid=3cb7a67d74e06e9c33c3be4f759a6f21",
+   "domains": 24,
+   "ips": 0
+  },
+  {
+   "url": "https://poki.com/?msockid=3cb7a67d74e06e9c33c3be4f759a6f21",
+   "domains": 3,
    "ips": 0
   },
   {
@@ -2057,8 +7356,98 @@
    "ips": 0
   },
   {
-   "url": "https://www.xero.com/?msockid=03e19fbf951d63cb3895878d941262e7",
-   "domains": 24,
+   "url": "https://poki.com/en/new?msockid=3cb7a67d74e06e9c33c3be4f759a6f21",
+   "domains": 3,
+   "ips": 0
+  },
+  {
+   "url": "https://raw.githubusercontent.com/stardot/beebem-windows/a982ba6a74af09e801c296b29d514dbd4da09b94/Src/Econet.cpp",
+   "domains": 62,
+   "ips": 0
+  },
+  {
+   "url": "https://raw.githubusercontent.com/liamg/scout/e26ac4370a0f752c13f8b3422331f97a330e85d7/assets/wordlist.txt",
+   "domains": 37,
+   "ips": 7
+  },
+  {
+   "url": "https://raw.githubusercontent.com/IETF-OPSAWG-WG/draft-ietf-opsawg-pcap/207d00185e028e13fc22b9f0b051da8767768fe5/linktypes.md",
+   "domains": 1,
+   "ips": 0
+  },
+  {
+   "url": "https://raw.githubusercontent.com/CommanderCoder/BeebEm_old/ca5deb86a95432177f0a40c30f8614b96f7aff7f/src/econet.cc",
+   "domains": 54,
+   "ips": 0
+  },
+  {
+   "url": "https://raw.githubusercontent.com/ZopharsDomain/ACORNBBC-WINDOWS-BeebEm/98a824e61b5f329c2384ebe03692aa53985f9848/Src/econet.cpp",
+   "domains": 54,
+   "ips": 0
+  },
+  {
+   "url": "https://raw.githubusercontent.com/friendlyarm/h3_lichee/ff3ae597eb9350d19a20f04f6b5a548e644a59e4/linux-3.4/net/Kconfig",
+   "domains": 2,
+   "ips": 0
+  },
+  {
+   "url": "https://raw.githubusercontent.com/AndrewDB/rk3066-kernel/14ebf6e6c0053f72c88083d53ac4a79ab743308b/mm/net/Kconfig",
+   "domains": 2,
+   "ips": 0
+  },
+  {
+   "url": "https://raw.githubusercontent.com/dufferdonkey/hosts/85cecb024c81522d2ff5daf54e534bee43f1634a/Data/Host.txt",
+   "domains": 1718,
+   "ips": 0
+  },
+  {
+   "url": "https://raw.githubusercontent.com/weppos/whois/5e0f0058313297b385046a42ac10a3d52b777460/CHANGELOG.md",
+   "domains": 277,
+   "ips": 0
+  },
+  {
+   "url": "https://raw.githubusercontent.com/trickest/inventory/6bf2fd954cf7c859087dd68e1bc00b216fde4470/TomTom/hostnames.txt",
+   "domains": 5075,
+   "ips": 0
+  },
+  {
+   "url": "https://raw.githubusercontent.com/ecki/net-tools/d671459590dac952b5389e55b94b2e370d9ebafb/po/cs.po",
+   "domains": 1,
+   "ips": 0
+  },
+  {
+   "url": "https://raw.githubusercontent.com/trickest/inventory/6bf2fd954cf7c859087dd68e1bc00b216fde4470/JetBlue/hostnames.txt",
+   "domains": 7379,
+   "ips": 0
+  },
+  {
+   "url": "https://raw.githubusercontent.com/breakwa11/gfw_whitelist/d4090ea32d7d9fd6427f32ae5b2451d72ccc612b/data/tld.txt",
+   "domains": 5987,
+   "ips": 0
+  },
+  {
+   "url": "https://raw.githubusercontent.com/trickest/inventory/6bf2fd954cf7c859087dd68e1bc00b216fde4470/Ibotta/hostnames.txt",
+   "domains": 7895,
+   "ips": 0
+  },
+  {
+   "url": "https://raw.githubusercontent.com/trickest/inventory/6bf2fd954cf7c859087dd68e1bc00b216fde4470/Mendix/servers.txt",
+   "domains": 1617,
+   "ips": 0
+  },
+  {
+   "url": "https://raw.githubusercontent.com/six2dez/OneListForAll/32292ee62433c246826946824471d9b878b016c8/dict/root_short.txt",
+   "domains": 3909,
+   "ips": 1
+  },
+  {
+   "url": "https://raw.githubusercontent.com/max-mapper/tabby/169c74a8c903b27392901b47f10ab6a283213284/tlds.dat",
+   "domains": 6275,
+   "ips": 0
+  },
+  {
+   "url": "https://raw.githubusercontent.com/nicowalter256/ugpayments/373e5840908a0c81e55659bec8b9e0ae84dc0870/CHANGELOG.md",
+   "domains": 8,
    "ips": 0
   },
   {
@@ -2067,8 +7456,8 @@
    "ips": 0
   },
   {
-   "url": "https://api.github.com/repos/Dakes/Kohaku/readme",
-   "domains": 7,
+   "url": "https://api.github.com/repos/Concord-Voice/Feedback/readme",
+   "domains": 2,
    "ips": 0
   },
   {
@@ -2077,7 +7466,7 @@
    "ips": 0
   },
   {
-   "url": "https://api.github.com/repos/Concord-Voice/Feedback/readme",
+   "url": "https://api.github.com/repos/Cenius-ai/bugtracker-django/readme",
    "domains": 2,
    "ips": 0
   },
@@ -2087,14 +7476,14 @@
    "ips": 0
   },
   {
+   "url": "https://api.github.com/repos/Dakes/Kohaku/readme",
+   "domains": 7,
+   "ips": 0
+  },
+  {
    "url": "https://api.github.com/repos/ncasias/fb/readme",
    "domains": 36,
    "ips": 1
-  },
-  {
-   "url": "https://api.github.com/repos/Cenius-ai/bugtracker-django/readme",
-   "domains": 2,
-   "ips": 0
   },
   {
    "url": "https://api.github.com/repos/allenwu-blip/listsift/readme",
@@ -2107,7 +7496,7 @@
    "ips": 0
   }
  ],
- "pages_read": 160,
+ "pages_read": 292,
  "log": [
   "ddg/w Econet Zimbabwe zero rated w: 0",
   "mojeek/w Econet Zimbabwe zero rated w: 0",
@@ -2135,10 +7524,10 @@
   "bing/m Econet ip address bug host s: 10",
   "ddg/w NetOne Zimbabwe zero rated w: 0",
   "mojeek/w NetOne Zimbabwe zero rated w: 0",
-  "bing/w NetOne Zimbabwe zero rated w: 10",
+  "bing/w NetOne Zimbabwe zero rated w: 1",
   "ddg/m NetOne Zimbabwe zero rated w: 0",
   "mojeek/m NetOne Zimbabwe zero rated w: 0",
   "bing/m NetOne Zimbabwe zero rated w: 10"
  ],
- "updated": 1797505964
+ "updated": 1797513907
 }
