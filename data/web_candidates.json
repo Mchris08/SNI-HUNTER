@@ -1,313 +1,1929 @@
 {
  "domains": [
   "-this.xhrcbstart",
-  "2fapi.semanticscholar.org",
-  "2fcurl.se",
-  "2fsupport.trustwave.com",
-  "2fwww.bleepingcomputer.com",
-  "2fwww.theregister.com",
+  "1000202014-768x512.web",
+  "1x-1.jpg-1536x1024.we",
+  "a.alternate",
+  "a.basestate",
+  "a.child",
+  "a.child.statenode",
+  "a.child.tag",
+  "a.consumer",
   "a.contentwindow.document",
-  "a.onload",
-  "access.in",
-  "account.asp",
+  "a.current",
+  "a.dehydrated",
+  "a.effects",
+  "a.firstchild",
+  "a.flags",
+  "a.innerhtml",
+  "a.lanes",
+  "a.length",
+  "a.memoizedst",
+  "a.next",
+  "a.nodename",
+  "a.pending",
+  "a.plans",
+  "a.plans.filter",
+  "a.push",
+  "a.render",
+  "a.shared",
+  "a.statenode",
+  "a.type",
   "active.addclass",
-  "admin.asp",
-  "admin1.asp",
-  "admin2.asp",
-  "admincontrol.asp",
-  "administr8.asp",
-  "administrator.asp",
-  "adminpanel.asp",
-  "admins.asp",
   "ajax.send",
-  "api.semanticscholar.org",
+  "api.kimonix.com",
   "api.w.org",
   "app.econe",
   "app.econet",
   "app.econete",
   "array.isarray",
-  "arrpostcat.push",
-  "blog.codemy.net",
-  "blog.websitename.com",
-  "body.classname",
-  "body.classname.replace",
-  "brainstormer.online",
+  "asiprogram.com",
+  "assert.areequal",
+  "assert.istrue",
+  "autosizesscript.async",
+  "autosizesscript.src",
+  "b.alternate",
+  "b.callback",
+  "b.child",
+  "b.classname",
+  "b.classname.replace",
+  "b.context",
+  "b.flags",
+  "b.handle",
+  "b.name",
+  "b.next",
+  "b.payload",
+  "b.stack",
+  "b.statenode",
+  "b.tag",
+  "b.type",
+  "b.value",
+  "bal.com",
+  "base64url.replace",
+  "body.plugin",
+  "breadcrumbs.yoast",
   "btn.innerhtml",
-  "bugzilla.moz",
+  "bugs.pocetude.com",
+  "bugs.reowls.de",
+  "button.default",
+  "c.callback",
+  "c.charcodeat",
+  "c.createref",
+  "c.eventtime",
+  "c.forwardref",
   "c.if",
+  "c.la",
+  "c.lane",
+  "c.lazy",
+  "c.memo",
+  "c.mo.all",
+  "c.mo.failures",
+  "c.mo.none",
+  "c.next",
+  "c.payload",
+  "c.tag",
+  "c.type",
+  "c.usecontext",
+  "c.useeffect",
+  "ca.bind",
   "ca.com",
-  "camphighbanks.com",
-  "carousel.default",
-  "cdn.buymeacoffee.com",
-  "cdn.cookielaw.org",
   "cdn.jsdelivr.net",
-  "cdn.rawgit.com",
-  "cgi.pm",
-  "change.org",
-  "chess.rb",
-  "choosealicense.com",
-  "citationstyles.org",
-  "code.org",
-  "codepen.io",
+  "cdn.shopify.com",
+  "celgroup.com",
+  "cenius.ai",
+  "ckgroundobserver.observe",
+  "clientplatform.platform",
+  "cme-logo-with-20yrs-for-website.png-1536x394.we",
+  "com.cha0tik.kato",
+  "com.net",
   "com.plumspzoo",
   "com.rheem",
   "com.ruud",
+  "com.termux",
+  "concordvoice.com",
+  "console.error",
   "console.log",
-  "contexthub.constants",
-  "contexthub.paths",
-  "controlpanel.asp",
-  "counter.default",
-  "cp.asp",
-  "credits.default",
-  "curl.se",
+  "cx-portal-libra.netone.jp",
+  "d.basestate",
+  "d.effects",
   "d.innerhtml",
-  "dangnhap.asp",
+  "d.return",
+  "d.shared",
+  "datalayer.push",
   "date.now",
-  "dato.rss",
   "default.asp",
-  "dev.to",
-  "devcord.com",
+  "descriptor.enumerable",
+  "docs.sigstore.dev",
   "document.body",
   "document.body.outerhtml",
+  "document.cookie.match",
+  "document.cookie.split",
   "document.head",
   "document.head.outerhtml",
+  "document.prototype",
   "document.write",
+  "dsc07434-2048x1535.jp",
+  "e.basestate",
+  "e.block.id",
+  "e.body",
   "e.bytelength",
+  "e.callback",
+  "e.canvas.wid",
+  "e.clearrect",
+  "e.effects",
+  "e.errormsg",
+  "e.experimental.register",
+  "e.init.ajax",
   "e.length",
   "e.loaded",
+  "e.message",
+  "e.onclick",
+  "e.onkeydown",
   "e.push",
+  "e.readystate",
+  "e.requestid",
+  "e.shared.pending",
   "e.size",
+  "e.status",
+  "e.tag",
+  "e.type",
+  "e.updater",
+  "ecelglobal.com",
+  "ecelgroup.com",
+  "econet.cli",
+  "econet.clima",
+  "econet.climate",
+  "econet.climate.nc",
+  "econet.climate.ncsu",
+  "econetcontrols.mysh",
+  "econetcontrols.myshopify.com",
+  "egl200-1200x3.web",
+  "elecelglobal.com",
+  "elecelgroup.com",
   "element.classlist.add",
   "element.classlist.remove",
+  "elementskit-heading.default",
+  "elementskit-social-media.default",
+  "elglobal.com",
+  "elgroup.com",
   "em.com",
-  "en.javascript.info",
-  "etc.clientlibs",
-  "ethereum.rb",
+  "ent.cookie.match",
   "etoneintl.com",
+  "events.foreach",
+  "eventslistenerscript.async",
+  "eventslistenerscript.src",
   "ex.message",
-  "external.classname",
-  "external.src",
-  "fahrrad-filter.de",
-  "fed.ialis.me",
+  "extensions.shopifycdn.com",
+  "f-droid.org",
+  "f.callback",
+  "f.comp",
+  "f.eventtime",
+  "f.lane",
+  "f.message",
+  "f.next",
+  "f.parentnode",
+  "f.payload",
+  "f.stack",
+  "f.tag",
+  "feedback.local.ndjson",
   "fetchdocument.aspx",
-  "fileadmin.asp",
   "files.rh",
   "files.rheem",
-  "finalcapstone.backend",
-  "fire.app",
   "font-awesome.mi",
   "fonts.go",
   "form.action",
   "form.method",
-  "gemfile.lock",
+  "g.gm",
+  "g.gm.location.href",
+  "g.lr",
+  "g.next",
+  "g.ri",
+  "g93.9fd.myftpupload.com",
   "genericajax.asmx",
-  "gharchive.org",
-  "gitlab.com",
+  "getglbid.getcookie",
+  "getglbid.handle",
+  "getglbid.parsejwt",
+  "global.com",
   "globalimageserver.com",
   "gmpg.org",
+  "group.com",
   "grupo.econete",
   "gtm.start",
   "h.hj",
-  "hal.inria.fr",
+  "h.next",
+  "h.push",
+  "h.return",
+  "h.statenode",
+  "h.statenode.context",
+  "h.type",
+  "ha.component",
   "heading.default",
   "his.src",
-  "home.asp",
-  "hrfilter.de",
+  "hop.com",
+  "hrmos.co",
   "i.headers",
-  "i.org",
+  "i.test",
   "i.xpid",
-  "icompanies.com",
-  "icon-box.default",
-  "ilch.de",
-  "im2015-camera-ready.pdf",
   "image.default",
   "img.emoji",
+  "img.shields.io",
   "img.you",
-  "img1.wsimg.com",
-  "index.asp",
-  "india2019.vote",
   "input.type",
-  "inria.hal.science",
-  "internal.io",
-  "iro.vim",
-  "issuehub.io",
-  "item.async",
-  "item.src",
-  "item.type",
-  "jhjgubbels.nl",
-  "jodies.de",
+  "internet-60mo-228x300.pn",
+  "j.async",
+  "j.jt",
+  "j.src",
   "json.parse",
-  "kevin.tv",
+  "json.stringify",
+  "kato-reminders.timer",
+  "kato-server.env.example",
+  "kato-tts.service",
+  "kato.keystore",
+  "kedin.com",
   "kit.fontawesome.com",
-  "kta.com",
-  "learnawesome.org",
-  "libraries.io",
+  "kohaku-2026-09-23.db",
+  "kohaku.lock",
+  "l.direction",
+  "l.next",
+  "l.variantid",
+  "lecelgroup.com",
+  "lglobal.com",
+  "lgroup.com",
+  "link.style",
+  "link.style.cursor",
+  "link.style.opacity",
+  "link.title",
   "links.filter",
+  "list.mbox",
+  "lobal.com",
   "location.hash",
-  "location.href.length",
-  "location.pathname",
-  "location.search",
-  "login.asp",
-  "logon.asp",
-  "lvliang123.com",
-  "m-vertica.com",
-  "m1031.com",
-  "m7605.com",
-  "machine-hl.com",
-  "macsiding-carpentry.com",
-  "made-by-dave.com",
-  "madonnatickets2024.com",
-  "malikov-consulting.com",
-  "mammothrealtygroup.biz",
-  "map-science.com",
-  "master111.com",
-  "mastersfusion.br",
-  "material.io",
-  "mb-fash.com",
-  "melissatse-uxr.com",
-  "metrotv-poker.biz",
-  "mini-sun.com",
-  "mini2major.com",
-  "mlh4win.com",
-  "mm-500.com",
-  "mobileskor88.com",
-  "moderator.asp",
-  "moliveri33.com",
-  "montoja-design.com",
-  "motherson-de.com",
+  "location.hash.substring",
+  "m.net",
+  "m.nex",
+  "m.next",
+  "ma.org",
+  "manager.com",
+  "math.floor",
+  "math.imul",
   "mql.matches",
-  "mr.hood",
-  "ms88ds38.com",
-  "mu-aztek.com",
-  "mucai163.com",
-  "multipleitems4u.com",
-  "mummys-food.com",
-  "muscu-nutrition.com",
-  "mussel-farm.com",
-  "my-cockford-ollie.com",
-  "mylifemyyoga2020.com",
-  "mytaxlady.biz",
-  "nadiajewelry515.com",
-  "naggi-mame.com",
-  "nbsf5656.com",
-  "nelsonit.biz",
-  "neng4de.com",
+  "n.call",
+  "n.disconnect",
+  "n.flags",
+  "n.headers.get",
+  "n.id",
+  "na.add",
+  "nationalmesonet.us",
+  "navigator.platform",
+  "navigator.useragent",
   "netafrica.com",
-  "new.websitename.com",
-  "new886.com",
-  "newsscript.co.uk",
-  "newyork-us.com",
-  "nfec.de",
-  "nhj686.com",
-  "ni.org",
-  "nice-enterprises.com",
-  "nick-and-courtney-g.com",
-  "nil4c.com",
-  "nlr-sd.com",
-  "nnyy333.com",
-  "node.umelabs.dev",
-  "nodes.length",
-  "notary775.com",
-  "noumon.net",
-  "novaintegrated.net",
-  "ns-allstars.com",
+  "netone.pr",
+  "netoneis.service-now.com",
+  "netshop.com",
+  "news.ycombinator.com",
   "ntl.com",
-  "nullbranded.tk",
-  "observer.observe",
-  "odyssey-trans.com",
-  "offer-bathroom.com",
-  "officialmclarenf1store.com",
-  "ok66xf.com",
-  "oklahomayearbooks.net",
-  "ol456.com",
-  "olympia-attorney.com",
+  "nunito-bold.ttf",
+  "nunito-regular.ttf",
+  "o.payload",
+  "o.readystate",
+  "o.reason",
+  "o.status",
+  "obal.com",
+  "odin-rounded-regular.otf",
   "om.br",
-  "ompanies.com",
-  "ondayco.net",
-  "one-school.biz",
+  "om.net",
+  "onecom.net",
   "oneintl.com",
-  "online-paramedic.com",
-  "onlyscript.info",
-  "open.weixin.qq.com",
-  "orgeeks.org",
-  "oxpus.de",
-  "paddelberg.de",
-  "page.page",
-  "password.asp",
-  "past.codes",
-  "past.codesa",
-  "payloads.length",
-  "php4scripte.de",
-  "phpclassifieds.info",
-  "planetinsanity.de",
+  "onetshop.com",
+  "op.com",
+  "oup.com",
+  "p.async",
+  "p.com",
+  "p.readystate",
+  "p.src",
+  "payload.globoid",
+  "payload.hbbdevice",
+  "payload.msisdn",
+  "payload.refotp",
   "player.vimeo.com",
-  "potres.herokuapp.com",
-  "proxy2.de",
-  "publib.boulder.ibm.com",
-  "qdkfweb.cn",
-  "quanly.asp",
-  "quantri.asp",
-  "quantriweb.asp",
+  "promise.resolve",
+  "props.length",
+  "q.onloadend",
+  "q.open",
+  "q.send",
   "r.accountid",
   "r.agentid",
+  "r.duration",
+  "r.emit",
   "r.headers",
+  "r.name",
+  "r.on",
+  "r.settimeout",
   "r.source",
+  "r.starttime",
   "r.supports",
   "r.supports.everything",
   "r.supports.flag",
   "r.trustkey",
-  "railsnew.io",
   "rankmath.com",
-  "rdoc.info",
-  "redcms.co.uk",
-  "rft.atitle",
-  "rft.aufirst",
-  "rft.aulast",
-  "rft.btitle",
-  "rft.date",
-  "rft.genre",
-  "rft.jtitl",
-  "rft.jtitle",
-  "rft.pages",
+  "res.status.tolowerc",
+  "response.payload",
+  "response.payload.emailaddresses.length",
+  "response.resultcode",
   "rheemlocal.com",
   "ria.combust",
   "rica.com",
-  "ronin-rb.dev",
-  "rootkit.nl",
-  "ruby-lang.org",
-  "rubydoc.info",
-  "rubytogether.org",
-  "rum.hlx.page",
-  "run.rb",
-  "s.in",
+  "rng.next",
+  "rng.nextint",
+  "roup.com",
+  "rust-toolchain.toml",
+  "s.com",
+  "s.headers",
+  "s.push",
+  "s.rxsize",
+  "s.targets",
+  "s.then",
   "s.w.org",
-  "s7.addthis.com",
-  "safe.pm",
-  "script-solution.de",
-  "scripters.nl",
   "scriptresource.axd",
-  "sedre.loria.fr",
-  "senecaalleganycasino.com",
-  "senecabuffalocreekcasino.com",
-  "senecacasinos.com",
-  "senecaenergy.com",
-  "senecaholdings.com",
-  "senecaniagaracasino.com",
-  "senecaonestop.com",
-  "server.asp",
-  "showhn.paperboy.digital",
-  "smtp.proxy",
-  "sni-companies.jobs.net",
-  "sninews.org",
-  "splatt.it"
+  "server.euka.ai",
+  "serverjsasyncloader.execute",
+  "serverjsasyncloader.file",
+  "serverjsasyncloader.load",
+  "serverjsqueue.add",
+  "serverjsqueue.run",
+  "services.dart",
+  "services.netone.jp",
+  "sessionstorage.setitem",
+  "sfconservancy.org",
+  "shop.com",
+  "shopify-buyer-consent.hidden",
+  "shopify-gtm-suite.getelevar.com",
+  "shopify.cdnhost",
+  "shopify.country",
+  "shopify.currency",
+  "shopify.locale",
+  "shopify.paymentbutton.init",
+  "shopify.routes",
+  "shopify.routes.root",
+  "shopify.shop",
+  "shopify.signinwithshop.user",
+  "shopify.theme",
+  "shopify.theme.handle",
+  "shopify.theme.style",
+  "shots.dockerfile",
+  "static.xx.fbcdn.net",
+  "symbol.for",
+  "symbol.iterator",
+  "sys.webforms",
+  "t.accountid",
+  "t.agentid",
+  "t.called",
+  "t.cbtime",
+  "t.dataset",
+  "t.dl",
+  "t.end",
+  "t.ended",
+  "t.k7.ajax",
+  "t.lastsize",
+  "t.length",
+  "t.newreli",
+  "t.params",
+  "t.payload",
+  "t.run",
+  "t.runtime",
+  "t.src",
+  "t.tag",
+  "t.text",
+  "t.totalcbs",
+  "t.trustkey",
+  "t.twemoji",
+  "t.type",
+  "t.wpemoji",
+  "t.xhrguids",
+  "td.label",
+  "telecelglobal.co",
+  "telecelgroup.co",
+  "telecelgroup.com",
+  "telecelplay.io",
+  "termux.dev",
+  "text-editor.default",
+  "this.agentref",
+  "this.agentref.runtime",
+  "this.dt",
+  "this.ee",
+  "this.execute",
+  "this.file",
+  "this.generatetracepayload.bind",
+  "this.handler",
+  "this.metrics",
+  "this.onload",
+  "this.params",
+  "this.parsedorigin.sameorigin",
+  "this.run",
+  "this.sameorigin",
+  "this.sectiontracker.addsection",
+  "this.shouldgeneratetrace.bind",
+  "this.src",
+  "this.trackevent",
+  "token.split",
+  "tshop.com",
+  "ube.com",
+  "ul.tabs",
+  "unicorn-egg.myshopify.com",
+  "unpkg.com",
+  "up.com",
+  "url.searchparams.delete",
+  "use.fontawesome.com",
+  "v.register",
+  "video.pause",
+  "video.paused",
+  "video.play",
+  "w.location.search",
+  "webresource.axd",
+  "whisper.cpp",
+  "window.cdaaas",
+  "window.datalaye",
+  "window.datalayer",
+  "window.env",
+  "window.event",
+  "window.getglbid",
+  "window.grecaptcha",
+  "window.jsmainnav",
+  "window.localstorage.getitem",
+  "window.location.href",
+  "window.lodash",
+  "window.matchmedia",
+  "window.navigator.sendbeacon",
+  "window.onload",
+  "window.page",
+  "window.pages",
+  "window.pages.settings",
+  "window.performance.mark",
+  "window.require",
+  "window.searchandfilterpage.body",
+  "window.shopify",
+  "window.shopify.analytics.publish",
+  "window.shopify.paymentbutton.init",
+  "window.shopify.webmcp",
+  "window.shopifyanalytics.lib.page",
+  "wp-widget-recent-posts.default",
+  "wp.data",
+  "wp.data.plugins",
+  "www.boldgrid.com",
+  "www.concordvoice.com",
+  "www.ec",
+  "www.eco",
+  "www.econ",
+  "www.econe",
+  "www.econet",
+  "www.econeted",
+  "www.econetedit",
+  "www.econeteditora.co",
+  "www.econeteditora.com",
+  "www.econetsh",
+  "www.econetshop",
+  "www.econetsystem.com",
+  "www.econetwireless.com",
+  "www.fa",
+  "www.netonei",
+  "www.rheem",
+  "www.ruuddealer.com",
+  "www.tiktok.com",
+  "www.youtu",
+  "x.com",
+  "xhtml1-transitional.dtd",
+  "xuibutton.react",
+  "xuidialogbutton.react",
+  "ye.el",
+  "ye.zf",
+  "yoast.com",
+  "youtu.be"
  ],
  "ips": [
-  "74.159.123.178"
+  "18.3.1.1",
+  "31.13.73.36",
+  "4.19.0.1"
  ],
+ "carriers": {
+  "ex.message": [
+   "NetOne"
+  ],
+  "webresource.axd": [
+   "NetOne"
+  ],
+  "window.jsmainnav": [
+   "NetOne"
+  ],
+  "genericajax.asmx": [
+   "NetOne"
+  ],
+  "scriptresource.axd": [
+   "NetOne"
+  ],
+  "www.netonei": [
+   "NetOne"
+  ],
+  "console.log": [
+   "NetOne"
+  ],
+  "document.write": [
+   "NetOne"
+  ],
+  "sys.webforms": [
+   "NetOne"
+  ],
+  "document.head.outerhtml": [
+   "NetOne"
+  ],
+  "img.emoji": [
+   "Econet",
+   "NetOne"
+  ],
+  "t.twemoji": [
+   "NetOne"
+  ],
+  "player.vimeo.com": [
+   "NetOne"
+  ],
+  "r.supports": [
+   "NetOne"
+  ],
+  "json.parse": [
+   "Glo",
+   "NetOne"
+  ],
+  "api.w.org": [
+   "Econet",
+   "NetOne",
+   "Telecel"
+  ],
+  "r.supports.everything": [
+   "NetOne"
+  ],
+  "yoast.com": [
+   "NetOne",
+   "Telecel"
+  ],
+  "document.body.outerhtml": [
+   "NetOne"
+  ],
+  "oneintl.com": [
+   "NetOne"
+  ],
+  "s.w.org": [
+   "NetOne",
+   "Telecel"
+  ],
+  "t.wpemoji": [
+   "NetOne"
+  ],
+  "r.supports.flag": [
+   "NetOne"
+  ],
+  "r.source": [
+   "NetOne"
+  ],
+  "t.text": [
+   "NetOne"
+  ],
+  "window.searchandfilterpage.body": [
+   "NetOne"
+  ],
+  "fonts.go": [
+   "NetOne"
+  ],
+  "kit.fontawesome.com": [
+   "NetOne"
+  ],
+  "www.boldgrid.com": [
+   "NetOne"
+  ],
+  "ntl.com": [
+   "NetOne"
+  ],
+  "etoneintl.com": [
+   "NetOne"
+  ],
+  "navigator.platform": [
+   "Econet"
+  ],
+  "shopify.routes": [
+   "Econet"
+  ],
+  "window.shopify.paymentbutton.init": [
+   "Econet"
+  ],
+  "window.navigator.sendbeacon": [
+   "Econet",
+   "Glo"
+  ],
+  "document.prototype": [
+   "Econet"
+  ],
+  "hop.com": [
+   "Econet"
+  ],
+  "eventslistenerscript.src": [
+   "Econet"
+  ],
+  "autosizesscript.src": [
+   "Econet"
+  ],
+  "t.src": [
+   "Econet"
+  ],
+  "onetshop.com": [
+   "Econet"
+  ],
+  "shopify.shop": [
+   "Econet"
+  ],
+  "navigator.useragent": [
+   "Econet",
+   "NetOne"
+  ],
+  "shopify-buyer-consent.hidden": [
+   "Econet"
+  ],
+  "cdn.shopify.com": [
+   "Econet"
+  ],
+  "shopify.locale": [
+   "Econet"
+  ],
+  "e.requestid": [
+   "Econet",
+   "Glo"
+  ],
+  "shopify.theme.handle": [
+   "Econet"
+  ],
+  "op.com": [
+   "Econet"
+  ],
+  "www.econet": [
+   "Econet"
+  ],
+  "url.searchparams.delete": [
+   "Econet"
+  ],
+  "econetcontrols.myshopify.com": [
+   "Econet"
+  ],
+  "shopify.country": [
+   "Econet"
+  ],
+  "www.econetshop": [
+   "Econet"
+  ],
+  "shopify.cdnhost": [
+   "Econet"
+  ],
+  "autosizesscript.async": [
+   "Econet"
+  ],
+  "tshop.com": [
+   "Econet"
+  ],
+  "eventslistenerscript.async": [
+   "Econet"
+  ],
+  "document.head": [
+   "Econet"
+  ],
+  "w.location.search": [
+   "Econet"
+  ],
+  "symbol.for": [
+   "Econet"
+  ],
+  "t.type": [
+   "Econet"
+  ],
+  "window.performance.mark": [
+   "Econet",
+   "Glo"
+  ],
+  "json.stringify": [
+   "Airtel",
+   "Econet",
+   "Glo",
+   "Telecel"
+  ],
+  "www.econ": [
+   "Econet"
+  ],
+  "shopify.paymentbutton.init": [
+   "Econet"
+  ],
+  "window.shopify": [
+   "Econet"
+  ],
+  "r.settimeout": [
+   "Econet"
+  ],
+  "e.status": [
+   "Econet",
+   "Glo"
+  ],
+  "shopify.routes.root": [
+   "Econet"
+  ],
+  "window.shopifyanalytics.lib.page": [
+   "Econet"
+  ],
+  "egl200-1200x3.web": [
+   "Econet"
+  ],
+  "shopify.currency": [
+   "Econet"
+  ],
+  "extensions.shopifycdn.com": [
+   "Econet"
+  ],
+  "window.location.href": [
+   "Econet"
+  ],
+  "shopify.theme": [
+   "Econet"
+  ],
+  "netshop.com": [
+   "Econet"
+  ],
+  "e.errormsg": [
+   "Econet",
+   "Glo"
+  ],
+  "econetcontrols.mysh": [
+   "Econet"
+  ],
+  "shop.com": [
+   "Econet"
+  ],
+  "t.dataset": [
+   "Econet"
+  ],
+  "window.shopify.webmcp": [
+   "Econet"
+  ],
+  "www.econetsh": [
+   "Econet"
+  ],
+  "document.body": [
+   "Econet"
+  ],
+  "n.disconnect": [
+   "Econet"
+  ],
+  "shopify.signinwithshop.user": [
+   "Econet"
+  ],
+  "shopify.theme.style": [
+   "Econet"
+  ],
+  "e.message": [
+   "Econet"
+  ],
+  "www.eco": [
+   "Econet"
+  ],
+  "datalayer.push": [
+   "Econet",
+   "NetOne",
+   "Telecel"
+  ],
+  "services.netone.jp": [
+   "NetOne"
+  ],
+  "j.src": [
+   "NetOne"
+  ],
+  "j.async": [
+   "NetOne"
+  ],
+  "f.parentnode": [
+   "NetOne"
+  ],
+  "hrmos.co": [
+   "NetOne"
+  ],
+  "netoneis.service-now.com": [
+   "NetOne"
+  ],
+  "x.com": [
+   "NetOne",
+   "Telecel"
+  ],
+  "cx-portal-libra.netone.jp": [
+   "NetOne"
+  ],
+  "window.datalayer": [
+   "Econet",
+   "NetOne",
+   "Telecel"
+  ],
+  "netone.pr": [
+   "NetOne"
+  ],
+  "com.plumspzoo": [
+   "Econet"
+  ],
+  "group.com": [
+   "Telecel"
+  ],
+  "unpkg.com": [
+   "Telecel"
+  ],
+  "oup.com": [
+   "Telecel"
+  ],
+  "roup.com": [
+   "Telecel"
+  ],
+  "elgroup.com": [
+   "Telecel"
+  ],
+  "www.youtu": [
+   "Telecel"
+  ],
+  "link.style.cursor": [
+   "Telecel"
+  ],
+  "s.com": [
+   "Telecel"
+  ],
+  "ube.com": [
+   "Telecel"
+  ],
+  "up.com": [
+   "Telecel"
+  ],
+  "link.style": [
+   "Telecel"
+  ],
+  "e.clearrect": [
+   "Telecel"
+  ],
+  "lecelgroup.com": [
+   "Telecel"
+  ],
+  "link.title": [
+   "Telecel"
+  ],
+  "celgroup.com": [
+   "Telecel"
+  ],
+  "ecelgroup.com": [
+   "Telecel"
+  ],
+  "1000202014-768x512.web": [
+   "Telecel"
+  ],
+  "telecelgroup.co": [
+   "Telecel"
+  ],
+  "elecelgroup.com": [
+   "Telecel"
+  ],
+  "e.canvas.wid": [
+   "Telecel"
+  ],
+  "1x-1.jpg-1536x1024.we": [
+   "Telecel"
+  ],
+  "p.com": [
+   "Telecel"
+  ],
+  "lgroup.com": [
+   "Telecel"
+  ],
+  "breadcrumbs.yoast": [
+   "Telecel"
+  ],
+  "link.style.opacity": [
+   "Telecel"
+  ],
+  "sessionstorage.setitem": [
+   "Telecel"
+  ],
+  "dsc07434-2048x1535.jp": [
+   "Telecel"
+  ],
+  "www.rheem": [
+   "Econet"
+  ],
+  "www.econetsystem.com": [
+   "Econet"
+  ],
+  "em.com": [
+   "Econet"
+  ],
+  "cdn.jsdelivr.net": [
+   "Econet"
+  ],
+  "files.rh": [
+   "Econet"
+  ],
+  "gtm.start": [
+   "Econet"
+  ],
+  "rankmath.com": [
+   "Econet"
+  ],
+  "com.rheem": [
+   "Econet"
+  ],
+  "files.rheem": [
+   "Econet"
+  ],
+  "rheemlocal.com": [
+   "Econet"
+  ],
+  "image.default": [
+   "NetOne",
+   "Telecel"
+  ],
+  "text-editor.default": [
+   "NetOne",
+   "Telecel"
+  ],
+  "obal.com": [
+   "Telecel"
+  ],
+  "www.fa": [
+   "Telecel"
+  ],
+  "bal.com": [
+   "Telecel"
+  ],
+  "events.foreach": [
+   "Telecel"
+  ],
+  "g93.9fd.myftpupload.com": [
+   "Telecel"
+  ],
+  "odin-rounded-regular.otf": [
+   "Telecel"
+  ],
+  "elementskit-social-media.default": [
+   "Telecel"
+  ],
+  "ecelglobal.com": [
+   "Telecel"
+  ],
+  "lobal.com": [
+   "Telecel"
+  ],
+  "heading.default": [
+   "NetOne",
+   "Telecel"
+  ],
+  "kedin.com": [
+   "Telecel"
+  ],
+  "button.default": [
+   "Telecel"
+  ],
+  "asiprogram.com": [
+   "Telecel"
+  ],
+  "lglobal.com": [
+   "Telecel"
+  ],
+  "elementskit-heading.default": [
+   "Telecel"
+  ],
+  "nunito-regular.ttf": [
+   "Telecel"
+  ],
+  "ckgroundobserver.observe": [
+   "Telecel"
+  ],
+  "telecelgroup.com": [
+   "Telecel"
+  ],
+  "elglobal.com": [
+   "Telecel"
+  ],
+  "elecelglobal.com": [
+   "Telecel"
+  ],
+  "telecelplay.io": [
+   "Telecel"
+  ],
+  "global.com": [
+   "Telecel"
+  ],
+  "cme-logo-with-20yrs-for-website.png-1536x394.we": [
+   "Telecel"
+  ],
+  "nunito-bold.ttf": [
+   "Telecel"
+  ],
+  "telecelglobal.co": [
+   "Telecel"
+  ],
+  "g.gm": [
+   "Glo",
+   "Vodacom"
+  ],
+  "s.rxsize": [
+   "Glo",
+   "Vodacom"
+  ],
+  "this.dt": [
+   "Econet",
+   "Glo",
+   "NetOne",
+   "Vodacom"
+  ],
+  "t.accountid": [
+   "Glo",
+   "Vodacom"
+  ],
+  "math.floor": [
+   "Glo",
+   "Vodacom"
+  ],
+  "t.lastsize": [
+   "Econet",
+   "Glo",
+   "NetOne",
+   "Vodacom"
+  ],
+  "this.handler": [
+   "Glo",
+   "Vodacom"
+  ],
+  "this.parsedorigin.sameorigin": [
+   "Econet",
+   "Glo",
+   "NetOne",
+   "Vodacom"
+  ],
+  "c.mo.none": [
+   "Glo",
+   "Vodacom"
+  ],
+  "r.duration": [
+   "Glo",
+   "Vodacom"
+  ],
+  "r.name": [
+   "Glo",
+   "Vodacom"
+  ],
+  "e.push": [
+   "Econet",
+   "Glo",
+   "NetOne",
+   "Vodacom"
+  ],
+  "ye.el": [
+   "Glo",
+   "Vodacom"
+  ],
+  "this.sameorigin": [
+   "Econet",
+   "Glo",
+   "NetOne",
+   "Vodacom"
+  ],
+  "t.agentid": [
+   "Glo",
+   "Vodacom"
+  ],
+  "ye.zf": [
+   "Glo",
+   "Vodacom"
+  ],
+  "r.emit": [
+   "Glo",
+   "Vodacom"
+  ],
+  "this.agentref.runtime": [
+   "Glo",
+   "Vodacom"
+  ],
+  "t.ended": [
+   "Glo",
+   "Vodacom"
+  ],
+  "this.params": [
+   "Econet",
+   "Glo",
+   "NetOne",
+   "Vodacom"
+  ],
+  "this.agentref": [
+   "Glo",
+   "Vodacom"
+  ],
+  "t.trustkey": [
+   "Glo",
+   "Vodacom"
+  ],
+  "e.loaded": [
+   "Econet",
+   "Glo",
+   "NetOne",
+   "Vodacom"
+  ],
+  "t.end": [
+   "Glo",
+   "Vodacom"
+  ],
+  "t.newreli": [
+   "Glo",
+   "Vodacom"
+  ],
+  "g.ri": [
+   "Glo",
+   "Vodacom"
+  ],
+  "date.now": [
+   "Econet",
+   "Glo",
+   "NetOne",
+   "Vodacom"
+  ],
+  "t.k7.ajax": [
+   "Glo",
+   "Vodacom"
+  ],
+  "t.totalcbs": [
+   "Glo",
+   "Vodacom"
+  ],
+  "g.lr": [
+   "Glo",
+   "Vodacom"
+  ],
+  "s.headers": [
+   "Glo",
+   "Vodacom"
+  ],
+  "n.headers.get": [
+   "Glo",
+   "Vodacom"
+  ],
+  "t.params": [
+   "Glo",
+   "Vodacom"
+  ],
+  "t.called": [
+   "Glo",
+   "Vodacom"
+  ],
+  "this.ee": [
+   "Glo",
+   "Vodacom"
+  ],
+  "e.experimental.register": [
+   "Glo",
+   "Vodacom"
+  ],
+  "t.runtime": [
+   "Glo",
+   "Vodacom"
+  ],
+  "e.init.ajax": [
+   "Glo",
+   "Vodacom"
+  ],
+  "this.metrics": [
+   "Econet",
+   "Glo",
+   "NetOne",
+   "Vodacom"
+  ],
+  "g.gm.location.href": [
+   "Glo",
+   "Vodacom"
+  ],
+  "r.headers": [
+   "Econet",
+   "Glo",
+   "NetOne",
+   "Vodacom"
+  ],
+  "c.mo.failures": [
+   "Glo",
+   "Vodacom"
+  ],
+  "e.length": [
+   "Econet",
+   "Glo",
+   "NetOne",
+   "Vodacom"
+  ],
+  "r.starttime": [
+   "Glo",
+   "Vodacom"
+  ],
+  "c.mo.all": [
+   "Glo",
+   "Vodacom"
+  ],
+  "v.register": [
+   "Glo",
+   "Vodacom"
+  ],
+  "t.cbtime": [
+   "Glo",
+   "Vodacom"
+  ],
+  "s.targets": [
+   "Glo",
+   "Vodacom"
+  ],
+  "t.length": [
+   "Glo",
+   "Vodacom"
+  ],
+  "r.on": [
+   "Glo",
+   "Vodacom"
+  ],
+  "t.xhrguids": [
+   "Glo",
+   "Vodacom"
+  ],
+  "j.jt": [
+   "Glo",
+   "Vodacom"
+  ],
+  "xhtml1-transitional.dtd": [
+   "Econet"
+  ],
+  "netafrica.com": [
+   "Econet"
+  ],
+  "element.classlist.add": [
+   "Econet"
+  ],
+  "video.pause": [
+   "Econet"
+  ],
+  "rica.com": [
+   "Econet"
+  ],
+  "www.econetwireless.com": [
+   "Econet"
+  ],
+  "btn.innerhtml": [
+   "Econet"
+  ],
+  "element.classlist.remove": [
+   "Econet"
+  ],
+  "video.paused": [
+   "Econet"
+  ],
+  "active.addclass": [
+   "Econet"
+  ],
+  "ca.com": [
+   "Econet"
+  ],
+  "font-awesome.mi": [
+   "Econet"
+  ],
+  "this.src": [
+   "Econet"
+  ],
+  "his.src": [
+   "Econet"
+  ],
+  "video.play": [
+   "Econet"
+  ],
+  "location.hash": [
+   "Econet"
+  ],
+  "links.filter": [
+   "Econet"
+  ],
+  "ul.tabs": [
+   "Econet"
+  ],
+  "econet.climate": [
+   "Econet"
+  ],
+  "econet.cli": [
+   "Econet"
+  ],
+  "manager.com": [
+   "Econet"
+  ],
+  "descriptor.enumerable": [
+   "Econet"
+  ],
+  "use.fontawesome.com": [
+   "Econet"
+  ],
+  "a.contentwindow.document": [
+   "Econet"
+  ],
+  "window.lodash": [
+   "Econet"
+  ],
+  "symbol.iterator": [
+   "Econet"
+  ],
+  "document.cookie.split": [
+   "Econet"
+  ],
+  "econet.climate.nc": [
+   "Econet"
+  ],
+  "t.run": [
+   "Econet"
+  ],
+  "econet.clima": [
+   "Econet"
+  ],
+  "wp.data": [
+   "Econet"
+  ],
+  "d.innerhtml": [
+   "Econet"
+  ],
+  "nationalmesonet.us": [
+   "Econet"
+  ],
+  "wp.data.plugins": [
+   "Econet"
+  ],
+  "econet.climate.ncsu": [
+   "Econet"
+  ],
+  "props.length": [
+   "Econet"
+  ],
+  "www.econe": [
+   "Econet"
+  ],
+  "www.econeteditora.com": [
+   "Econet"
+  ],
+  "www.econeteditora.co": [
+   "Econet"
+  ],
+  "ria.combust": [
+   "Econet"
+  ],
+  "input.type": [
+   "Econet"
+  ],
+  "form.action": [
+   "Econet"
+  ],
+  "grupo.econete": [
+   "Econet"
+  ],
+  "window.datalaye": [
+   "Econet"
+  ],
+  "default.asp": [
+   "Econet"
+  ],
+  "ajax.send": [
+   "Econet"
+  ],
+  "www.ec": [
+   "Econet"
+  ],
+  "app.econe": [
+   "Econet"
+  ],
+  "www.econeted": [
+   "Econet"
+  ],
+  "www.econetedit": [
+   "Econet"
+  ],
+  "app.econet": [
+   "Econet"
+  ],
+  "form.method": [
+   "Econet"
+  ],
+  "om.br": [
+   "Econet"
+  ],
+  "app.econete": [
+   "Econet"
+  ],
+  "h.hj": [
+   "Econet"
+  ],
+  "www.tiktok.com": [
+   "NetOne"
+  ],
+  "window.localstorage.getitem": [
+   "NetOne"
+  ],
+  "window.matchmedia": [
+   "NetOne"
+  ],
+  "mql.matches": [
+   "NetOne"
+  ],
+  "om.net": [
+   "NetOne"
+  ],
+  "wp-widget-recent-posts.default": [
+   "NetOne"
+  ],
+  "location.hash.substring": [
+   "NetOne"
+  ],
+  "i.test": [
+   "NetOne"
+  ],
+  "internet-60mo-228x300.pn": [
+   "NetOne"
+  ],
+  "onecom.net": [
+   "NetOne"
+  ],
+  "gmpg.org": [
+   "NetOne"
+  ],
+  "ma.org": [
+   "NetOne"
+  ],
+  "com.net": [
+   "NetOne"
+  ],
+  "m.net": [
+   "NetOne"
+  ],
+  "youtu.be": [
+   "NetOne"
+  ],
+  "img.you": [
+   "NetOne"
+  ],
+  "www.ruuddealer.com": [
+   "Econet"
+  ],
+  "fetchdocument.aspx": [
+   "Econet"
+  ],
+  "globalimageserver.com": [
+   "Econet"
+  ],
+  "com.ruud": [
+   "Econet"
+  ],
+  "payload.refotp": [
+   "Airtel"
+  ],
+  "payload.msisdn": [
+   "Airtel"
+  ],
+  "res.status.tolowerc": [
+   "Airtel"
+  ],
+  "payload.hbbdevice": [
+   "Airtel"
+  ],
+  "math.imul": [
+   "Glo"
+  ],
+  "a.plans.filter": [
+   "Glo"
+  ],
+  "o.payload": [
+   "Glo"
+  ],
+  "promise.resolve": [
+   "Glo"
+  ],
+  "l.variantid": [
+   "Glo"
+  ],
+  "a.plans": [
+   "Glo"
+  ],
+  "s.then": [
+   "Glo"
+  ],
+  "o.status": [
+   "Glo"
+  ],
+  "l.direction": [
+   "Glo"
+  ],
+  "o.reason": [
+   "Glo"
+  ],
+  "s.push": [
+   "Glo"
+  ],
+  "api.kimonix.com": [
+   "Glo"
+  ],
+  "unicorn-egg.myshopify.com": [
+   "Glo"
+  ],
+  "window.shopify.analytics.publish": [
+   "Glo"
+  ],
+  "e.block.id": [
+   "Glo"
+  ],
+  "clientplatform.platform": [
+   "Glo"
+  ],
+  "this.sectiontracker.addsection": [
+   "Glo"
+  ],
+  "server.euka.ai": [
+   "Glo"
+  ],
+  "shopify-gtm-suite.getelevar.com": [
+   "Glo"
+  ],
+  "this.trackevent": [
+   "Glo"
+  ],
+  "n.id": [
+   "Glo"
+  ],
+  "b.next": [
+   "Glo"
+  ],
+  "h.next": [
+   "Glo"
+  ],
+  "a.pending": [
+   "Glo"
+  ],
+  "e.shared.pending": [
+   "Glo"
+  ],
+  "a.current": [
+   "Glo"
+  ],
+  "c.usecontext": [
+   "Glo"
+  ],
+  "e.type": [
+   "Glo"
+  ],
+  "c.payload": [
+   "Glo"
+  ],
+  "m.nex": [
+   "Glo"
+  ],
+  "f.tag": [
+   "Glo"
+  ],
+  "a.alternate": [
+   "Glo"
+  ],
+  "c.useeffect": [
+   "Glo"
+  ],
+  "e.tag": [
+   "Glo"
+  ],
+  "a.child.tag": [
+   "Glo"
+  ],
+  "window.pages": [
+   "Glo"
+  ],
+  "c.eventtime": [
+   "Glo"
+  ],
+  "t.payload": [
+   "Glo"
+  ],
+  "c.lane": [
+   "Glo"
+  ],
+  "c.lazy": [
+   "Glo"
+  ],
+  "f.callback": [
+   "Glo"
+  ],
+  "b.flags": [
+   "Glo"
+  ],
+  "f.message": [
+   "Glo"
+  ],
+  "f.comp": [
+   "Glo"
+  ],
+  "a.next": [
+   "Glo"
+  ],
+  "d.shared": [
+   "Glo"
+  ],
+  "f.stack": [
+   "Glo"
+  ],
+  "na.add": [
+   "Glo"
+  ],
+  "token.split": [
+   "Glo"
+  ],
+  "c.type": [
+   "Glo"
+  ],
+  "a.basestate": [
+   "Glo"
+  ],
+  "c.tag": [
+   "Glo"
+  ],
+  "f.payload": [
+   "Glo"
+  ],
+  "c.createref": [
+   "Glo"
+  ],
+  "g.next": [
+   "Glo"
+  ],
+  "getglbid.getcookie": [
+   "Glo"
+  ],
+  "a.child": [
+   "Glo"
+  ],
+  "e.updater": [
+   "Glo"
+  ],
+  "document.cookie.match": [
+   "Glo"
+  ],
+  "window.getglbid": [
+   "Glo"
+  ],
+  "e.effects": [
+   "Glo"
+  ],
+  "h.statenode.context": [
+   "Glo"
+  ],
+  "console.error": [
+   "Glo"
+  ],
+  "window.cdaaas": [
+   "Glo"
+  ],
+  "t.tag": [
+   "Glo"
+  ],
+  "a.memoizedst": [
+   "Glo"
+  ],
+  "m.next": [
+   "Glo"
+  ],
+  "e.basestate": [
+   "Glo"
+  ],
+  "window.pages.settings": [
+   "Glo"
+  ],
+  "b.name": [
+   "Glo"
+  ],
+  "f.lane": [
+   "Glo"
+  ],
+  "ent.cookie.match": [
+   "Glo"
+  ],
+  "b.type": [
+   "Glo"
+  ],
+  "array.isarray": [
+   "Glo"
+  ],
+  "h.statenode": [
+   "Glo"
+  ],
+  "l.next": [
+   "Glo"
+  ],
+  "a.lanes": [
+   "Glo"
+  ],
+  "d.return": [
+   "Glo"
+  ],
+  "b.value": [
+   "Glo"
+  ],
+  "f.eventtime": [
+   "Glo"
+  ],
+  "b.tag": [
+   "Glo"
+  ],
+  "a.flags": [
+   "Glo"
+  ],
+  "c.next": [
+   "Glo"
+  ],
+  "ca.bind": [
+   "Glo"
+  ],
+  "getglbid.parsejwt": [
+   "Glo"
+  ],
+  "a.nodename": [
+   "Glo"
+  ],
+  "b.payload": [
+   "Glo"
+  ],
+  "c.la": [
+   "Glo"
+  ],
+  "a.dehydrated": [
+   "Glo"
+  ],
+  "b.child": [
+   "Glo"
+  ],
+  "window.grecaptcha": [
+   "Glo"
+  ],
+  "b.statenode": [
+   "Glo"
+  ],
+  "b.alternate": [
+   "Glo"
+  ],
+  "a.effects": [
+   "Glo"
+  ],
+  "n.flags": [
+   "Glo"
+  ],
+  "h.push": [
+   "Glo"
+  ],
+  "f.next": [
+   "Glo"
+  ],
+  "n.call": [
+   "Glo"
+  ],
+  "base64url.replace": [
+   "Glo"
+  ],
+  "e.callback": [
+   "Glo"
+  ],
+  "c.callback": [
+   "Glo"
+  ],
+  "h.type": [
+   "Glo"
+  ],
+  "getglbid.handle": [
+   "Glo"
+  ],
+  "b.callback": [
+   "Glo"
+  ],
+  "ha.component": [
+   "Glo"
+  ],
+  "window.page": [
+   "Glo"
+  ],
+  "d.basestate": [
+   "Glo"
+  ],
+  "b.context": [
+   "Glo"
+  ],
+  "a.consumer": [
+   "Glo"
+  ],
+  "c.charcodeat": [
+   "Glo"
+  ],
+  "a.render": [
+   "Glo"
+  ],
+  "a.shared": [
+   "Glo"
+  ],
+  "a.type": [
+   "Glo"
+  ],
+  "c.forwardref": [
+   "Glo"
+  ],
+  "c.memo": [
+   "Glo"
+  ],
+  "d.effects": [
+   "Glo"
+  ],
+  "a.statenode": [
+   "Glo"
+  ],
+  "b.stack": [
+   "Glo"
+  ],
+  "payload.globoid": [
+   "Glo"
+  ],
+  "a.child.statenode": [
+   "Glo"
+  ],
+  "h.return": [
+   "Glo"
+  ],
+  "i.headers": [
+   "Econet",
+   "NetOne"
+  ],
+  "r.trustkey": [
+   "Econet",
+   "NetOne"
+  ],
+  "this.onload": [
+   "Econet",
+   "NetOne"
+  ],
+  "r.agentid": [
+   "Econet",
+   "NetOne"
+  ],
+  "c.if": [
+   "Econet",
+   "NetOne"
+  ],
+  "-this.xhrcbstart": [
+   "Econet",
+   "NetOne"
+  ],
+  "i.xpid": [
+   "Econet",
+   "NetOne"
+  ],
+  "this.generatetracepayload.bind": [
+   "Econet",
+   "NetOne"
+  ],
+  "e.bytelength": [
+   "Econet",
+   "NetOne"
+  ],
+  "this.shouldgeneratetrace.bind": [
+   "Econet",
+   "NetOne"
+  ],
+  "r.accountid": [
+   "Econet",
+   "NetOne"
+  ],
+  "t.dl": [
+   "Econet",
+   "NetOne"
+  ],
+  "e.size": [
+   "Econet",
+   "NetOne"
+  ],
+  "response.payload.emailaddresses.length": [
+   "Telkom"
+  ],
+  "response.resultcode": [
+   "Telkom"
+  ],
+  "response.payload": [
+   "Telkom"
+  ],
+  "4.19.0.1": [
+   "Econet"
+  ],
+  "18.3.1.1": [
+   "Econet"
+  ]
+ },
  "sources": [
   {
-   "url": "https://www.xero.com/?msockid=06e9b3baf4026dc50c58ab88f5746cc4",
-   "domains": 24,
+   "url": "https://my.netoneintl.com/",
+   "domains": 9,
    "ips": 0
   },
   {
@@ -316,28 +1932,33 @@
    "ips": 0
   },
   {
-   "url": "https://my.netoneintl.com/",
-   "domains": 9,
-   "ips": 0
-  },
-  {
-   "url": "https://netoneintl.com/about/",
-   "domains": 20,
-   "ips": 0
-  },
-  {
-   "url": "https://www.netone.co.zw/",
-   "domains": 7,
-   "ips": 0
-  },
-  {
    "url": "https://my.netoneintl.com/SSO",
    "domains": 8,
    "ips": 0
   },
   {
-   "url": "https://netoneus.com/",
-   "domains": 2,
+   "url": "https://www.econetshop.com/",
+   "domains": 58,
+   "ips": 0
+  },
+  {
+   "url": "https://www.netone.co.jp/",
+   "domains": 11,
+   "ips": 0
+  },
+  {
+   "url": "https://www.econet24.com/",
+   "domains": 1,
+   "ips": 0
+  },
+  {
+   "url": "https://www.netone.co.jp/english/",
+   "domains": 7,
+   "ips": 0
+  },
+  {
+   "url": "https://telecelgroup.com/",
+   "domains": 32,
    "ips": 0
   },
   {
@@ -351,13 +1972,13 @@
    "ips": 0
   },
   {
-   "url": "https://www.econet24.com/",
-   "domains": 1,
+   "url": "https://telecelglobal.com/",
+   "domains": 32,
    "ips": 0
   },
   {
-   "url": "https://www.econeteditora.com.br/",
-   "domains": 22,
+   "url": "https://www.vodacom.co.za/",
+   "domains": 52,
    "ips": 0
   },
   {
@@ -366,97 +1987,158 @@
    "ips": 0
   },
   {
+   "url": "https://telecelgroup.com/about-us/",
+   "domains": 26,
+   "ips": 0
+  },
+  {
+   "url": "https://econet.climate.ncsu.edu/",
+   "domains": 22,
+   "ips": 2
+  },
+  {
+   "url": "https://www.econeteditora.com.br/",
+   "domains": 22,
+   "ips": 0
+  },
+  {
+   "url": "https://www.netone.co.zw/about",
+   "domains": 4,
+   "ips": 0
+  },
+  {
+   "url": "https://netoneintl.com/about/",
+   "domains": 20,
+   "ips": 0
+  },
+  {
+   "url": "https://netonecom.net/",
+   "domains": 15,
+   "ips": 0
+  },
+  {
+   "url": "https://www.netone.co.zw/",
+   "domains": 7,
+   "ips": 0
+  },
+  {
    "url": "https://www.ruud.com/econetconnect/",
    "domains": 4,
    "ips": 0
   },
   {
-   "url": "https://www.ruud.com/econet/",
-   "domains": 1,
-   "ips": 0
-  },
-  {
-   "url": "https://www.cloudflare.com/learning/ssl/what-is-sni/",
+   "url": "https://www.airtel.com.ng/nin/index.html",
    "domains": 5,
    "ips": 0
   },
   {
-   "url": "https://en.wikipedia.org/wiki/Server_Name_Indication",
-   "domains": 25,
+   "url": "https://www.blm.gov/services/land-records/glo",
+   "domains": 52,
    "ips": 0
   },
   {
-   "url": "https://www.geeksforgeeks.org/computer-networks/what-is-server-name-indication-sni/",
-   "domains": 10,
-   "ips": 1
-  },
-  {
-   "url": "https://sni.org/",
-   "domains": 34,
+   "url": "https://www.gloskinbeauty.com/",
+   "domains": 16,
    "ips": 0
   },
   {
-   "url": "https://www.snicompanies.com/",
-   "domains": 27,
+   "url": "https://www.godsloveovercomes.com/",
+   "domains": 16,
    "ips": 0
   },
   {
-   "url": "https://www.okta.com/identity-101/sni/",
-   "domains": 10,
+   "url": "https://www.godsloveovercomes.com/collections/glo-kingdom-essential",
+   "domains": 16,
    "ips": 0
   },
   {
-   "url": "https://knowledge.digicert.com/quovadis/ssl-certificates/ssl-general-topics/what-is-sni-server-name-indication",
-   "domains": 1,
+   "url": "https://www.globo.com/",
+   "domains": 101,
    "ips": 0
   },
   {
-   "url": "https://raw.githubusercontent.com/mfazrinizar/FazScan/fb14c9454ff3ae30a8d36703286986a1d3928958/fzr.txt",
-   "domains": 61,
+   "url": "https://www.xero.com/?msockid=03e19fbf951d63cb3895878d941262e7",
+   "domains": 24,
    "ips": 0
   },
   {
-   "url": "https://raw.githubusercontent.com/asyraffff/Open-Source-Ruby-and-Rails-Apps/bb925eed8188b3588324499467f1feb2804482db/README.md",
-   "domains": 47,
+   "url": "https://api.github.com/repos/randomchaos7800-hub/kato/readme",
+   "domains": 9,
    "ips": 0
   },
   {
-   "url": "https://raw.githubusercontent.com/kujian/githubTrending/79898f6ca7a11ea1ef1c2b2f6f6220ddf6dfc7af/2021/07/05.md",
+   "url": "https://api.github.com/repos/Dakes/Kohaku/readme",
    "domains": 7,
    "ips": 0
   },
   {
-   "url": "https://raw.githubusercontent.com/mfazrinizar/FazScan/fb14c9454ff3ae30a8d36703286986a1d3928958/Support/fzr.txt",
-   "domains": 61,
+   "url": "https://api.github.com/repos/dikeckaan/flutter-sni-bughost-checker/readme",
+   "domains": 1,
    "ips": 0
   },
   {
-   "url": "https://raw.githubusercontent.com/cirosantilli/expired-domain-names-by-day-2024/7513ce8690e9c92eafb67a37ad07bf6023f4e420/11/09/47",
-   "domains": 2000,
+   "url": "https://api.github.com/repos/Concord-Voice/Feedback/readme",
+   "domains": 2,
    "ips": 0
   },
   {
-   "url": "https://raw.githubusercontent.com/kujian/githubTrending/79898f6ca7a11ea1ef1c2b2f6f6220ddf6dfc7af/2021/07/02.md",
+   "url": "https://api.github.com/repos/bell-kevin/testingRandomNumbers/readme",
    "domains": 5,
+   "ips": 0
+  },
+  {
+   "url": "https://api.github.com/repos/ncasias/fb/readme",
+   "domains": 36,
+   "ips": 1
+  },
+  {
+   "url": "https://api.github.com/repos/Cenius-ai/bugtracker-django/readme",
+   "domains": 2,
+   "ips": 0
+  },
+  {
+   "url": "https://api.github.com/repos/allenwu-blip/listsift/readme",
+   "domains": 3,
+   "ips": 0
+  },
+  {
+   "url": "https://my.telkom.co.za/",
+   "domains": 3,
    "ips": 0
   }
  ],
+ "pages_read": 160,
  "log": [
-  "ddg zero rated websites Zimbabwe E: 0 links",
-  "mojeek zero rated websites Zimbabwe E: 0 links",
-  "bing zero rated websites Zimbabwe E: 8 links",
-  "ddg NetOne zero rated sites Zimbab: 0 links",
-  "mojeek NetOne zero rated sites Zimbab: 0 links",
-  "bing NetOne zero rated sites Zimbab: 8 links",
-  "ddg Econet free browsing sites lis: 0 links",
-  "mojeek Econet free browsing sites lis: 0 links",
-  "bing Econet free browsing sites lis: 8 links",
-  "ddg SNI bug host Zimbabwe NetOne E: 0 links",
-  "mojeek SNI bug host Zimbabwe NetOne E: 0 links",
-  "bing SNI bug host Zimbabwe NetOne E: 8 links",
-  "ddg zero rated apps Zimbabwe banks: 0 links",
-  "mojeek zero rated apps Zimbabwe banks: 0 links",
-  "bing zero rated apps Zimbabwe banks: 8 links"
+  "ddg/w Econet Zimbabwe zero rated w: 0",
+  "mojeek/w Econet Zimbabwe zero rated w: 0",
+  "bing/w Econet Zimbabwe zero rated w: 10",
+  "ddg/m Econet Zimbabwe zero rated w: 0",
+  "mojeek/m Econet Zimbabwe zero rated w: 0",
+  "bing/m Econet Zimbabwe zero rated w: 10",
+  "ddg/w Econet Zimbabwe sni bug host: 0",
+  "mojeek/w Econet Zimbabwe sni bug host: 0",
+  "bing/w Econet Zimbabwe sni bug host: 10",
+  "ddg/m Econet Zimbabwe sni bug host: 0",
+  "mojeek/m Econet Zimbabwe sni bug host: 0",
+  "bing/m Econet Zimbabwe sni bug host: 10",
+  "ddg/w Econet free browsing hosts p: 0",
+  "mojeek/w Econet free browsing hosts p: 0",
+  "bing/w Econet free browsing hosts p: 10",
+  "ddg/m Econet free browsing hosts p: 0",
+  "mojeek/m Econet free browsing hosts p: 0",
+  "bing/m Econet free browsing hosts p: 10",
+  "ddg/w Econet ip address bug host s: 0",
+  "mojeek/w Econet ip address bug host s: 0",
+  "bing/w Econet ip address bug host s: 10",
+  "ddg/m Econet ip address bug host s: 0",
+  "mojeek/m Econet ip address bug host s: 0",
+  "bing/m Econet ip address bug host s: 10",
+  "ddg/w NetOne Zimbabwe zero rated w: 0",
+  "mojeek/w NetOne Zimbabwe zero rated w: 0",
+  "bing/w NetOne Zimbabwe zero rated w: 10",
+  "ddg/m NetOne Zimbabwe zero rated w: 0",
+  "mojeek/m NetOne Zimbabwe zero rated w: 0",
+  "bing/m NetOne Zimbabwe zero rated w: 10"
  ],
- "updated": 1797490764
+ "updated": 1797505964
 }
