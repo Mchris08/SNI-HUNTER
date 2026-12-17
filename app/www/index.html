@@ -65,7 +65,7 @@ body.hasann #msgs{height:calc(100vh - 262px)}
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const P=()=>window.Capacitor&&Capacitor.Plugins&&Capacitor.Plugins.CarrierTest;
-const cfg=()=>({repo:localStorage.repo||'Mchris08/SNI-HUNTER',tok:localStorage.tok||''});
+const cfg=()=>({repo:localStorage.repo||'Mchris08/SNI-HUNTER',tok:''});
 const UID=localStorage.uid||(localStorage.uid=Math.random().toString(36).slice(2,10));
 let CFG=JSON.parse(localStorage.cfgc||'{}');
 function toast(t){let e=$('#toast');if(!e){e=document.createElement('div');e.id='toast';document.body.appendChild(e)}e.textContent=t;e.style.display='block';clearTimeout(window._tt);window._tt=setTimeout(()=>e.style.display='none',2200)}
@@ -205,7 +205,7 @@ grp.forEach((d,k)=>{all.add(d);res[k].filter(s=>(certDate[s]||0)>=cut).sort((a,b
 window.found=[...all].sort();o.textContent=`${window.found.length} hosts from ${dl.length} domains\n`+window.found.join('\n')}
 function subsView(){$('#m').innerHTML=SEG()+`<div class=c><b>Auto subdomain finder</b><br><small>Collects domains from the scan results, web discoveries and known lists, then finds their recent subdomains. No typing needed.</small></div><button class=b onclick=autoSubs()>🔎 Auto-find subdomains</button><input id=d placeholder="Optional: add your own domains, comma separated"><select onchange="localStorage.fresh=this.value"><option value=30>Certificates issued in last 30 days</option><option value=90>Last 90 days</option><option value=180 selected>Last 180 days</option><option value=365>Last year</option><option value=0>Any date</option></select>${testOpts()}<button class=b onclick=simFound()>📶 Test found hosts on SIM</button><div class=row><button class="b g" onclick="copyText($('#o').textContent)">📋 Copy list</button></div><pre id=o style="white-space:pre-wrap"></pre>`}
 const tabs=['Home','Hosts','Tools','Chat','More'];let cur='Home';let tsub='SIM test',msub='Menu';
-const SEG=()=>segBar(['SIM test','Subdomains','Payload'],tsub,'setTsub');
+const SEG=()=>segBar(['SIM test','Payload'],tsub,'setTsub');
 function setTsub(x){tsub=x;toolsView()}
 async function loadPages(){try{return await gh('data/discovery_pages.json')}catch(e){return []}}
 function myList(){const my=JSON.parse(localStorage.myzr||'[]');return my.length?`<div class=c><b>My zero-rated hosts (${my.length})</b></div>`+my.map(x=>`<div class=c>${esc(x.host)} <small>${esc(x.carrier)}</small></div>`).join(''):''}
@@ -229,7 +229,7 @@ async function testShown(){const hs=(window.shown||[]).slice(0,40).map(h=>h.host
 try{if(!window.sim)try{window.sim=await P().info()}catch(e){}const r=await simTest(hs);if(mode=='no-balance'&&r.control_ok){toast('You still have data: not valid for zero-rating');return}
 r.results.forEach(x=>setLv(x.host,x,mode));toast(r.results.filter(x=>x.ok).length+'/'+hs.length+' connect');drawHosts()}catch(e){toast(e.message)}}
 async function hostsView(){const m=$('#m');m.innerHTML='Loading...';let d;
-try{d=await loadHosts()}catch(e){m.innerHTML=`<div class=c>Could not load hosts (${esc(e.message)}). Check the repo name in More > Settings. The repo must be public, or add a GitHub token there. After your first push, open GitHub > Actions > "Scan hosts" and wait for it to finish.</div>`;return}
+try{d=await loadHosts()}catch(e){m.innerHTML=`<div class=c>Could not load hosts. Check your internet connection and try again.</div>`;return}
 const ccs=[...new Set(d.hosts.map(x=>x.country))].sort();
 m.innerHTML=`<div class=c>${d.hosts.length} working hosts. ${d.updated?'Updated '+ago(d.updated*1000):'No scan has finished yet.'} ${d.offline?'(offline cache)':''}${d.stats?`<br><small class=mut>🆕 ${d.stats.new7} new this week · 🌍 web search: ${d.stats.web&&!d.stats.web.error&&d.stats.web.sources?d.stats.web.domains+' domains, '+d.stats.web.ips+' IPs from '+d.stats.web.sources+' pages':'found nothing'}</small>`:''}</div>
 <select id=cc><option value="">All countries</option>${ccs.map(c=>`<option>${c}</option>`).join('')}</select><select id=so><option value=new>Newest first</option><option value="">Best score first</option></select><input id=q placeholder="search host"><input id=ms type=number placeholder="min score">${testOpts()}<button class=b onclick=testShown()>📶 Test shown hosts on SIM</button><div id=l></div><div id=vip></div>`;
@@ -251,7 +251,7 @@ if(mode=='no-balance'&&r.control_ok){$('#o').textContent='Control host connected
 r.results.forEach(x=>setLv(x.host,x,mode));
 const g=r.results.filter(x=>x.ok),dn=r.results.filter(x=>x.dns===false).length;
 $('#o').innerHTML=`<div class=c><b>${g.length}/${r.results.length} connected</b> (${mode}, ${localStorage.tm||'tls'}, ${dn} DNS failures)</div>`+g.map(x=>`<div class=c>${esc(x.host)}<span class=s style="font-size:11px">${x.ms}ms</span></div>`).join('')}catch(e){$('#o').textContent='Error: '+e.message}}
-function toolsView(){({'SIM test':carrierView,Finder:finderView,Subdomains:subsView,Payload:payloadView})[tsub]()}
+function toolsView(){({'SIM test':carrierView,Payload:payloadView})[tsub]()}
 const FAQ0=[{q:'What is an SNI host?',a:'A domain name sent during the TLS handshake. Some carriers treat traffic to certain domains as free (zero-rated).'},{q:'How do I test a host?',a:'Open Hosts and tap Test on SIM. For a zero-rating test use No balance mode: the app also tests a control site that must fail.'},{q:'Why did a host fail?',a:'It may not be free on your carrier, DNS may be blocked at zero balance, or it may only work on port 80. Try the HTTP method.'},{q:'Can I share a host I found?',a:'Yes. Go to More > Submit a working host.'},{q:'Is a host guaranteed to be free?',a:'No. Carriers change zero-rating without notice, so always test on your own SIM.'}];
 async function submitHost(){const host=$('#sh').value.trim().toLowerCase(),car=$('#sc').value.trim(),note=$('#sn').value.trim();if(!/^[a-z0-9.-]+\.[a-z]{2,}$/.test(host)){toast('Enter a valid host');return}
 try{if(fb()){await fpost('subs',{host,carrier:car,note:note.slice(0,200),n:localStorage.nick||'User',u:UID,ts:Date.now()});toast('Sent to admin ✓');msub='Menu';moreView()}
@@ -263,7 +263,7 @@ const back=`<button class="b g" onclick="msub='Menu';moreView()">← Back</butto
 if(msub=='Submit'){m.innerHTML=back+`<div class=c><b>Found a working host?</b><br><small>Send it to the admin for checking. Tell us the carrier and what it worked on.</small></div><input id=sh placeholder="host e.g. example.co.zw"><input id=sc placeholder="Carrier (Econet, NetOne...)" value="${esc((window.sim&&sim.carrier)||'')}"><textarea id=sn placeholder="Note (optional)"></textarea><button class=b onclick=submitHost()>📤 Send host</button>`}
 if(msub=='FAQ'){const q=(CFG.faq&&CFG.faq.length)?CFG.faq:FAQ0;m.innerHTML=back+q.map(f=>`<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('')}
 if(msub=='Support'){m.innerHTML=back+`<div class=c><b>Support</b></div>${supportHTML()}<div class=c><b>Follow us</b></div><div class=c>${socialsHTML()}</div>`}
-if(msub=='Settings'){const c=cfg();m.innerHTML=back+`<input id=a value="${esc(c.repo)}" placeholder="owner/repo"><input id=t value="${esc(c.tok)}" placeholder="GitHub token (only if repo is private)"><input id=nn value="${esc(localStorage.nick||'')}" placeholder="Chat nickname"><button class=b onclick="localStorage.repo=$('#a').value.trim();localStorage.tok=$('#t').value.trim();if($('#nn').value.trim())localStorage.nick=$('#nn').value.trim().replace(/admin/ig,'user');toast('Saved ✓');msub='Menu';moreView()">Save</button>`}}
+if(msub=='Settings'){const c=cfg();m.innerHTML=back+`<input id=nn value="${esc(localStorage.nick||'')}" placeholder="Chat nickname"><button class=b onclick="delete localStorage.tok;if($('#nn').value.trim())localStorage.nick=$('#nn').value.trim().replace(/admin/ig,'user');toast('Saved ✓');msub='Menu';moreView()">Save</button>`}}
 let gi=0;
 const GD=[
 {e:'👋',t:'Welcome to SNIHunter',d:'Find, test and share working SNI hosts and zero-rated sites for your own SIM. This quick tour takes about a minute.',m:`<div class=mk style="text-align:center"><img src=logo.png onerror="this.remove()" style="width:60px;border-radius:16px"><div style="font-weight:800;font-size:17px;margin-top:6px">SNIHunter</div><small class=mut>🌐 Hosts · 🧰 Tools · 💬 Chat</small></div>`},
