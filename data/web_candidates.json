@@ -1,7 +1,6 @@
 {
  "domains": [
   "-this.xhrcbstart",
-  "24.length",
   "a.alternate",
   "a.basestate",
   "a.child",
@@ -28,14 +27,11 @@
   "a.statenode",
   "a.status",
   "a.type",
-  "active.addclass",
   "ajax.send",
   "api.kimonix.com",
-  "api.securityscorecards.dev",
   "app.econe",
   "app.econet",
   "app.econete",
-  "app.tradeaxiopro.com",
   "arguments.length",
   "array.isarray",
   "assert.areequal",
@@ -44,14 +40,12 @@
   "autosizesscript.src",
   "b.alternate",
   "b.callback",
-  "b.charat",
   "b.child",
   "b.classname",
   "b.classname.replace",
   "b.context",
   "b.flags",
   "b.handle",
-  "b.length",
   "b.name",
   "b.next",
   "b.payload",
@@ -59,25 +53,15 @@
   "b.statenode",
   "b.tag",
   "b.type",
-  "b.ue",
-  "b.ue.ssw",
   "b.value",
   "base64url.replace",
   "body.plugin",
-  "bounty.wormhole.com",
-  "btn.innerhtml",
-  "bugbounty.bnbchain.org",
-  "bugbounty.livesport.eu",
   "bugs.pocetude.com",
   "bugs.reowls.de",
   "c.callback",
   "c.charcodeat",
-  "c.cordova",
-  "c.cordova.platformid",
   "c.createref",
-  "c.dct",
   "c.eventtime",
-  "c.evt",
   "c.forwardref",
   "c.if",
   "c.la",
@@ -89,13 +73,11 @@
   "c.mo.none",
   "c.next",
   "c.payload",
-  "c.send",
   "c.tag",
   "c.type",
   "c.usecontext",
   "c.useeffect",
   "ca.bind",
-  "ca.com",
   "cdn.jsdelivr.net",
   "cdn.shopify.com",
   "cenius.ai",
@@ -106,26 +88,20 @@
   "com.rheem",
   "com.ruud",
   "com.termux",
+  "com.wixpress.pricingplans.automations.v1.specs",
   "concordvoice.com",
   "console.error",
+  "console.log",
   "console.warn",
-  "crownmedia-vm.akamaized.net",
   "d.basestate",
   "d.effects",
-  "d.event",
-  "d.event.isstub",
   "d.return",
   "d.shared",
+  "datalayer.push",
   "date.now",
-  "deeper.io",
   "default.asp",
-  "developers.happeo.com",
-  "docs.obol.org",
-  "docs.range.org",
   "docs.sigstore.dev",
-  "docs.ticko.xyz",
   "document.body",
-  "document.body.classlist.remove",
   "document.cookie.match",
   "document.head",
   "document.prototype",
@@ -135,28 +111,17 @@
   "e.body",
   "e.bytelength",
   "e.callback",
-  "e.category",
-  "e.datas",
   "e.effects",
-  "e.errorcode",
   "e.errormsg",
   "e.experimental.register",
-  "e.extrainfo",
-  "e.httpmethod",
   "e.init.ajax",
   "e.length",
   "e.loaded",
   "e.message",
-  "e.module",
-  "e.name",
-  "e.network",
   "e.onclick",
   "e.onkeydown",
-  "e.page",
-  "e.payload",
   "e.push",
   "e.readystate",
-  "e.reportpath",
   "e.requestid",
   "e.shared.pending",
   "e.size",
@@ -164,12 +129,9 @@
   "e.tag",
   "e.type",
   "e.updater",
-  "e.url",
   "econetcontrols.mysh",
   "econetcontrols.myshopify.com",
   "egl200-1200x3.web",
-  "element.classlist.add",
-  "element.classlist.remove",
   "em.com",
   "ent.cookie.match",
   "eventslistenerscript.async",
@@ -183,16 +145,16 @@
   "f.lane",
   "f.message",
   "f.next",
+  "f.parentnod",
   "f.payload",
   "f.stack",
   "f.tag",
-  "fetchdocument.aspx",
+  "feedback.local.ndjson",
   "files.rh",
   "files.rheem",
-  "fintual.com",
-  "font-awesome.mi",
   "form.action",
   "form.method",
+  "freestar.config",
   "g.gm",
   "g.gm.location.href",
   "g.lr",
@@ -201,7 +163,6 @@
   "getglbid.getcookie",
   "getglbid.handle",
   "getglbid.parsejwt",
-  "globalimageserver.com",
   "grupo.econete",
   "gtm.start",
   "h.hj",
@@ -212,25 +173,18 @@
   "h.statenode.context",
   "h.type",
   "ha.component",
-  "his.src",
   "hop.com",
-  "hunt.selfhostedbykeiko.workers.dev",
-  "i.currency",
-  "i.etag",
   "i.headers",
-  "i.href",
-  "i.language",
-  "i.pagepath",
-  "i.region",
   "i.test",
-  "i.timestamp",
-  "i.timezone",
   "i.xpid",
   "iant.length",
   "img.emoji",
   "img.shields.io",
   "input.type",
+  "j.async",
+  "j.ht",
   "j.jt",
+  "j.src",
   "json.parse",
   "json.stringify",
   "kato-reminders.timer",
@@ -242,68 +196,49 @@
   "l.direction",
   "l.next",
   "l.variantid",
-  "links.filter",
-  "location.hash",
-  "loox.app",
+  "list.mbox",
   "m.nex",
   "m.next",
   "math.floor",
   "math.imul",
-  "modal.innerhtml",
+  "modernizr.adfree",
   "n.call",
   "n.disconnect",
+  "n.dl",
   "n.flags",
   "n.headers.get",
   "n.id",
-  "n.length",
+  "n.on",
   "na.add",
   "navigator.platform",
-  "navigator.sendbeacon",
-  "navigator.serviceworker.controller",
   "navigator.useragent",
-  "netafrica.com",
   "netshop.com",
+  "news.ycombinator.com",
   "o.readystate",
-  "o.type",
-  "object.assign",
-  "obol.org",
   "om.br",
   "onetshop.com",
   "op.com",
   "p.async",
-  "p.errorcode",
-  "p.errormsg",
-  "p.module",
-  "p.payload",
   "p.readystate",
   "p.src",
-  "p.url",
   "payload.data",
   "payload.globoid",
   "payload.headers",
   "payload.urlstring",
-  "programs.csv",
   "promise.resolve",
-  "pyrex-home.myshopify.com",
-  "q.indexof",
   "q.onloadend",
   "q.open",
   "q.send",
   "r.accountid",
   "r.agentid",
-  "r.currency",
   "r.duration",
   "r.emit",
-  "r.etag",
   "r.headers",
-  "r.language",
-  "r.mallid",
   "r.name",
   "r.plans",
   "r.plans.filter",
   "r.settimeout",
   "r.starttime",
-  "r.timezone",
   "r.trustkey",
   "rankmath.com",
   "response.hea",
@@ -312,7 +247,6 @@
   "response.resultcode",
   "rheemlocal.com",
   "ria.combust",
-  "rica.com",
   "rng.next",
   "rng.nextint",
   "rust-toolchain.toml",
@@ -321,9 +255,6 @@
   "s.rxsize",
   "s.targets",
   "s.then",
-  "se.norma",
-  "security.govee.com",
-  "securityscorecards.dev",
   "server.euka.ai",
   "serverjsasyncloader.execute",
   "serverjsasyncloader.file",
@@ -348,8 +279,7 @@
   "shopify.theme.handle",
   "shopify.theme.style",
   "shots.dockerfile",
-  "spectrocoin.com",
-  "static-ah.xhcdn.com",
+  "specs.membership",
   "static.xx.fbcdn.net",
   "symbol.for",
   "t.accountid",
@@ -363,12 +293,10 @@
   "t.k7.ajax",
   "t.lastsize",
   "t.length",
-  "t.mallid",
   "t.newreli",
   "t.params",
   "t.payload",
   "t.referrer",
-  "t.remove",
   "t.runtime",
   "t.search",
   "t.src",
@@ -377,11 +305,9 @@
   "t.trustkey",
   "t.type",
   "t.xhrguids",
-  "taps.im",
   "td.label",
+  "teachnine.com",
   "termux.dev",
-  "this.adelement",
-  "this.adsize",
   "this.agentref",
   "this.agentref.runtime",
   "this.dt",
@@ -397,24 +323,16 @@
   "this.run",
   "this.sameorigin",
   "this.sectiontracker.addsection",
-  "this.service",
   "this.shouldgeneratetrace.bind",
-  "this.src",
   "this.trackevent",
-  "this.type",
+  "this.xhrcbstart",
   "token.split",
   "tshop.com",
-  "ul.tabs",
+  "u.if",
   "unicorn-egg.myshopify.com",
   "url.searchparams.delete",
   "v.register",
-  "video.pause",
-  "video.paused",
-  "video.play",
   "w.location.search",
-  "wh.pagelang",
-  "wh.shared",
-  "wh.shared.istest",
   "whisper.cpp",
   "window.cdaaas",
   "window.datalaye",
@@ -429,19 +347,12 @@
   "window.pages",
   "window.pages.settings",
   "window.performance.mark",
-  "window.pinbridge",
   "window.require",
   "window.shopify",
   "window.shopify.analytics.publish",
   "window.shopify.paymentbutton.init",
   "window.shopify.webmcp",
   "window.shopifyanalytics.lib.page",
-  "www.adspower.com",
-  "www.algonexus.trade",
-  "www.aspora.com",
-  "www.bitfinex.com",
-  "www.bytefederal.com",
-  "www.coderabbit.ai",
   "www.concordvoice.com",
   "www.ec",
   "www.eco",
@@ -455,15 +366,8 @@
   "www.econetsh",
   "www.econetshop",
   "www.econetsystem.com",
-  "www.econetwireless.com",
-  "www.hireborderless.com",
-  "www.hlgamingofficial.com",
-  "www.kraken.com",
   "www.rheem",
-  "www.rtalabel.org",
-  "www.ruuddealer.com",
-  "www.technologyreview.com",
-  "xhtml1-transitional.dtd",
+  "www.sports-reference.com",
   "xuibutton.react",
   "xuidialogbutton.react",
   "ye.el",
@@ -473,16 +377,17 @@
   "31.13.73.36"
  ],
  "carriers": {
+  "com.ruud": [
+   "Econet"
+  ],
   "cdn.jsdelivr.net": [
    "Econet"
   ],
-  "rheemlocal.com": [
-   "Econet"
+  "gtm.start": [
+   "Econet",
+   "NetOne"
   ],
   "rankmath.com": [
-   "Econet"
-  ],
-  "gtm.start": [
    "Econet"
   ],
   "files.rheem": [
@@ -491,623 +396,189 @@
   "img.emoji": [
    "Econet"
   ],
-  "com.ruud": [
+  "rheemlocal.com": [
    "Econet"
   ],
-  "www.ruuddealer.com": [
-   "Econet"
-  ],
-  "globalimageserver.com": [
-   "Econet"
-  ],
-  "fetchdocument.aspx": [
-   "Econet"
-  ],
-  "navigator.useragent": [
-   "Econet",
-   "NetOne"
-  ],
-  "window.shopifyanalytics.lib.page": [
-   "Econet"
-  ],
-  "op.com": [
-   "Econet"
-  ],
-  "shopify.locale": [
-   "Econet"
-  ],
-  "shopify.theme.handle": [
-   "Econet"
-  ],
-  "shopify.shop": [
-   "Econet"
-  ],
-  "econetcontrols.myshopify.com": [
-   "Econet"
-  ],
-  "shopify-buyer-consent.hidden": [
-   "Econet"
-  ],
-  "egl200-1200x3.web": [
-   "Econet"
-  ],
-  "document.body": [
-   "Econet"
-  ],
-  "www.econetsh": [
-   "Econet"
-  ],
-  "window.shopify.webmcp": [
-   "Econet"
-  ],
-  "document.head": [
-   "Econet"
-  ],
-  "t.src": [
-   "Econet"
-  ],
-  "shopify.routes": [
-   "Econet"
-  ],
-  "e.errormsg": [
-   "Econet",
+  "r.duration": [
    "Glo",
    "NetOne",
-   "Telecel"
+   "Vodacom"
   ],
-  "extensions.shopifycdn.com": [
-   "Econet"
-  ],
-  "t.type": [
-   "Econet"
-  ],
-  "document.prototype": [
-   "Econet"
-  ],
-  "shop.com": [
-   "Econet"
-  ],
-  "url.searchparams.delete": [
-   "Econet"
-  ],
-  "eventslistenerscript.src": [
-   "Econet"
-  ],
-  "shopify.cdnhost": [
-   "Econet"
-  ],
-  "shopify.routes.root": [
-   "Econet"
-  ],
-  "window.navigator.sendbeacon": [
-   "Econet",
+  "this.ee": [
    "Glo",
    "NetOne",
-   "Telecel"
+   "Vodacom"
   ],
-  "econetcontrols.mysh": [
-   "Econet"
-  ],
-  "e.status": [
-   "Econet",
+  "t.ended": [
    "Glo",
    "NetOne",
-   "Telecel"
+   "Vodacom"
   ],
-  "shopify.paymentbutton.init": [
-   "Econet"
-  ],
-  "shopify.signinwithshop.user": [
-   "Econet"
-  ],
-  "shopify.country": [
-   "Econet"
-  ],
-  "tshop.com": [
-   "Econet"
-  ],
-  "json.stringify": [
-   "Econet",
-   "Glo",
-   "NetOne",
-   "Telecel"
-  ],
-  "window.location.href": [
-   "Econet",
-   "Telecel"
-  ],
-  "autosizesscript.src": [
-   "Econet"
-  ],
-  "shopify.theme": [
-   "Econet"
-  ],
-  "cdn.shopify.com": [
-   "Econet"
-  ],
-  "e.requestid": [
-   "Econet",
-   "Glo",
-   "NetOne",
-   "Telecel"
-  ],
-  "www.econ": [
-   "Econet"
-  ],
-  "shopify.theme.style": [
-   "Econet"
-  ],
-  "netshop.com": [
-   "Econet"
-  ],
-  "autosizesscript.async": [
-   "Econet"
-  ],
-  "e.message": [
-   "Econet",
-   "Telecel"
-  ],
-  "shopify.currency": [
-   "Econet"
-  ],
-  "window.shopify.paymentbutton.init": [
-   "Econet"
-  ],
-  "onetshop.com": [
-   "Econet"
-  ],
-  "www.econet": [
-   "Econet"
-  ],
-  "r.settimeout": [
-   "Econet"
-  ],
-  "hop.com": [
-   "Econet"
-  ],
-  "symbol.for": [
-   "Econet"
-  ],
-  "n.disconnect": [
-   "Econet"
-  ],
-  "w.location.search": [
-   "Econet"
-  ],
-  "window.performance.mark": [
-   "Econet",
-   "Glo"
-  ],
-  "eventslistenerscript.async": [
-   "Econet"
-  ],
-  "www.econetshop": [
-   "Econet"
-  ],
-  "www.eco": [
-   "Econet"
-  ],
-  "window.shopify": [
-   "Econet"
-  ],
-  "t.dataset": [
-   "Econet"
-  ],
-  "navigator.platform": [
-   "Econet",
-   "NetOne"
-  ],
-  "com.rheem": [
-   "Econet"
-  ],
-  "www.rheem": [
-   "Econet"
-  ],
-  "files.rh": [
-   "Econet"
-  ],
-  "em.com": [
-   "Econet"
-  ],
-  "www.econetsystem.com": [
-   "Econet"
-  ],
-  "com.plumspzoo": [
-   "Econet"
-  ],
-  "wh.pagelang": [
-   "NetOne"
-  ],
-  "t.remove": [
-   "NetOne"
-  ],
-  "document.body.classlist.remove": [
-   "NetOne"
-  ],
-  "this.adsize": [
-   "NetOne"
-  ],
-  "this.adelement": [
-   "NetOne"
-  ],
-  "wh.shared.istest": [
-   "NetOne"
-  ],
-  "this.type": [
-   "NetOne"
-  ],
-  "this.service": [
-   "NetOne"
-  ],
-  "wh.shared": [
-   "NetOne"
-  ],
-  "modal.innerhtml": [
-   "NetOne"
-  ],
-  "pyrex-home.myshopify.com": [
-   "NetOne"
-  ],
-  "element.classlist.remove": [
-   "Econet"
-  ],
-  "btn.innerhtml": [
-   "Econet"
-  ],
-  "links.filter": [
-   "Econet"
-  ],
-  "location.hash": [
-   "Econet"
-  ],
-  "font-awesome.mi": [
-   "Econet"
-  ],
-  "active.addclass": [
-   "Econet"
-  ],
-  "video.pause": [
-   "Econet"
-  ],
-  "this.src": [
-   "Econet"
-  ],
-  "element.classlist.add": [
-   "Econet"
-  ],
-  "www.econetwireless.com": [
-   "Econet"
-  ],
-  "his.src": [
-   "Econet"
-  ],
-  "video.paused": [
-   "Econet"
-  ],
-  "ca.com": [
-   "Econet"
-  ],
-  "video.play": [
-   "Econet"
-  ],
-  "xhtml1-transitional.dtd": [
-   "Econet"
-  ],
-  "ul.tabs": [
-   "Econet"
-  ],
-  "netafrica.com": [
-   "Econet"
-  ],
-  "rica.com": [
-   "Econet"
-  ],
-  "console.warn": [
-   "NetOne"
-  ],
-  "i.test": [
-   "NetOne"
-  ],
-  "payload.headers": [
-   "NetOne"
-  ],
-  "cleaned.split": [
-   "NetOne"
-  ],
-  "existingorfallbackfromcode.slice": [
-   "NetOne"
-  ],
-  "iant.length": [
-   "NetOne"
-  ],
-  "payload.urlstring": [
-   "NetOne"
-  ],
-  "payload.data": [
-   "NetOne"
-  ],
-  "response.hea": [
-   "NetOne"
-  ],
-  "static-ah.xhcdn.com": [
-   "NetOne"
-  ],
-  "www.econetedit": [
-   "Econet"
-  ],
-  "h.hj": [
-   "Econet"
-  ],
-  "ajax.send": [
-   "Econet"
-  ],
-  "www.ec": [
-   "Econet"
-  ],
-  "app.econet": [
-   "Econet"
-  ],
-  "window.datalaye": [
-   "Econet"
-  ],
-  "input.type": [
-   "Econet"
-  ],
-  "www.econeteditora.co": [
-   "Econet"
-  ],
-  "default.asp": [
-   "Econet"
-  ],
-  "ria.combust": [
-   "Econet"
-  ],
-  "form.action": [
-   "Econet"
-  ],
-  "www.econeted": [
-   "Econet"
-  ],
-  "grupo.econete": [
-   "Econet"
-  ],
-  "app.econe": [
-   "Econet"
-  ],
-  "app.econete": [
-   "Econet"
-  ],
-  "form.method": [
-   "Econet"
-  ],
-  "www.econeteditora.com": [
-   "Econet"
-  ],
-  "om.br": [
-   "Econet"
-  ],
-  "www.econe": [
-   "Econet"
-  ],
-  "www.rtalabel.org": [
-   "NetOne"
-  ],
-  "e.network": [
-   "Telecel"
-  ],
-  "i.language": [
-   "Telecel"
-  ],
-  "e.name": [
-   "Telecel"
-  ],
-  "e.module": [
-   "Telecel"
-  ],
-  "p.src": [
-   "Telecel"
-  ],
-  "p.module": [
-   "Telecel"
-  ],
-  "e.type": [
-   "Glo",
-   "Telecel"
-  ],
-  "a.payload": [
-   "Glo",
-   "Telecel"
-  ],
-  "t.mallid": [
-   "Telecel"
-  ],
-  "p.payload": [
-   "Telecel"
-  ],
-  "p.errormsg": [
-   "Telecel"
-  ],
-  "e.url": [
-   "Telecel"
-  ],
-  "i.currency": [
-   "Telecel"
-  ],
-  "i.timezone": [
-   "Telecel"
-  ],
-  "r.currency": [
-   "Telecel"
-  ],
-  "i.timestamp": [
-   "Telecel"
-  ],
-  "i.href": [
-   "Telecel"
-  ],
-  "window.pinbridge": [
-   "Telecel"
-  ],
-  "i.region": [
-   "Telecel"
-  ],
-  "se.norma": [
-   "Telecel"
-  ],
-  "e.category": [
-   "Telecel"
-  ],
-  "navigator.serviceworker.controller": [
-   "Telecel"
-  ],
-  "object.assign": [
-   "Telecel"
-  ],
-  "e.datas": [
-   "Telecel"
-  ],
-  "e.httpmethod": [
-   "Telecel"
-  ],
-  "e.page": [
-   "Telecel"
-  ],
-  "p.url": [
-   "Telecel"
-  ],
-  "r.timezone": [
-   "Telecel"
-  ],
-  "i.etag": [
-   "Telecel"
-  ],
-  "e.errorcode": [
-   "Telecel"
-  ],
-  "e.extrainfo": [
-   "Telecel"
-  ],
-  "i.pagepath": [
-   "Telecel"
-  ],
-  "r.language": [
-   "Telecel"
-  ],
-  "r.etag": [
-   "Telecel"
-  ],
-  "o.type": [
-   "Telecel"
-  ],
-  "date.now": [
+  "t.lastsize": [
    "Econet",
    "Glo",
    "NetOne",
    "Telecel",
    "Vodacom"
   ],
-  "r.mallid": [
-   "Telecel"
-  ],
-  "p.errorcode": [
-   "Telecel"
-  ],
-  "e.reportpath": [
-   "Telecel"
-  ],
-  "e.payload": [
-   "Telecel"
-  ],
-  "www.technologyreview.com": [
-   "Telecel"
-  ],
-  "crownmedia-vm.akamaized.net": [
-   "Telecel"
-  ],
-  "e.experimental.register": [
-   "Glo",
-   "Vodacom"
-  ],
-  "n.headers.get": [
-   "Glo",
-   "Vodacom"
-  ],
-  "this.ee": [
-   "Glo",
-   "Vodacom"
-  ],
-  "t.xhrguids": [
-   "Glo",
-   "Vodacom"
-  ],
-  "e.length": [
-   "Econet",
+  "this.agentref.runtime": [
    "Glo",
    "NetOne",
    "Vodacom"
   ],
   "g.gm.location.href": [
    "Glo",
+   "NetOne",
    "Vodacom"
   ],
-  "j.jt": [
-   "Glo",
-   "Vodacom"
-  ],
-  "e.push": [
-   "Econet",
+  "v.register": [
    "Glo",
    "NetOne",
    "Vodacom"
   ],
-  "c.mo.none": [
+  "t.cbtime": [
    "Glo",
+   "NetOne",
    "Vodacom"
   ],
-  "this.agentref": [
+  "this.parsedorigin.sameorigin": [
+   "Econet",
    "Glo",
+   "NetOne",
+   "Telecel",
    "Vodacom"
   ],
-  "c.mo.failures": [
+  "this.handler": [
    "Glo",
+   "NetOne",
    "Vodacom"
   ],
-  "s.headers": [
+  "r.name": [
    "Glo",
+   "NetOne",
    "Vodacom"
   ],
-  "ye.el": [
+  "t.accountid": [
    "Glo",
+   "NetOne",
+   "Vodacom"
+  ],
+  "t.totalcbs": [
+   "Glo",
+   "NetOne",
+   "Vodacom"
+  ],
+  "this.params": [
+   "Econet",
+   "Glo",
+   "NetOne",
+   "Telecel",
+   "Vodacom"
+  ],
+  "r.starttime": [
+   "Glo",
+   "NetOne",
+   "Vodacom"
+  ],
+  "t.called": [
+   "Glo",
+   "NetOne",
    "Vodacom"
   ],
   "this.metrics": [
    "Econet",
    "Glo",
    "NetOne",
+   "Telecel",
    "Vodacom"
   ],
-  "ye.zf": [
+  "e.loaded": [
+   "Econet",
    "Glo",
+   "NetOne",
+   "Telecel",
    "Vodacom"
   ],
-  "t.k7.ajax": [
+  "t.trustkey": [
    "Glo",
+   "NetOne",
+   "Vodacom"
+  ],
+  "t.agentid": [
+   "Glo",
+   "NetOne",
+   "Vodacom"
+  ],
+  "r.emit": [
+   "Glo",
+   "NetOne",
+   "Vodacom"
+  ],
+  "e.init.ajax": [
+   "Glo",
+   "NetOne",
    "Vodacom"
   ],
   "t.runtime": [
    "Glo",
+   "NetOne",
    "Vodacom"
   ],
-  "s.targets": [
+  "math.floor": [
    "Glo",
+   "NetOne",
    "Vodacom"
   ],
-  "t.length": [
+  "ye.el": [
    "Glo",
+   "NetOne",
    "Vodacom"
   ],
-  "this.parsedorigin.sameorigin": [
+  "g.lr": [
+   "Glo",
+   "NetOne",
+   "Vodacom"
+  ],
+  "e.length": [
    "Econet",
+   "Glo",
+   "NetOne",
+   "Telecel",
+   "Vodacom"
+  ],
+  "t.xhrguids": [
+   "Glo",
+   "NetOne",
+   "Vodacom"
+  ],
+  "s.rxsize": [
+   "Glo",
+   "NetOne",
+   "Vodacom"
+  ],
+  "e.push": [
+   "Econet",
+   "Glo",
+   "NetOne",
+   "Telecel",
+   "Vodacom"
+  ],
+  "g.gm": [
+   "Glo",
+   "NetOne",
+   "Vodacom"
+  ],
+  "e.experimental.register": [
+   "Glo",
+   "NetOne",
+   "Vodacom"
+  ],
+  "j.jt": [
+   "Glo",
+   "NetOne",
+   "Vodacom"
+  ],
+  "t.end": [
    "Glo",
    "NetOne",
    "Vodacom"
@@ -1116,540 +587,829 @@
    "Econet",
    "Glo",
    "NetOne",
+   "Telecel",
    "Vodacom"
   ],
-  "t.called": [
-   "Glo",
-   "Vodacom"
-  ],
-  "e.loaded": [
-   "Econet",
+  "c.mo.none": [
    "Glo",
    "NetOne",
-   "Vodacom"
-  ],
-  "g.ri": [
-   "Glo",
-   "Vodacom"
-  ],
-  "g.gm": [
-   "Glo",
-   "Vodacom"
-  ],
-  "t.totalcbs": [
-   "Glo",
-   "Vodacom"
-  ],
-  "r.name": [
-   "Glo",
-   "Vodacom"
-  ],
-  "t.newreli": [
-   "Glo",
-   "Vodacom"
-  ],
-  "this.agentref.runtime": [
-   "Glo",
-   "Vodacom"
-  ],
-  "v.register": [
-   "Glo",
-   "Vodacom"
-  ],
-  "this.params": [
-   "Econet",
-   "Glo",
-   "NetOne",
-   "Vodacom"
-  ],
-  "t.ended": [
-   "Glo",
-   "Vodacom"
-  ],
-  "t.end": [
-   "Glo",
-   "Vodacom"
-  ],
-  "t.params": [
-   "Glo",
-   "Vodacom"
-  ],
-  "t.trustkey": [
-   "Glo",
-   "Vodacom"
-  ],
-  "s.rxsize": [
-   "Glo",
-   "Vodacom"
-  ],
-  "t.cbtime": [
-   "Glo",
-   "Vodacom"
-  ],
-  "t.accountid": [
-   "Glo",
    "Vodacom"
   ],
   "c.mo.all": [
    "Glo",
+   "NetOne",
    "Vodacom"
   ],
-  "r.duration": [
-   "Glo",
-   "Vodacom"
-  ],
-  "math.floor": [
-   "Glo",
-   "Vodacom"
-  ],
-  "r.starttime": [
-   "Glo",
-   "Vodacom"
-  ],
-  "t.lastsize": [
-   "Econet",
+  "s.headers": [
    "Glo",
    "NetOne",
    "Vodacom"
   ],
-  "g.lr": [
+  "s.targets": [
    "Glo",
+   "NetOne",
    "Vodacom"
   ],
-  "r.emit": [
+  "date.now": [
+   "Econet",
    "Glo",
+   "NetOne",
+   "Telecel",
    "Vodacom"
   ],
-  "t.agentid": [
+  "t.newreli": [
    "Glo",
+   "NetOne",
+   "Vodacom"
+  ],
+  "n.headers.get": [
+   "Glo",
+   "NetOne",
    "Vodacom"
   ],
   "this.sameorigin": [
    "Econet",
    "Glo",
    "NetOne",
+   "Telecel",
    "Vodacom"
   ],
-  "e.init.ajax": [
+  "ye.zf": [
    "Glo",
+   "NetOne",
    "Vodacom"
   ],
-  "this.handler": [
+  "this.agentref": [
    "Glo",
+   "NetOne",
+   "Vodacom"
+  ],
+  "c.mo.failures": [
+   "Glo",
+   "NetOne",
+   "Vodacom"
+  ],
+  "t.k7.ajax": [
+   "Glo",
+   "NetOne",
+   "Vodacom"
+  ],
+  "t.length": [
+   "Glo",
+   "NetOne",
    "Vodacom"
   ],
   "r.headers": [
    "Econet",
    "Glo",
    "NetOne",
+   "Telecel",
    "Vodacom"
   ],
-  "navigator.sendbeacon": [
-   "Vodacom"
-  ],
-  "c.cordova.platformid": [
-   "Vodacom"
-  ],
-  "c.evt": [
-   "Vodacom"
-  ],
-  "c.cordova": [
-   "Vodacom"
-  ],
-  "b.charat": [
-   "Vodacom"
-  ],
-  "json.parse": [
+  "g.ri": [
    "Glo",
-   "Vodacom"
-  ],
-  "c.dct": [
-   "Vodacom"
-  ],
-  "d.event.isstub": [
-   "Vodacom"
-  ],
-  "b.length": [
-   "Vodacom"
-  ],
-  "b.ue": [
-   "Vodacom"
-  ],
-  "c.send": [
-   "Vodacom"
-  ],
-  "n.length": [
-   "Vodacom"
-  ],
-  "b.ue.ssw": [
-   "Vodacom"
-  ],
-  "arguments.length": [
-   "Econet",
    "NetOne",
    "Vodacom"
   ],
-  "d.event": [
+  "t.params": [
+   "Glo",
+   "NetOne",
    "Vodacom"
   ],
-  "q.indexof": [
-   "Vodacom"
+  "econetcontrols.myshopify.com": [
+   "Econet"
   ],
-  "e.block.id": [
+  "shopify-buyer-consent.hidden": [
+   "Econet"
+  ],
+  "url.searchparams.delete": [
+   "Econet"
+  ],
+  "e.requestid": [
+   "Econet",
    "Glo"
   ],
-  "server.euka.ai": [
+  "json.stringify": [
+   "Econet",
+   "Glo",
+   "Telecel"
+  ],
+  "t.type": [
+   "Econet"
+  ],
+  "econetcontrols.mysh": [
+   "Econet"
+  ],
+  "egl200-1200x3.web": [
+   "Econet"
+  ],
+  "autosizesscript.src": [
+   "Econet"
+  ],
+  "navigator.platform": [
+   "Econet",
+   "Telecel"
+  ],
+  "onetshop.com": [
+   "Econet"
+  ],
+  "shopify.theme.handle": [
+   "Econet"
+  ],
+  "shopify.routes": [
+   "Econet"
+  ],
+  "shopify.routes.root": [
+   "Econet"
+  ],
+  "shopify.signinwithshop.user": [
+   "Econet"
+  ],
+  "window.navigator.sendbeacon": [
+   "Econet",
    "Glo"
   ],
-  "shopify-gtm-suite.getelevar.com": [
+  "e.message": [
+   "Econet"
+  ],
+  "shop.com": [
+   "Econet"
+  ],
+  "document.prototype": [
+   "Econet"
+  ],
+  "e.status": [
+   "Econet",
    "Glo"
   ],
-  "clientplatform.platform": [
+  "autosizesscript.async": [
+   "Econet"
+  ],
+  "hop.com": [
+   "Econet"
+  ],
+  "window.performance.mark": [
+   "Econet",
    "Glo"
   ],
-  "window.shopify.analytics.publish": [
+  "shopify.country": [
+   "Econet"
+  ],
+  "shopify.cdnhost": [
+   "Econet"
+  ],
+  "window.shopify": [
+   "Econet"
+  ],
+  "w.location.search": [
+   "Econet"
+  ],
+  "t.src": [
+   "Econet"
+  ],
+  "window.shopify.paymentbutton.init": [
+   "Econet"
+  ],
+  "shopify.locale": [
+   "Econet"
+  ],
+  "shopify.currency": [
+   "Econet"
+  ],
+  "document.head": [
+   "Econet"
+  ],
+  "t.dataset": [
+   "Econet"
+  ],
+  "document.body": [
+   "Econet"
+  ],
+  "shopify.theme.style": [
+   "Econet"
+  ],
+  "shopify.shop": [
+   "Econet"
+  ],
+  "eventslistenerscript.src": [
+   "Econet"
+  ],
+  "r.settimeout": [
+   "Econet"
+  ],
+  "n.disconnect": [
+   "Econet"
+  ],
+  "window.shopifyanalytics.lib.page": [
+   "Econet"
+  ],
+  "window.location.href": [
+   "Econet"
+  ],
+  "www.eco": [
+   "Econet"
+  ],
+  "navigator.useragent": [
+   "Econet",
+   "Telecel"
+  ],
+  "shopify.theme": [
+   "Econet"
+  ],
+  "www.econetshop": [
+   "Econet"
+  ],
+  "www.econ": [
+   "Econet"
+  ],
+  "symbol.for": [
+   "Econet"
+  ],
+  "www.econetsh": [
+   "Econet"
+  ],
+  "cdn.shopify.com": [
+   "Econet"
+  ],
+  "e.errormsg": [
+   "Econet",
    "Glo"
   ],
-  "unicorn-egg.myshopify.com": [
-   "Glo"
+  "www.econet": [
+   "Econet"
   ],
-  "api.kimonix.com": [
-   "Glo"
+  "netshop.com": [
+   "Econet"
   ],
-  "this.trackevent": [
-   "Glo"
+  "tshop.com": [
+   "Econet"
   ],
-  "this.sectiontracker.addsection": [
-   "Glo"
+  "shopify.paymentbutton.init": [
+   "Econet"
   ],
-  "n.id": [
-   "Glo"
+  "extensions.shopifycdn.com": [
+   "Econet"
+  ],
+  "window.shopify.webmcp": [
+   "Econet"
+  ],
+  "op.com": [
+   "Econet"
+  ],
+  "eventslistenerscript.async": [
+   "Econet"
+  ],
+  "www.econetsystem.com": [
+   "Econet"
+  ],
+  "com.rheem": [
+   "Econet"
+  ],
+  "files.rh": [
+   "Econet"
+  ],
+  "www.rheem": [
+   "Econet"
+  ],
+  "em.com": [
+   "Econet"
+  ],
+  "www.sports-reference.com": [
+   "NetOne"
+  ],
+  "modernizr.adfree": [
+   "NetOne"
+  ],
+  "console.log": [
+   "NetOne"
+  ],
+  "freestar.config": [
+   "NetOne"
+  ],
+  "com.plumspzoo": [
+   "Econet"
+  ],
+  "j.async": [
+   "NetOne"
+  ],
+  "datalayer.push": [
+   "NetOne"
+  ],
+  "f.parentnod": [
+   "NetOne"
+  ],
+  "j.src": [
+   "NetOne"
   ],
   "e.size": [
    "Econet",
-   "NetOne"
-  ],
-  "t.dl": [
-   "Econet",
-   "NetOne"
-  ],
-  "c.if": [
-   "Econet",
-   "NetOne"
-  ],
-  "this.shouldgeneratetrace.bind": [
-   "Econet",
-   "NetOne"
-  ],
-  "r.agentid": [
-   "Econet",
-   "NetOne"
-  ],
-  "this.onload": [
-   "Econet",
-   "NetOne"
+   "NetOne",
+   "Telecel"
   ],
   "e.bytelength": [
    "Econet",
+   "NetOne",
+   "Telecel"
+  ],
+  "n.dl": [
    "NetOne"
+  ],
+  "u.if": [
+   "NetOne"
+  ],
+  "this.generatetracepayload.bind": [
+   "Econet",
+   "NetOne",
+   "Telecel"
+  ],
+  "i.headers": [
+   "Econet",
+   "NetOne",
+   "Telecel"
+  ],
+  "this.shouldgeneratetrace.bind": [
+   "Econet",
+   "NetOne",
+   "Telecel"
+  ],
+  "j.ht": [
+   "NetOne",
+   "Telecel"
+  ],
+  "i.xpid": [
+   "Econet",
+   "NetOne",
+   "Telecel"
   ],
   "-this.xhrcbstart": [
    "Econet",
    "NetOne"
   ],
-  "i.xpid": [
+  "this.onload": [
    "Econet",
+   "NetOne",
+   "Telecel"
+  ],
+  "teachnine.com": [
    "NetOne"
   ],
-  "i.headers": [
-   "Econet",
+  "com.wixpress.pricingplans.automations.v1.specs": [
    "NetOne"
   ],
-  "this.generatetracepayload.bind": [
-   "Econet",
+  "specs.membership": [
    "NetOne"
   ],
-  "r.accountid": [
-   "Econet",
-   "NetOne"
+  "app.econete": [
+   "Econet"
+  ],
+  "www.econe": [
+   "Econet"
+  ],
+  "www.econetedit": [
+   "Econet"
+  ],
+  "form.method": [
+   "Econet"
+  ],
+  "om.br": [
+   "Econet"
+  ],
+  "default.asp": [
+   "Econet"
+  ],
+  "ajax.send": [
+   "Econet"
+  ],
+  "form.action": [
+   "Econet"
+  ],
+  "www.ec": [
+   "Econet"
+  ],
+  "h.hj": [
+   "Econet"
+  ],
+  "www.econeteditora.co": [
+   "Econet"
+  ],
+  "input.type": [
+   "Econet"
+  ],
+  "app.econet": [
+   "Econet"
+  ],
+  "app.econe": [
+   "Econet"
+  ],
+  "www.econeteditora.com": [
+   "Econet"
+  ],
+  "ria.combust": [
+   "Econet"
+  ],
+  "window.datalaye": [
+   "Econet"
+  ],
+  "grupo.econete": [
+   "Econet"
+  ],
+  "www.econeted": [
+   "Econet"
+  ],
+  "console.warn": [
+   "Telecel"
+  ],
+  "payload.urlstring": [
+   "Telecel"
+  ],
+  "i.test": [
+   "Telecel"
+  ],
+  "payload.data": [
+   "Telecel"
+  ],
+  "existingorfallbackfromcode.slice": [
+   "Telecel"
+  ],
+  "cleaned.split": [
+   "Telecel"
+  ],
+  "response.hea": [
+   "Telecel"
+  ],
+  "iant.length": [
+   "Telecel"
+  ],
+  "payload.headers": [
+   "Telecel"
   ],
   "r.trustkey": [
    "Econet",
-   "NetOne"
+   "NetOne",
+   "Telecel"
   ],
-  "r.plans": [
+  "n.on": [
+   "Telecel"
+  ],
+  "r.agentid": [
+   "Econet",
+   "NetOne",
+   "Telecel"
+  ],
+  "this.xhrcbstart": [
+   "Telecel"
+  ],
+  "t.dl": [
+   "Econet",
+   "NetOne",
+   "Telecel"
+  ],
+  "r.accountid": [
+   "Econet",
+   "NetOne",
+   "Telecel"
+  ],
+  "window.shopify.analytics.publish": [
    "Glo"
   ],
-  "s.push": [
+  "shopify-gtm-suite.getelevar.com": [
    "Glo"
   ],
-  "l.variantid": [
+  "this.trackevent": [
    "Glo"
   ],
-  "l.direction": [
+  "clientplatform.platform": [
    "Glo"
   ],
-  "a.reason": [
+  "api.kimonix.com": [
    "Glo"
   ],
-  "a.status": [
+  "server.euka.ai": [
+   "Glo"
+  ],
+  "e.block.id": [
+   "Glo"
+  ],
+  "n.id": [
+   "Glo"
+  ],
+  "this.sectiontracker.addsection": [
+   "Glo"
+  ],
+  "unicorn-egg.myshopify.com": [
    "Glo"
   ],
   "s.then": [
    "Glo"
   ],
-  "promise.resolve": [
+  "r.plans.filter": [
    "Glo"
   ],
   "math.imul": [
    "Glo"
   ],
-  "r.plans.filter": [
+  "l.direction": [
    "Glo"
   ],
-  "t.search": [
+  "a.payload": [
+   "Glo"
+  ],
+  "s.push": [
+   "Glo"
+  ],
+  "a.reason": [
+   "Glo"
+  ],
+  "r.plans": [
+   "Glo"
+  ],
+  "l.variantid": [
+   "Glo"
+  ],
+  "a.status": [
+   "Glo"
+  ],
+  "promise.resolve": [
+   "Glo"
+  ],
+  "c.if": [
    "Econet",
    "NetOne"
   ],
-  "t.referrer": [
-   "Econet",
-   "NetOne"
-  ],
-  "f.lane": [
-   "Glo"
-  ],
-  "a.next": [
-   "Glo"
-  ],
-  "c.eventtime": [
-   "Glo"
-  ],
-  "f.eventtime": [
-   "Glo"
-  ],
-  "h.return": [
-   "Glo"
-  ],
-  "base64url.replace": [
+  "t.payload": [
    "Glo"
   ],
   "f.message": [
    "Glo"
   ],
-  "d.return": [
-   "Glo"
-  ],
-  "h.statenode.context": [
-   "Glo"
-  ],
-  "t.payload": [
-   "Glo"
-  ],
-  "h.statenode": [
-   "Glo"
-  ],
-  "a.alternate": [
-   "Glo"
-  ],
-  "c.la": [
-   "Glo"
-  ],
-  "e.effects": [
-   "Glo"
-  ],
-  "c.lane": [
-   "Glo"
-  ],
-  "c.type": [
-   "Glo"
-  ],
-  "c.createref": [
-   "Glo"
-  ],
-  "b.tag": [
-   "Glo"
-  ],
-  "b.type": [
-   "Glo"
-  ],
-  "window.getglbid": [
-   "Glo"
-  ],
-  "ca.bind": [
-   "Glo"
-  ],
-  "e.tag": [
-   "Glo"
-  ],
-  "n.flags": [
-   "Glo"
-  ],
-  "b.name": [
-   "Glo"
-  ],
-  "window.cdaaas": [
-   "Glo"
-  ],
-  "c.usecontext": [
-   "Glo"
-  ],
-  "c.callback": [
-   "Glo"
-  ],
-  "n.call": [
-   "Glo"
-  ],
-  "g.next": [
-   "Glo"
-  ],
-  "h.next": [
-   "Glo"
-  ],
-  "window.grecaptcha": [
-   "Glo"
-  ],
-  "c.lazy": [
-   "Glo"
-  ],
-  "b.next": [
-   "Glo"
-  ],
-  "h.type": [
-   "Glo"
-  ],
-  "e.shared.pending": [
-   "Glo"
-  ],
-  "d.shared": [
-   "Glo"
-  ],
-  "a.child": [
-   "Glo"
-  ],
-  "b.flags": [
-   "Glo"
-  ],
-  "c.charcodeat": [
-   "Glo"
-  ],
-  "e.basestate": [
-   "Glo"
-  ],
-  "a.consumer": [
-   "Glo"
-  ],
-  "a.current": [
-   "Glo"
-  ],
-  "f.tag": [
-   "Glo"
-  ],
-  "a.type": [
-   "Glo"
-  ],
-  "c.tag": [
-   "Glo"
-  ],
-  "getglbid.handle": [
-   "Glo"
-  ],
-  "array.isarray": [
-   "Glo"
-  ],
-  "a.shared": [
-   "Glo"
-  ],
-  "m.next": [
-   "Glo"
-  ],
-  "d.effects": [
-   "Glo"
-  ],
-  "b.stack": [
-   "Glo"
-  ],
-  "a.effects": [
-   "Glo"
-  ],
-  "window.pages.settings": [
-   "Glo"
-  ],
-  "l.next": [
-   "Glo"
-  ],
-  "f.comp": [
-   "Glo"
-  ],
-  "f.payload": [
-   "Glo"
-  ],
-  "a.statenode": [
-   "Glo"
-  ],
-  "h.push": [
-   "Glo"
-  ],
-  "token.split": [
-   "Glo"
-  ],
-  "m.nex": [
-   "Glo"
-  ],
-  "c.forwardref": [
-   "Glo"
-  ],
-  "c.memo": [
-   "Glo"
-  ],
-  "c.useeffect": [
-   "Glo"
-  ],
-  "a.basestate": [
-   "Glo"
-  ],
-  "t.tag": [
-   "Glo"
-  ],
-  "console.error": [
-   "Glo"
-  ],
-  "f.callback": [
-   "Glo"
-  ],
-  "a.child.tag": [
-   "Glo"
-  ],
-  "a.pending": [
-   "Glo"
-  ],
-  "e.updater": [
-   "Glo"
-  ],
-  "a.flags": [
-   "Glo"
-  ],
-  "window.pages": [
-   "Glo"
-  ],
-  "a.child.statenode": [
-   "Glo"
-  ],
-  "ha.component": [
+  "payload.globoid": [
    "Glo"
   ],
   "a.render": [
    "Glo"
   ],
+  "window.page": [
+   "Glo"
+  ],
+  "a.child.statenode": [
+   "Glo"
+  ],
+  "a.memoizedst": [
+   "Glo"
+  ],
+  "d.return": [
+   "Glo"
+  ],
+  "c.callback": [
+   "Glo"
+  ],
+  "b.name": [
+   "Glo"
+  ],
+  "getglbid.handle": [
+   "Glo"
+  ],
+  "a.type": [
+   "Glo"
+  ],
   "b.callback": [
+   "Glo"
+  ],
+  "window.pages": [
+   "Glo"
+  ],
+  "f.tag": [
+   "Glo"
+  ],
+  "ca.bind": [
+   "Glo"
+  ],
+  "a.shared": [
+   "Glo"
+  ],
+  "window.cdaaas": [
+   "Glo"
+  ],
+  "b.type": [
+   "Glo"
+  ],
+  "h.type": [
+   "Glo"
+  ],
+  "d.effects": [
+   "Glo"
+  ],
+  "c.payload": [
+   "Glo"
+  ],
+  "document.cookie.match": [
+   "Glo"
+  ],
+  "f.stack": [
+   "Glo"
+  ],
+  "a.pending": [
+   "Glo"
+  ],
+  "a.next": [
+   "Glo"
+  ],
+  "b.statenode": [
+   "Glo"
+  ],
+  "getglbid.parsejwt": [
+   "Glo"
+  ],
+  "na.add": [
+   "Glo"
+  ],
+  "b.payload": [
+   "Glo"
+  ],
+  "window.grecaptcha": [
+   "Glo"
+  ],
+  "a.statenode": [
+   "Glo"
+  ],
+  "d.basestate": [
+   "Glo"
+  ],
+  "a.child": [
+   "Glo"
+  ],
+  "t.tag": [
+   "Glo"
+  ],
+  "e.effects": [
+   "Glo"
+  ],
+  "e.tag": [
+   "Glo"
+  ],
+  "c.createref": [
+   "Glo"
+  ],
+  "a.alternate": [
+   "Glo"
+  ],
+  "base64url.replace": [
+   "Glo"
+  ],
+  "a.basestate": [
+   "Glo"
+  ],
+  "f.eventtime": [
+   "Glo"
+  ],
+  "a.flags": [
+   "Glo"
+  ],
+  "token.split": [
+   "Glo"
+  ],
+  "a.consumer": [
+   "Glo"
+  ],
+  "c.tag": [
+   "Glo"
+  ],
+  "f.comp": [
+   "Glo"
+  ],
+  "c.usecontext": [
+   "Glo"
+  ],
+  "c.charcodeat": [
+   "Glo"
+  ],
+  "a.child.tag": [
+   "Glo"
+  ],
+  "c.lazy": [
+   "Glo"
+  ],
+  "a.dehydrated": [
+   "Glo"
+  ],
+  "c.memo": [
+   "Glo"
+  ],
+  "f.payload": [
+   "Glo"
+  ],
+  "a.effects": [
+   "Glo"
+  ],
+  "n.call": [
+   "Glo"
+  ],
+  "e.type": [
+   "Glo"
+  ],
+  "b.value": [
    "Glo"
   ],
   "b.alternate": [
    "Glo"
   ],
+  "c.la": [
+   "Glo"
+  ],
+  "f.lane": [
+   "Glo"
+  ],
+  "n.flags": [
+   "Glo"
+  ],
+  "b.tag": [
+   "Glo"
+  ],
+  "c.type": [
+   "Glo"
+  ],
+  "g.next": [
+   "Glo"
+  ],
+  "a.nodename": [
+   "Glo"
+  ],
+  "array.isarray": [
+   "Glo"
+  ],
+  "f.callback": [
+   "Glo"
+  ],
+  "c.forwardref": [
+   "Glo"
+  ],
+  "a.current": [
+   "Glo"
+  ],
+  "b.flags": [
+   "Glo"
+  ],
+  "e.updater": [
+   "Glo"
+  ],
+  "m.nex": [
+   "Glo"
+  ],
+  "b.stack": [
+   "Glo"
+  ],
+  "ent.cookie.match": [
+   "Glo"
+  ],
   "b.child": [
    "Glo"
   ],
-  "getglbid.getcookie": [
+  "window.getglbid": [
+   "Glo"
+  ],
+  "d.shared": [
+   "Glo"
+  ],
+  "a.lanes": [
+   "Glo"
+  ],
+  "b.context": [
+   "Glo"
+  ],
+  "f.next": [
+   "Glo"
+  ],
+  "h.next": [
+   "Glo"
+  ],
+  "h.statenode.context": [
+   "Glo"
+  ],
+  "m.next": [
+   "Glo"
+  ],
+  "json.parse": [
+   "Glo"
+  ],
+  "ha.component": [
+   "Glo"
+  ],
+  "l.next": [
+   "Glo"
+  ],
+  "console.error": [
+   "Glo"
+  ],
+  "e.basestate": [
+   "Glo"
+  ],
+  "h.return": [
+   "Glo"
+  ],
+  "c.eventtime": [
+   "Glo"
+  ],
+  "h.push": [
    "Glo"
   ],
   "e.callback": [
@@ -1658,59 +1418,38 @@
   "c.next": [
    "Glo"
   ],
-  "a.dehydrated": [
+  "e.shared.pending": [
    "Glo"
   ],
-  "na.add": [
+  "getglbid.getcookie": [
    "Glo"
   ],
-  "document.cookie.match": [
+  "b.next": [
    "Glo"
   ],
-  "c.payload": [
+  "h.statenode": [
    "Glo"
   ],
-  "a.memoizedst": [
+  "window.pages.settings": [
    "Glo"
   ],
-  "f.next": [
+  "c.lane": [
    "Glo"
   ],
-  "ent.cookie.match": [
+  "c.useeffect": [
    "Glo"
   ],
-  "b.payload": [
-   "Glo"
+  "t.referrer": [
+   "Econet",
+   "NetOne"
   ],
-  "payload.globoid": [
-   "Glo"
+  "t.search": [
+   "Econet",
+   "NetOne"
   ],
-  "window.page": [
-   "Glo"
-  ],
-  "b.value": [
-   "Glo"
-  ],
-  "f.stack": [
-   "Glo"
-  ],
-  "b.statenode": [
-   "Glo"
-  ],
-  "a.lanes": [
-   "Glo"
-  ],
-  "d.basestate": [
-   "Glo"
-  ],
-  "b.context": [
-   "Glo"
-  ],
-  "a.nodename": [
-   "Glo"
-  ],
-  "getglbid.parsejwt": [
-   "Glo"
+  "arguments.length": [
+   "Econet",
+   "NetOne"
   ],
   "response.payload": [
    "Telkom"
@@ -1724,18 +1463,18 @@
  },
  "sources": [
   {
-   "url": "https://www.rheem.com/econet-smart-thermostat/",
-   "domains": 6,
-   "ips": 0
-  },
-  {
    "url": "https://www.ruud.com/econet/",
    "domains": 1,
    "ips": 0
   },
   {
-   "url": "https://www.ruud.com/econetconnect/",
-   "domains": 4,
+   "url": "https://www.rheem.com/econet-smart-thermostat/",
+   "domains": 6,
+   "ips": 0
+  },
+  {
+   "url": "https://gfs.com/en-us/",
+   "domains": 51,
    "ips": 0
   },
   {
@@ -1749,38 +1488,33 @@
    "ips": 0
   },
   {
+   "url": "https://www.baseball-reference.com/players/j/judgeaa01.shtml",
+   "domains": 4,
+   "ips": 0
+  },
+  {
    "url": "https://www.econet24.com/",
    "domains": 1,
    "ips": 0
   },
   {
-   "url": "https://www.wikihow.com/Use-Oven-Safe-Glass-Bakeware",
-   "domains": 10,
+   "url": "https://nymag.com/",
+   "domains": 5,
    "ips": 0
   },
   {
-   "url": "https://pyrexhome.com/pages/product-warranties-safety-and-usage",
-   "domains": 6,
+   "url": "https://www.baseball-reference.com/tools/split_stats.cgi?full=1&params=bases%7C111%7Cjudgeaa01%7Cbat%7CAB%7C",
+   "domains": 4,
    "ips": 0
   },
   {
-   "url": "https://pyrexhome.com/pages/frequently-asked-questions",
-   "domains": 6,
+   "url": "https://www.paramountnetwork.com/",
+   "domains": 25,
    "ips": 0
   },
   {
-   "url": "https://www.econetafrica.com/",
-   "domains": 19,
-   "ips": 0
-  },
-  {
-   "url": "https://m365.cloud.microsoft/",
-   "domains": 12,
-   "ips": 0
-  },
-  {
-   "url": "https://xhamster.com/",
-   "domains": 1,
+   "url": "https://www.eachnineteachnine.com/post/how-to-use-a-green-screen-in-obs-complete-beginner-s-guide",
+   "domains": 3,
    "ips": 0
   },
   {
@@ -1789,53 +1523,18 @@
    "ips": 0
   },
   {
-   "url": "https://www.xvideos.com/",
-   "domains": 1,
+   "url": "https://m365.cloud.microsoft/",
+   "domains": 12,
    "ips": 0
   },
   {
-   "url": "https://www.shop.travelandleisure.com/",
-   "domains": 5,
-   "ips": 0
-  },
-  {
-   "url": "https://www.shop.travelandleisure.com/collections/all",
-   "domains": 5,
-   "ips": 0
-  },
-  {
-   "url": "https://www.temu.com/",
-   "domains": 43,
-   "ips": 0
-  },
-  {
-   "url": "https://en.wikipedia.org/wiki/Temu",
-   "domains": 1,
-   "ips": 0
-  },
-  {
-   "url": "https://www.temu.com/us",
-   "domains": 43,
-   "ips": 0
-  },
-  {
-   "url": "https://www.hallmarkchannel.com/schedule",
-   "domains": 1,
+   "url": "https://auth.watch.foodnetwork.com/link?flow=CTVMvpdLogin",
+   "domains": 25,
    "ips": 0
   },
   {
    "url": "https://www.vodacom.co.za/",
    "domains": 51,
-   "ips": 0
-  },
-  {
-   "url": "https://www.hallmarkchannel.com/movies/",
-   "domains": 1,
-   "ips": 0
-  },
-  {
-   "url": "https://sell.amazon.com/tools/seller-central",
-   "domains": 17,
    "ips": 0
   },
   {
@@ -1849,28 +1548,33 @@
    "ips": 0
   },
   {
-   "url": "https://www.xero.com/?msockid=06fa357aa3456434368e2d4fa2706563",
-   "domains": 24,
-   "ips": 0
-  },
-  {
    "url": "https://www.gloskinbeauty.com/",
    "domains": 11,
    "ips": 0
   },
   {
-   "url": "https://www.xero.com/us/?msockid=06fa357aa3456434368e2d4fa2706563",
+   "url": "https://www.xero.com/?msockid=221aec48540266ea2375f47d553a67e7",
    "domains": 24,
    "ips": 0
   },
   {
-   "url": "https://poki.com/?msockid=06fa357aa3456434368e2d4fa2706563",
+   "url": "https://www.xero.com/us/?msockid=221aec48540266ea2375f47d553a67e7",
+   "domains": 24,
+   "ips": 0
+  },
+  {
+   "url": "https://www.globo.com/",
+   "domains": 101,
+   "ips": 0
+  },
+  {
+   "url": "https://poki.com/?msockid=221aec48540266ea2375f47d553a67e7",
    "domains": 3,
    "ips": 0
   },
   {
-   "url": "https://api.github.com/repos/keiko-research/Bug-Bounty-SelfHosted-Program/readme",
-   "domains": 30,
+   "url": "https://api.github.com/repos/dikeckaan/flutter-sni-bughost-checker/readme",
+   "domains": 1,
    "ips": 0
   },
   {
@@ -1879,19 +1583,19 @@
    "ips": 0
   },
   {
-   "url": "https://api.github.com/repos/Concord-Voice/Feedback/readme",
-   "domains": 2,
-   "ips": 0
-  },
-  {
    "url": "https://api.github.com/repos/Dakes/Kohaku/readme",
    "domains": 7,
    "ips": 0
   },
   {
-   "url": "https://api.github.com/repos/dikeckaan/flutter-sni-bughost-checker/readme",
-   "domains": 1,
+   "url": "https://api.github.com/repos/Concord-Voice/Feedback/readme",
+   "domains": 2,
    "ips": 0
+  },
+  {
+   "url": "https://api.github.com/repos/ncasias/fb/readme",
+   "domains": 36,
+   "ips": 1
   },
   {
    "url": "https://api.github.com/repos/bell-kevin/testingRandomNumbers/readme",
@@ -1904,13 +1608,8 @@
    "ips": 0
   },
   {
-   "url": "https://api.github.com/repos/ncasias/fb/readme",
-   "domains": 36,
-   "ips": 1
-  },
-  {
-   "url": "https://www.globo.com/",
-   "domains": 101,
+   "url": "https://api.github.com/repos/allenwu-blip/listsift/readme",
+   "domains": 3,
    "ips": 0
   },
   {
@@ -1919,38 +1618,38 @@
    "ips": 0
   }
  ],
- "pages_read": 274,
+ "pages_read": 231,
  "log": [
   "ddg/w Econet Zimbabwe zero rated w: 0",
   "mojeek/w Econet Zimbabwe zero rated w: 0",
-  "bing/w Econet Zimbabwe zero rated w: 10",
+  "bing/w Econet Zimbabwe zero rated w: 7",
   "ddg/m Econet Zimbabwe zero rated w: 0",
   "mojeek/m Econet Zimbabwe zero rated w: 0",
-  "bing/m Econet Zimbabwe zero rated w: 10",
+  "bing/m Econet Zimbabwe zero rated w: 7",
   "ddg/w Econet Zimbabwe sni bug host: 0",
   "mojeek/w Econet Zimbabwe sni bug host: 0",
-  "bing/w Econet Zimbabwe sni bug host: 10",
+  "bing/w Econet Zimbabwe sni bug host: 7",
   "ddg/m Econet Zimbabwe sni bug host: 0",
   "mojeek/m Econet Zimbabwe sni bug host: 0",
-  "bing/m Econet Zimbabwe sni bug host: 10",
+  "bing/m Econet Zimbabwe sni bug host: 7",
   "ddg/w Econet free browsing hosts p: 0",
   "mojeek/w Econet free browsing hosts p: 0",
-  "bing/w Econet free browsing hosts p: 10",
+  "bing/w Econet free browsing hosts p: 7",
   "ddg/m Econet free browsing hosts p: 0",
   "mojeek/m Econet free browsing hosts p: 0",
-  "bing/m Econet free browsing hosts p: 10",
+  "bing/m Econet free browsing hosts p: 7",
   "ddg/w Econet ip address bug host s: 0",
   "mojeek/w Econet ip address bug host s: 0",
-  "bing/w Econet ip address bug host s: 10",
+  "bing/w Econet ip address bug host s: 7",
   "ddg/m Econet ip address bug host s: 0",
   "mojeek/m Econet ip address bug host s: 0",
-  "bing/m Econet ip address bug host s: 10",
+  "bing/m Econet ip address bug host s: 7",
   "ddg/w NetOne Zimbabwe zero rated w: 0",
   "mojeek/w NetOne Zimbabwe zero rated w: 0",
-  "bing/w NetOne Zimbabwe zero rated w: 10",
+  "bing/w NetOne Zimbabwe zero rated w: 7",
   "ddg/m NetOne Zimbabwe zero rated w: 0",
   "mojeek/m NetOne Zimbabwe zero rated w: 0",
   "bing/m NetOne Zimbabwe zero rated w: 10"
  ],
- "updated": 1797776176
+ "updated": 1797783314
 }
