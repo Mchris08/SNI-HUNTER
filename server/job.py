@@ -129,22 +129,27 @@ async def main():
     swept = load("swept.json", {})
     seedips = []
     for x in load("ip_hosts.json", []):
-        seedips.append((x["ip"], [x.get("carrier", "")]))
+        seedips.append((x["ip"], [x.get("carrier", "")], x.get("sni") or None))
     for r in state.values():
         if r.get("ip") and (r.get("zr") or r.get("origin") in ("web-ip", "ip-range")) and r.get("alive"):
-            seedips.append((r["ip"], [x for x in r.get("carrier", "").split(",") if x]))
+            seedips.append((r["ip"], [x for x in r.get("carrier", "").split(",") if x], r.get("sni_base") or r.get("host")))
     for ip in (web.get("ips", []) if isinstance(web, dict) else []):
-        seedips.append((ip, []))
+        seedips.append((ip, [], None))
     blocks = {}
-    for ip, cs in seedips:
+    for ip, cs, sni in seedips:
         b = ".".join(ip.split(".")[:3])
         if not (b + ".").startswith(CDN) and now - swept.get(b, 0) > 6 * 86400 and b not in blocks:
-            blocks[b] = cs
-    found = await scanner.sweep(list(blocks)[:40])
-    for b in list(blocks)[:40]:
+            blocks[b] = {"carriers": cs, "sni": sni}
+    targets = list(blocks)[:40]
+    found = await scanner.sweep(targets)
+    for b in targets:
         swept[b] = now
     for ip in found[:1500]:
-        add(ip, "GLOBAL", blocks.get(".".join(ip.split(".")[:3]), []), ".".join(ip.split(".")[:3]) + ".0/24", "ip-range")
+        b = ".".join(ip.split(".")[:3])
+        meta = blocks.get(b, {})
+        add(ip, "GLOBAL", meta.get("carriers", []), b + ".0/24", "ip-range")
+        if meta.get("sni"):
+            state[ip]["sni_base"] = meta["sni"]
     save("swept.json", swept)
     webstats["ip_sweep"] = {"blocks": len(blocks), "open443": len(found)}
 
@@ -162,9 +167,9 @@ async def main():
     sem = asyncio.Semaphore(200)
     async def one(h):
         async with sem:
-            d = await scanner.test_host(h)
             r = state[h]
-            for k in ("alive", "score", "latency", "tls", "alpn", "ip", "protocols", "http_ok"):
+            d = await scanner.test_host(h, sni=r.get("sni_base"))
+            for k in ("alive", "score", "latency", "tls", "alpn", "ip", "protocols", "http_ok", "sni_mismatch", "cert_names", "portal"):
                 r[k] = d[k]
             r["last_checked"] = now
             if d["alive"]:

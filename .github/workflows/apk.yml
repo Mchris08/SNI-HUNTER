@@ -3,12 +3,18 @@ on:
   push:
     paths-ignore: ["data/**"]
   workflow_dispatch:
+permissions:
+  contents: write
 jobs:
   build:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        app: [app, admin]
+        include:
+          - dir: app
+            slug: user
+          - dir: admin
+            slug: admin
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -16,7 +22,7 @@ jobs:
       - uses: actions/setup-java@v4
         with: {distribution: temurin, java-version: 17}
       - name: Build
-        working-directory: ${{ matrix.app }}
+        working-directory: ${{ matrix.dir }}
         run: |
           npm install
           npx cap add android
@@ -24,14 +30,29 @@ jobs:
           DIR=android/app/src/main/java/$(echo $PKG | tr . /)
           mkdir -p $DIR
           for f in CarrierTestPlugin MainActivity; do sed "s/^package .*/package $PKG;/" ../native/$f.java > $DIR/$f.java; done
-          sed -i 's#</manifest>#    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />\n    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE" />\n</manifest>#' android/app/src/main/AndroidManifest.xml
+          sed -i 's#</manifest>#    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />\n    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE" />\n    <uses-permission android:name="android.permission.READ_PHONE_STATE" />\n</manifest>#' android/app/src/main/AndroidManifest.xml
           if [ -f resources/icon.png ]; then
             cp resources/icon.png www/logo.png
             npx --yes @capacitor/assets generate --android --iconBackgroundColor '#0b1326' --iconBackgroundColorDark '#0b1326' --splashBackgroundColor '#0b1326' --splashBackgroundColorDark '#0b1326' || echo "icon generation failed"
           fi
+          sed -i "s/versionCode [0-9]*/versionCode $((1000+$GITHUB_RUN_NUMBER))/" android/app/build.gradle
+          sed -i "s/versionName \"[^\"]*\"/versionName \"4.$GITHUB_RUN_NUMBER\"/" android/app/build.gradle
           npx cap sync android
           cd android && chmod +x gradlew && ./gradlew assembleDebug
+      - name: Sign
+        env:
+          KS: ${{ runner.temp }}/ks.jks
+        run: |
+          echo "${{ secrets.KEYSTORE_B64 }}" | base64 -d > "$KS"
+          BT=$(ls -d $ANDROID_HOME/build-tools/* | sort -V | tail -1)
+          APK="${{ matrix.dir }}/android/app/build/outputs/apk/debug/app-debug.apk"
+          "$BT/zipalign" -p 4 "$APK" "$RUNNER_TEMP/aligned.apk"
+          "$BT/apksigner" sign --ks "$KS" --ks-pass "pass:${{ secrets.KEYSTORE_PASS }}" --ks-key-alias "${{ secrets.KEY_ALIAS }}" --key-pass "pass:${{ secrets.KEY_PASS }}" --out "SNIHunter-${{ matrix.slug }}-${{ github.run_number }}.apk" "$RUNNER_TEMP/aligned.apk"
       - uses: actions/upload-artifact@v4
         with:
-          name: SNIHunter-${{ matrix.app }}-apk
-          path: ${{ matrix.app }}/android/app/build/outputs/apk/debug/app-debug.apk
+          name: SNIHunter-${{ matrix.slug }}
+          path: SNIHunter-*.apk
+      - uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v4.${{ github.run_number }}
+          files: SNIHunter-${{ matrix.slug }}-${{ github.run_number }}.apk
