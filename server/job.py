@@ -24,7 +24,7 @@ def load(n, default):
         return default
 
 def save(n, o):
-    json.dump(o, open(os.path.join(D, n), "w"), indent=1)
+    json.dump(o, open(os.path.join(D, n), "w"), separators=(",", ":"))
 
 def base(h):
     p = h.split(".")
@@ -189,7 +189,7 @@ async def main():
         else:
             pub.append(r)
     key = lambda r: (-(1 if r.get("zr") else 0), -r["score"])
-    pub.sort(key=key); pend.sort(key=key)
+    pub.sort(key=key); pend.sort(key=key); pend = pend[:600]
     save("state.json", state); save("hosts.json", {"updated": now, "hosts": pub, "stats": {"published": len(pub), "pending": len(pend), "total": len(state), "new7": sum(1 for r in pub if r.get("first_seen", 0) > now - 7 * 86400), "web": webstats}}); save("pending.json", pend)
     hist = [{"host": h, "ip": r.get("ip"), "carrier": r.get("carrier"), "score": r.get("score"), "last_ok": r.get("last_ok", 0), "first_seen": r.get("first_seen", 0), "fails": r.get("fails", 0), "rejected": h in rejected, "alive": bool(r.get("alive")), "origin": r.get("origin")}
             for h, r in state.items() if (r["country"] == "ZW" or r.get("origin") in ("web-ip", "ip-range")) and h not in approved and (not r.get("alive") or h in rejected)]
