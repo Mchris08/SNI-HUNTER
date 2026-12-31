@@ -1,4 +1,4 @@
-<!doctype html><html><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name=theme-color content="#0b1326"><title>SNIHunter Admin</title><style>
+<!doctype html><html><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name=theme-color content="#000000"><title>SNIHunter Admin</title><style>
 :root{--bg:#070b14;--card:#101a30;--line:#1f2d4d;--g1:#22c55e;--g2:#06b6d4;--mut:#8da2c8}
 *{-webkit-tap-highlight-color:transparent;box-sizing:border-box}
 body{margin:0;font-family:system-ui,-apple-system,Roboto,sans-serif;background:var(--bg);color:#e8eefc}
@@ -60,6 +60,33 @@ details{background:var(--card);border:1px solid var(--line);border-radius:14px;p
 .ab span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#d6e3ff}
 .ab button{background:none;border:0;color:#fff;font-size:16px;padding:4px 8px}
 body.hasann #msgs{height:calc(100vh - 262px)}
+</style><style id=hk>:root{--bg:#000;--card:#030a04;--line:#0f3d1a;--g1:#00ff41;--g2:#00cc66;--mut:#5fa36f}
+*{font-family:"Courier New",ui-monospace,monospace!important}
+body{background:#000!important;color:#b6ffc4!important}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9999;background:repeating-linear-gradient(0deg,rgba(0,255,65,.04) 0 1px,transparent 1px 3px)}
+header{background:#000!important;border-bottom:1px solid #00ff41!important;color:#00ff41!important;text-shadow:0 0 8px #00ff41;letter-spacing:2px;text-transform:uppercase}
+header::before{content:">_";color:#00ff41}
+header small{background:#021a08!important;border:1px solid #00ff41;border-radius:3px!important;color:#00ff41!important}
+nav{background:#000!important;border-top:1px solid #00ff41!important}
+nav button{color:#5fa36f!important}
+nav button.on{color:#00ff41!important;text-shadow:0 0 8px #00ff41}
+.c,details,.mk{background:#030a04!important;border:1px solid #0f3d1a!important;border-radius:4px!important;box-shadow:0 0 10px rgba(0,255,65,.08)!important}
+input,select,textarea,pre,code,.cbar,.seg{background:#000!important;border:1px solid #0f3d1a!important;color:#00ff41!important;border-radius:4px!important}
+input:focus,select:focus,textarea:focus{border-color:#00ff41!important;box-shadow:0 0 8px rgba(0,255,65,.45)!important}
+button.b{background:#00ff41!important;color:#000!important;border-radius:4px!important;text-transform:uppercase;letter-spacing:1px;box-shadow:0 0 10px rgba(0,255,65,.45)}
+button.b.g{background:#000!important;color:#00ff41!important;border:1px solid #00ff41!important;box-shadow:none}
+button.b.r,button.r{background:#ff003c!important;color:#fff!important}
+.row button.b{border-radius:4px!important}
+.seg button{border-radius:3px!important}
+.seg button.on{background:#00ff41!important;color:#000!important}
+.t{border:1px solid #0f3d1a;border-radius:3px!important}
+.s{box-shadow:0 0 10px currentColor;border-radius:6px!important}
+.msg{background:#04120a!important;border:1px solid #0f3d1a;border-radius:4px!important}
+.msg.me{background:#0a2a12!important}
+.cbar button{background:#00ff41!important;color:#000!important;border-radius:4px!important}
+.ab,.gd{background:#000!important}
+.soc a{border-radius:4px!important}
+#toast{background:#00ff41!important;color:#000!important;border-radius:3px!important}
 </style></head><body>
 <header><img class=logo src=logo.png onerror="this.remove()">SNIHunter Admin <small>v4.1</small></header><div id=annbar></div><nav id=nav></nav><main id=m></main><script>
 const $=s=>document.querySelector(s);
