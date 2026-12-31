@@ -216,7 +216,26 @@ head_inject:`HEAD http://${h}/ HTTP/1.1[crlf]Host: ${h}[crlf]X-Online-Host: ${h}
 sni_only:`SNI: ${h} (TLS mode, no payload needed)`});
 function payloadView(){$('#m').innerHTML=SEG()+`<div class=c><b>Payload tester</b><br><small>Runs on your SIM (mobile data). Enter your own server that accepts the payload.</small></div><input id=srv placeholder="server host:port, e.g. 1.2.3.4:80" value="${esc(localStorage.srv||'')}"><select id=stls><option value=0 ${localStorage.stls!='1'?'selected':''}>Plain TCP</option><option value=1 ${localStorage.stls=='1'?'selected':''}>TLS (SNI = host below)</option></select><input id=h placeholder="host / SNI" value="${esc(window.pbHost||'')}"><button class=b onclick=pl()>Generate</button><div id=o></div>`;if(window.pbHost)pl()}
 function payFill(t,pt){return t.replace(/\[host_port\]/g,pt).replace(/\[host\]/g,pt.split(':')[0]).replace(/\[crlf\]/g,'\r\n')}
-function pl(){const h=$('#h').value.trim();if(!h)return;localStorage.srv=$('#srv').value.trim();localStorage.stls=$('#stls').value;window.PL=PAY(h);$('#o').innerHTML=Object.entries(window.PL).map(([k,v])=>`<div class=c><b>${k}</b><code>${esc(v)}</code><div id="pr_${k}"></div><div class=row><button class=b data-t="${esc(v)}" onclick="copyText(this.dataset.t)">📋 Copy</button><button class="b g" onclick="payTest('${k}')">🧪 Test payload</button></div></div>`).join('')}
+const PAYX=h=>Object.assign(PAY(h),{
+ws_ua:`GET / HTTP/1.1[crlf]Host: ${h}[crlf]Upgrade: websocket[crlf]Connection: Upgrade[crlf]User-Agent: Mozilla/5.0 (Linux; Android 12)[crlf][crlf]`,
+ws_absolute:`GET http://${h}/ HTTP/1.1[crlf]Host: ${h}[crlf]Upgrade: websocket[crlf]Connection: Upgrade[crlf][crlf]`,
+ws_post:`POST / HTTP/1.1[crlf]Host: ${h}[crlf]Upgrade: websocket[crlf]Connection: Upgrade[crlf][crlf]`,
+ws_options:`OPTIONS / HTTP/1.1[crlf]Host: ${h}[crlf]Upgrade: websocket[crlf]Connection: Upgrade[crlf][crlf]`,
+ws_online:`GET / HTTP/1.1[crlf]Host: [host][crlf]X-Online-Host: ${h}[crlf]Upgrade: websocket[crlf]Connection: Upgrade[crlf][crlf]`,
+connect_online:`CONNECT [host_port] HTTP/1.1[crlf]Host: ${h}[crlf]X-Online-Host: ${h}[crlf]Proxy-Connection: Keep-Alive[crlf][crlf]`,
+connect_fwd:`CONNECT [host_port] HTTP/1.1[crlf]Host: ${h}[crlf]X-Forwarded-Host: ${h}[crlf][crlf]`,
+split_ws:`GET / HTTP/1.1[crlf]Host: ${h}[crlf][crlf][split]GET / HTTP/1.1[crlf]Host: [host][crlf]Upgrade: websocket[crlf]Connection: Upgrade[crlf][crlf]`});
+function payFill(t,pt){const sh=(($('#srv')||{}).value||'').split(':')[0];return t.replace(/\[host_port\]/g,pt).replace(/\[host\]/g,sh||pt.split(':')[0]).replace(/\[crlf\]/g,'\r\n')}
+function pl(){const h=$('#h').value.trim();if(!h)return;localStorage.srv=$('#srv').value.trim();localStorage.stls=$('#stls').value;window.PL=PAYX(h);$('#o').innerHTML=`<button class=b onclick=autoPay()>🚀 Auto-find working payload</button><div id=aw></div>`+Object.entries(window.PL).map(([k,v])=>`<div class=c><b>${k}</b><code>${esc(v)}</code><div id="pr_${k}"></div><div class=row><button class=b data-t="${esc(v)}" onclick="copyText(this.dataset.t)">📋 Copy</button><button class="b g" onclick="payTest('${k}')">🧪 Test payload</button></div></div>`).join('')}
+async function autoPay(){const p=P();if(!p||!p.payloadTest){toast('Install the newest APK first');return}
+if(!/^.+:\d+$/.test(($('#srv').value||'').trim())){toast('Enter server as host:port');return}
+const h=$('#h').value.trim(),aw=$('#aw');let car='';try{car=(await p.info()).carrier||''}catch(e){}
+const keys=Object.keys(window.PL),win=[];
+for(let i=0;i<keys.length;i++){const k=keys[i];aw.innerHTML=`<div class=c>${esc(car)}: testing ${i+1}/${keys.length} (${esc(k)}), found ${win.length}...</div>`;
+const pr=JSON.parse(localStorage.ptres||'{}');delete pr[h+'|'+k];localStorage.ptres=JSON.stringify(pr);
+await payTest(k);const v=(JSON.parse(localStorage.ptres||'{}')[h+'|'+k]||{}).v;if(v=='carries')win.push(k)}
+const pw=JSON.parse(localStorage.payWin||'{}');(pw[car||'unknown']=pw[car||'unknown']||{})[h]=win;localStorage.payWin=JSON.stringify(pw);
+aw.innerHTML=`<div class=c><b>${esc(car||'SIM')}: ${win.length} of ${keys.length} payloads carry traffic for ${esc(h)}</b>${win.map(k=>`<div style="margin-top:8px"><span class=t style="background:#14532d">${esc(k)}</span><button class="b g" style="width:auto;padding:6px 12px" data-t="${esc(window.PL[k])}" onclick="copyText(this.dataset.t)">📋 Copy</button></div>`).join('')||'<br><small>None carried traffic. Check that your server accepts these payloads and that mobile data is on.</small>'}</div>`}
 async function payTest(k){const box=$('#pr_'+k),srv=($('#srv').value||'').trim(),h=$('#h').value.trim();const m=srv.match(/^(.+):(\d+)$/);if(!m){toast('Enter server as host:port');return}
 const p=P();if(!p||!p.payloadTest){toast('Install the newest APK first');return}
 const raw=window.PL[k],parts=raw.startsWith('SNI:')?[]:payFill(raw,'example.com:80').split('[split]');box.innerHTML='<small>Testing on SIM...</small>';
