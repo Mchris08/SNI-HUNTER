@@ -264,7 +264,7 @@ const tabs=['Pending','Inbox','Finder','Announce','Chat','Setup'];let cur='Pendi
 const SEG=()=>'';
 async function api(path,opt={}){const {repo,tok}=cfg();const r=await fetch(`https://api.github.com/repos/${repo}/${path}`,Object.assign({},opt,{headers:{Authorization:'Bearer '+tok,Accept:'application/vnd.github+json','Content-Type':'application/json'}}));
 if(!r.ok)throw new Error(path.split('?')[0]+' -> HTTP '+r.status);return r.status==204?{}:r.json()}
-async function getJson(p){const f=await api('contents/'+p+'?ref=main&t='+Date.now());return {data:JSON.parse(decodeURIComponent(escape(atob(f.content.replace(/\n/g,''))))),sha:f.sha}}
+async function getJson(p){const f=await api('contents/'+p+'?ref=main&t='+Date.now());let c=f.content||'';if(!c.replace(/\s/g,'')&&f.sha){const b=await api('git/blobs/'+f.sha);c=b.content||''}return {data:JSON.parse(decodeURIComponent(escape(atob(c.replace(/\s/g,''))))),sha:f.sha}}
 async function putJson(p,data,sha,msg){await api('contents/'+p,{method:'PUT',body:JSON.stringify({message:msg,content:btoa(unescape(encodeURIComponent(JSON.stringify(data,null,1)))),sha,branch:'main'})})}
 async function loadPages(){try{return (await getJson('data/discovery_pages.json')).data}catch(e){return []}}
 function myList(){return ''}
