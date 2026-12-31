@@ -99,7 +99,9 @@ function toast(t){let e=$('#toast');if(!e){e=document.createElement('div');e.id=
 async function copyText(t){try{const p=P();if(p&&p.copy)await p.copy({text:t});else await navigator.clipboard.writeText(t);toast('Copied ✓')}catch(e){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy');toast('Copied ✓')}catch(x){toast('Copy failed')}a.remove()}}
 const openUrl=u=>window.open(u,'_blank');
 const ago=ts=>{const s=(Date.now()-ts)/1000;return s<60?'just now':s<3600?Math.floor(s/60)+'m ago':s<86400?Math.floor(s/3600)+'h ago':new Date(ts).toLocaleDateString()};
-async function gh(path){const {repo,tok}=cfg();
+async function gh(path){const k='gc_'+path;try{const d=await gh0(path);try{localStorage[k]=JSON.stringify(d);if(path=='data/hosts.json')localStorage.hc=JSON.stringify(d)}catch(e){}return d}catch(e){const c=localStorage[k];if(c){if(!window._offn){window._offn=1;setTimeout(()=>{window._offn=0},8000);typeof toast=='function'&&toast('Offline: showing last saved results')}const d=JSON.parse(c);if(d&&typeof d=='object'&&!Array.isArray(d))d.offline=true;return d}throw e}}
+
+async function gh0(path){const {repo,tok}=cfg();
 const url=tok?`https://api.github.com/repos/${repo}/contents/${path}`:`https://raw.githubusercontent.com/${repo}/main/${path}?t=${Date.now()}`;
 const r=await fetch(url,{headers:tok?{Authorization:'Bearer '+tok,Accept:'application/vnd.github.raw+json'}:{}});
 if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}
